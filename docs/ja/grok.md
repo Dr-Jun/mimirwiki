@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/grok
   zh: https://mimirwiki.com/zh/wiki/grok
   es: https://mimirwiki.com/es/wiki/grok
+  de: https://mimirwiki.com/de/wiki/grok
+  fr: https://mimirwiki.com/fr/wiki/grok
+  pt: https://mimirwiki.com/pt/wiki/grok
+  ru: https://mimirwiki.com/ru/wiki/grok
+  it: https://mimirwiki.com/it/wiki/grok
+  hi: https://mimirwiki.com/hi/wiki/grok
+  ar: https://mimirwiki.com/ar/wiki/grok
 ---
 
 # Grok

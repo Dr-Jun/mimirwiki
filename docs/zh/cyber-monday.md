@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/cyber-monday
   ja: https://mimirwiki.com/ja/wiki/cyber-monday
   es: https://mimirwiki.com/es/wiki/cyber-monday
+  de: https://mimirwiki.com/de/wiki/cyber-monday
+  fr: https://mimirwiki.com/fr/wiki/cyber-monday
+  pt: https://mimirwiki.com/pt/wiki/cyber-monday
+  ru: https://mimirwiki.com/ru/wiki/cyber-monday
+  it: https://mimirwiki.com/it/wiki/cyber-monday
+  hi: https://mimirwiki.com/hi/wiki/cyber-monday
+  ar: https://mimirwiki.com/ar/wiki/cyber-monday
 ---
 
 # 网络星期一（Cyber Monday）

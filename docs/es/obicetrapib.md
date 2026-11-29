@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/obicetrapib
   ja: https://mimirwiki.com/ja/wiki/obicetrapib
   zh: https://mimirwiki.com/zh/wiki/obicetrapib
+  de: https://mimirwiki.com/de/wiki/obicetrapib
+  fr: https://mimirwiki.com/fr/wiki/obicetrapib
+  pt: https://mimirwiki.com/pt/wiki/obicetrapib
+  ru: https://mimirwiki.com/ru/wiki/obicetrapib
+  it: https://mimirwiki.com/it/wiki/obicetrapib
+  hi: https://mimirwiki.com/hi/wiki/obicetrapib
+  ar: https://mimirwiki.com/ar/wiki/obicetrapib
 ---
 
 # Obicetrapib

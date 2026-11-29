@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/nh-nonghyup-bank
   zh: https://mimirwiki.com/zh/wiki/nh-nonghyup-bank
   es: https://mimirwiki.com/es/wiki/nh-nonghyup-bank
+  de: https://mimirwiki.com/de/wiki/nh-nonghyup-bank
+  fr: https://mimirwiki.com/fr/wiki/nh-nonghyup-bank
+  pt: https://mimirwiki.com/pt/wiki/nh-nonghyup-bank
+  ru: https://mimirwiki.com/ru/wiki/nh-nonghyup-bank
+  it: https://mimirwiki.com/it/wiki/nh-nonghyup-bank
+  hi: https://mimirwiki.com/hi/wiki/nh-nonghyup-bank
+  ar: https://mimirwiki.com/ar/wiki/nh-nonghyup-bank
 ---
 
 # NH NongHyup Bank

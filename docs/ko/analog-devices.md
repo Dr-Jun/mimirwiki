@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/analog-devices
   zh: https://mimirwiki.com/zh/wiki/analog-devices
   es: https://mimirwiki.com/es/wiki/analog-devices
+  de: https://mimirwiki.com/de/wiki/analog-devices
+  fr: https://mimirwiki.com/fr/wiki/analog-devices
+  pt: https://mimirwiki.com/pt/wiki/analog-devices
+  ru: https://mimirwiki.com/ru/wiki/analog-devices
+  it: https://mimirwiki.com/it/wiki/analog-devices
+  hi: https://mimirwiki.com/hi/wiki/analog-devices
+  ar: https://mimirwiki.com/ar/wiki/analog-devices
 ---
 
 # 아나로그디바이스 (Analog Devices, ADI)

@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/generative-engine-optimization
   zh: https://mimirwiki.com/zh/wiki/generative-engine-optimization
   es: https://mimirwiki.com/es/wiki/generative-engine-optimization
+  de: https://mimirwiki.com/de/wiki/generative-engine-optimization
+  fr: https://mimirwiki.com/fr/wiki/generative-engine-optimization
+  pt: https://mimirwiki.com/pt/wiki/generative-engine-optimization
+  ru: https://mimirwiki.com/ru/wiki/generative-engine-optimization
+  it: https://mimirwiki.com/it/wiki/generative-engine-optimization
+  hi: https://mimirwiki.com/hi/wiki/generative-engine-optimization
+  ar: https://mimirwiki.com/ar/wiki/generative-engine-optimization
 ---
 
 # Generative Engine Optimization

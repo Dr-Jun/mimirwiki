@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/ibuprofen.jsonld
 translations:
   en: https://mimirwiki.com/wiki/ibuprofen
+  ja: https://mimirwiki.com/ja/wiki/ibuprofen
+  zh: https://mimirwiki.com/zh/wiki/ibuprofen
+  es: https://mimirwiki.com/es/wiki/ibuprofen
+  de: https://mimirwiki.com/de/wiki/ibuprofen
+  fr: https://mimirwiki.com/fr/wiki/ibuprofen
+  pt: https://mimirwiki.com/pt/wiki/ibuprofen
+  ru: https://mimirwiki.com/ru/wiki/ibuprofen
+  it: https://mimirwiki.com/it/wiki/ibuprofen
+  hi: https://mimirwiki.com/hi/wiki/ibuprofen
+  ar: https://mimirwiki.com/ar/wiki/ibuprofen
 ---
 
 # 이부프로펜 (Ibuprofen)

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/section-301-trade-act
   ja: https://mimirwiki.com/ja/wiki/section-301-trade-act
   zh: https://mimirwiki.com/zh/wiki/section-301-trade-act
+  de: https://mimirwiki.com/de/wiki/section-301-trade-act
+  fr: https://mimirwiki.com/fr/wiki/section-301-trade-act
+  pt: https://mimirwiki.com/pt/wiki/section-301-trade-act
+  ru: https://mimirwiki.com/ru/wiki/section-301-trade-act
+  it: https://mimirwiki.com/it/wiki/section-301-trade-act
+  hi: https://mimirwiki.com/hi/wiki/section-301-trade-act
+  ar: https://mimirwiki.com/ar/wiki/section-301-trade-act
 ---
 
 # Sección 301 de la Ley de Comercio de 1974 (Trade Act of 1974)

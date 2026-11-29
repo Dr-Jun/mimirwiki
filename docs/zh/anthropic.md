@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/anthropic
   ja: https://mimirwiki.com/ja/wiki/anthropic
   es: https://mimirwiki.com/es/wiki/anthropic
+  de: https://mimirwiki.com/de/wiki/anthropic
+  fr: https://mimirwiki.com/fr/wiki/anthropic
+  pt: https://mimirwiki.com/pt/wiki/anthropic
+  ru: https://mimirwiki.com/ru/wiki/anthropic
+  it: https://mimirwiki.com/it/wiki/anthropic
+  hi: https://mimirwiki.com/hi/wiki/anthropic
+  ar: https://mimirwiki.com/ar/wiki/anthropic
 ---
 
 # Anthropic

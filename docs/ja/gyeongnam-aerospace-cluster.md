@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/gyeongnam-aerospace-cluster
   zh: https://mimirwiki.com/zh/wiki/gyeongnam-aerospace-cluster
   es: https://mimirwiki.com/es/wiki/gyeongnam-aerospace-cluster
+  de: https://mimirwiki.com/de/wiki/gyeongnam-aerospace-cluster
+  fr: https://mimirwiki.com/fr/wiki/gyeongnam-aerospace-cluster
+  pt: https://mimirwiki.com/pt/wiki/gyeongnam-aerospace-cluster
+  ru: https://mimirwiki.com/ru/wiki/gyeongnam-aerospace-cluster
+  it: https://mimirwiki.com/it/wiki/gyeongnam-aerospace-cluster
+  hi: https://mimirwiki.com/hi/wiki/gyeongnam-aerospace-cluster
+  ar: https://mimirwiki.com/ar/wiki/gyeongnam-aerospace-cluster
 ---
 
 # 慶尚南道宇宙航空産業クラスター

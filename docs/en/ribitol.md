@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/ribitol
   zh: https://mimirwiki.com/zh/wiki/ribitol
   es: https://mimirwiki.com/es/wiki/ribitol
+  de: https://mimirwiki.com/de/wiki/ribitol
+  fr: https://mimirwiki.com/fr/wiki/ribitol
+  pt: https://mimirwiki.com/pt/wiki/ribitol
+  ru: https://mimirwiki.com/ru/wiki/ribitol
+  it: https://mimirwiki.com/it/wiki/ribitol
+  hi: https://mimirwiki.com/hi/wiki/ribitol
+  ar: https://mimirwiki.com/ar/wiki/ribitol
 ---
 
 # Ribitol (Welgemda)

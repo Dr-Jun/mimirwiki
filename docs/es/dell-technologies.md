@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/dell-technologies
   ja: https://mimirwiki.com/ja/wiki/dell-technologies
   zh: https://mimirwiki.com/zh/wiki/dell-technologies
+  de: https://mimirwiki.com/de/wiki/dell-technologies
+  fr: https://mimirwiki.com/fr/wiki/dell-technologies
+  pt: https://mimirwiki.com/pt/wiki/dell-technologies
+  ru: https://mimirwiki.com/ru/wiki/dell-technologies
+  it: https://mimirwiki.com/it/wiki/dell-technologies
+  hi: https://mimirwiki.com/hi/wiki/dell-technologies
+  ar: https://mimirwiki.com/ar/wiki/dell-technologies
 ---
 
 # Dell Technologies

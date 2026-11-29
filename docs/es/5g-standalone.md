@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/5g-standalone
   ja: https://mimirwiki.com/ja/wiki/5g-standalone
   zh: https://mimirwiki.com/zh/wiki/5g-standalone
+  de: https://mimirwiki.com/de/wiki/5g-standalone
+  fr: https://mimirwiki.com/fr/wiki/5g-standalone
+  pt: https://mimirwiki.com/pt/wiki/5g-standalone
+  ru: https://mimirwiki.com/ru/wiki/5g-standalone
+  it: https://mimirwiki.com/it/wiki/5g-standalone
+  hi: https://mimirwiki.com/hi/wiki/5g-standalone
+  ar: https://mimirwiki.com/ar/wiki/5g-standalone
 ---
 
 # 5G Standalone (SA)

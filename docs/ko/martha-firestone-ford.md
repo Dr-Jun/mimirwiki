@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/martha-firestone-ford.jsonld
 translations:
   en: https://mimirwiki.com/wiki/martha-firestone-ford
+  ja: https://mimirwiki.com/ja/wiki/martha-firestone-ford
+  zh: https://mimirwiki.com/zh/wiki/martha-firestone-ford
+  es: https://mimirwiki.com/es/wiki/martha-firestone-ford
+  de: https://mimirwiki.com/de/wiki/martha-firestone-ford
+  fr: https://mimirwiki.com/fr/wiki/martha-firestone-ford
+  pt: https://mimirwiki.com/pt/wiki/martha-firestone-ford
+  ru: https://mimirwiki.com/ru/wiki/martha-firestone-ford
+  it: https://mimirwiki.com/it/wiki/martha-firestone-ford
+  hi: https://mimirwiki.com/hi/wiki/martha-firestone-ford
+  ar: https://mimirwiki.com/ar/wiki/martha-firestone-ford
 ---
 
 # 마사 파이어스톤 포드

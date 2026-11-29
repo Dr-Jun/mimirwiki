@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/google-wallet.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/google-wallet
+  ja: https://mimirwiki.com/ja/wiki/google-wallet
+  zh: https://mimirwiki.com/zh/wiki/google-wallet
+  es: https://mimirwiki.com/es/wiki/google-wallet
+  de: https://mimirwiki.com/de/wiki/google-wallet
+  fr: https://mimirwiki.com/fr/wiki/google-wallet
+  pt: https://mimirwiki.com/pt/wiki/google-wallet
+  ru: https://mimirwiki.com/ru/wiki/google-wallet
+  it: https://mimirwiki.com/it/wiki/google-wallet
+  hi: https://mimirwiki.com/hi/wiki/google-wallet
+  ar: https://mimirwiki.com/ar/wiki/google-wallet
 ---
 
 # Google Wallet

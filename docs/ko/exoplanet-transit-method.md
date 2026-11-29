@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/exoplanet-transit-method
   zh: https://mimirwiki.com/zh/wiki/exoplanet-transit-method
   es: https://mimirwiki.com/es/wiki/exoplanet-transit-method
+  de: https://mimirwiki.com/de/wiki/exoplanet-transit-method
+  fr: https://mimirwiki.com/fr/wiki/exoplanet-transit-method
+  pt: https://mimirwiki.com/pt/wiki/exoplanet-transit-method
+  ru: https://mimirwiki.com/ru/wiki/exoplanet-transit-method
+  it: https://mimirwiki.com/it/wiki/exoplanet-transit-method
+  hi: https://mimirwiki.com/hi/wiki/exoplanet-transit-method
+  ar: https://mimirwiki.com/ar/wiki/exoplanet-transit-method
 ---
 
 # 외계행성 통과법 (Exoplanet Transit Method)

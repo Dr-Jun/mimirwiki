@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/flood-watch.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/flood-watch
+  ja: https://mimirwiki.com/ja/wiki/flood-watch
+  zh: https://mimirwiki.com/zh/wiki/flood-watch
+  es: https://mimirwiki.com/es/wiki/flood-watch
+  de: https://mimirwiki.com/de/wiki/flood-watch
+  fr: https://mimirwiki.com/fr/wiki/flood-watch
+  pt: https://mimirwiki.com/pt/wiki/flood-watch
+  ru: https://mimirwiki.com/ru/wiki/flood-watch
+  it: https://mimirwiki.com/it/wiki/flood-watch
+  hi: https://mimirwiki.com/hi/wiki/flood-watch
+  ar: https://mimirwiki.com/ar/wiki/flood-watch
 ---
 
 # Flood Watch

@@ -18,6 +18,9 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/well-known-uri
   zh: https://mimirwiki.com/zh/wiki/well-known-uri
   es: https://mimirwiki.com/es/wiki/well-known-uri
+  de: https://mimirwiki.com/de/wiki/well-known-uri
+  fr: https://mimirwiki.com/fr/wiki/well-known-uri
+  pt: https://mimirwiki.com/pt/wiki/well-known-uri
 ---
 
 # 웰노운 URI

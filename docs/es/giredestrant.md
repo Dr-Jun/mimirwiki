@@ -18,6 +18,11 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/giredestrant
   ja: https://mimirwiki.com/ja/wiki/giredestrant
   zh: https://mimirwiki.com/zh/wiki/giredestrant
+  de: https://mimirwiki.com/de/wiki/giredestrant
+  pt: https://mimirwiki.com/pt/wiki/giredestrant
+  it: https://mimirwiki.com/it/wiki/giredestrant
+  hi: https://mimirwiki.com/hi/wiki/giredestrant
+  ar: https://mimirwiki.com/ar/wiki/giredestrant
 ---
 
 # Giredestrant (Wilserdly)

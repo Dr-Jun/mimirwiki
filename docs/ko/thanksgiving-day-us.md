@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/thanksgiving-day-us.jsonld
 translations:
   en: https://mimirwiki.com/wiki/thanksgiving-day-us
+  ja: https://mimirwiki.com/ja/wiki/thanksgiving-day-us
+  zh: https://mimirwiki.com/zh/wiki/thanksgiving-day-us
+  es: https://mimirwiki.com/es/wiki/thanksgiving-day-us
+  de: https://mimirwiki.com/de/wiki/thanksgiving-day-us
+  fr: https://mimirwiki.com/fr/wiki/thanksgiving-day-us
+  pt: https://mimirwiki.com/pt/wiki/thanksgiving-day-us
+  ru: https://mimirwiki.com/ru/wiki/thanksgiving-day-us
+  it: https://mimirwiki.com/it/wiki/thanksgiving-day-us
+  hi: https://mimirwiki.com/hi/wiki/thanksgiving-day-us
+  ar: https://mimirwiki.com/ar/wiki/thanksgiving-day-us
 ---
 
 # 미국 추수감사절 (Thanksgiving Day)

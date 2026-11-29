@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/claude-ship
   zh: https://mimirwiki.com/zh/wiki/claude-ship
   es: https://mimirwiki.com/es/wiki/claude-ship
+  de: https://mimirwiki.com/de/wiki/claude-ship
+  fr: https://mimirwiki.com/fr/wiki/claude-ship
+  pt: https://mimirwiki.com/pt/wiki/claude-ship
+  ru: https://mimirwiki.com/ru/wiki/claude-ship
+  it: https://mimirwiki.com/it/wiki/claude-ship
+  hi: https://mimirwiki.com/hi/wiki/claude-ship
+  ar: https://mimirwiki.com/ar/wiki/claude-ship
 ---
 
 # Claude Ship

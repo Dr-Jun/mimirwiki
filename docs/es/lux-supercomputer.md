@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/lux-supercomputer
   ja: https://mimirwiki.com/ja/wiki/lux-supercomputer
   zh: https://mimirwiki.com/zh/wiki/lux-supercomputer
+  de: https://mimirwiki.com/de/wiki/lux-supercomputer
+  fr: https://mimirwiki.com/fr/wiki/lux-supercomputer
+  pt: https://mimirwiki.com/pt/wiki/lux-supercomputer
+  ru: https://mimirwiki.com/ru/wiki/lux-supercomputer
+  it: https://mimirwiki.com/it/wiki/lux-supercomputer
+  hi: https://mimirwiki.com/hi/wiki/lux-supercomputer
+  ar: https://mimirwiki.com/ar/wiki/lux-supercomputer
 ---
 
 # Supercomputadora Lux

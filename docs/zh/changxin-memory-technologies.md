@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/changxin-memory-technologies
   ja: https://mimirwiki.com/ja/wiki/changxin-memory-technologies
   es: https://mimirwiki.com/es/wiki/changxin-memory-technologies
+  de: https://mimirwiki.com/de/wiki/changxin-memory-technologies
+  fr: https://mimirwiki.com/fr/wiki/changxin-memory-technologies
+  pt: https://mimirwiki.com/pt/wiki/changxin-memory-technologies
+  ru: https://mimirwiki.com/ru/wiki/changxin-memory-technologies
+  it: https://mimirwiki.com/it/wiki/changxin-memory-technologies
+  hi: https://mimirwiki.com/hi/wiki/changxin-memory-technologies
+  ar: https://mimirwiki.com/ar/wiki/changxin-memory-technologies
 ---
 
 # 长鑫存储科技（ChangXin Memory Technologies）

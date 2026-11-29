@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/lean-theorem-prover
   ja: https://mimirwiki.com/ja/wiki/lean-theorem-prover
   zh: https://mimirwiki.com/zh/wiki/lean-theorem-prover
+  de: https://mimirwiki.com/de/wiki/lean-theorem-prover
+  fr: https://mimirwiki.com/fr/wiki/lean-theorem-prover
+  pt: https://mimirwiki.com/pt/wiki/lean-theorem-prover
+  ru: https://mimirwiki.com/ru/wiki/lean-theorem-prover
+  it: https://mimirwiki.com/it/wiki/lean-theorem-prover
+  hi: https://mimirwiki.com/hi/wiki/lean-theorem-prover
+  ar: https://mimirwiki.com/ar/wiki/lean-theorem-prover
 ---
 
 # Lean (demostrador de teoremas)

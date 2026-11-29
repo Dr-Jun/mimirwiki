@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/llama-cpp
   zh: https://mimirwiki.com/zh/wiki/llama-cpp
   es: https://mimirwiki.com/es/wiki/llama-cpp
+  de: https://mimirwiki.com/de/wiki/llama-cpp
+  fr: https://mimirwiki.com/fr/wiki/llama-cpp
+  pt: https://mimirwiki.com/pt/wiki/llama-cpp
+  ru: https://mimirwiki.com/ru/wiki/llama-cpp
+  it: https://mimirwiki.com/it/wiki/llama-cpp
+  hi: https://mimirwiki.com/hi/wiki/llama-cpp
+  ar: https://mimirwiki.com/ar/wiki/llama-cpp
 ---
 
 # llama.cpp

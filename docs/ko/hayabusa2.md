@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/hayabusa2
   zh: https://mimirwiki.com/zh/wiki/hayabusa2
   es: https://mimirwiki.com/es/wiki/hayabusa2
+  de: https://mimirwiki.com/de/wiki/hayabusa2
+  fr: https://mimirwiki.com/fr/wiki/hayabusa2
+  pt: https://mimirwiki.com/pt/wiki/hayabusa2
+  ru: https://mimirwiki.com/ru/wiki/hayabusa2
+  it: https://mimirwiki.com/it/wiki/hayabusa2
+  hi: https://mimirwiki.com/hi/wiki/hayabusa2
+  ar: https://mimirwiki.com/ar/wiki/hayabusa2
 ---
 
 # 하야부사2 (Hayabusa2)

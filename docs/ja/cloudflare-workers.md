@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/cloudflare-workers
   zh: https://mimirwiki.com/zh/wiki/cloudflare-workers
   es: https://mimirwiki.com/es/wiki/cloudflare-workers
+  de: https://mimirwiki.com/de/wiki/cloudflare-workers
+  fr: https://mimirwiki.com/fr/wiki/cloudflare-workers
+  pt: https://mimirwiki.com/pt/wiki/cloudflare-workers
+  ru: https://mimirwiki.com/ru/wiki/cloudflare-workers
+  it: https://mimirwiki.com/it/wiki/cloudflare-workers
+  hi: https://mimirwiki.com/hi/wiki/cloudflare-workers
+  ar: https://mimirwiki.com/ar/wiki/cloudflare-workers
 ---
 
 # Cloudflare Workers

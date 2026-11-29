@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/shein.jsonld
 translations:
   en: https://mimirwiki.com/wiki/shein
+  ja: https://mimirwiki.com/ja/wiki/shein
+  zh: https://mimirwiki.com/zh/wiki/shein
+  es: https://mimirwiki.com/es/wiki/shein
+  de: https://mimirwiki.com/de/wiki/shein
+  fr: https://mimirwiki.com/fr/wiki/shein
+  pt: https://mimirwiki.com/pt/wiki/shein
+  ru: https://mimirwiki.com/ru/wiki/shein
+  it: https://mimirwiki.com/it/wiki/shein
+  hi: https://mimirwiki.com/hi/wiki/shein
+  ar: https://mimirwiki.com/ar/wiki/shein
 ---
 
 # 쉬인 (SHEIN)

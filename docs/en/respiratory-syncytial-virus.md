@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/respiratory-syncytial-virus
   zh: https://mimirwiki.com/zh/wiki/respiratory-syncytial-virus
   es: https://mimirwiki.com/es/wiki/respiratory-syncytial-virus
+  de: https://mimirwiki.com/de/wiki/respiratory-syncytial-virus
+  fr: https://mimirwiki.com/fr/wiki/respiratory-syncytial-virus
+  pt: https://mimirwiki.com/pt/wiki/respiratory-syncytial-virus
+  ru: https://mimirwiki.com/ru/wiki/respiratory-syncytial-virus
+  it: https://mimirwiki.com/it/wiki/respiratory-syncytial-virus
+  hi: https://mimirwiki.com/hi/wiki/respiratory-syncytial-virus
+  ar: https://mimirwiki.com/ar/wiki/respiratory-syncytial-virus
 ---
 
 # Respiratory Syncytial Virus (RSV)

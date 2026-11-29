@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/pga-tour
   ja: https://mimirwiki.com/ja/wiki/pga-tour
   es: https://mimirwiki.com/es/wiki/pga-tour
+  de: https://mimirwiki.com/de/wiki/pga-tour
+  fr: https://mimirwiki.com/fr/wiki/pga-tour
+  pt: https://mimirwiki.com/pt/wiki/pga-tour
+  ru: https://mimirwiki.com/ru/wiki/pga-tour
+  it: https://mimirwiki.com/it/wiki/pga-tour
+  hi: https://mimirwiki.com/hi/wiki/pga-tour
+  ar: https://mimirwiki.com/ar/wiki/pga-tour
 ---
 
 # PGA TOUR（美国职业高尔夫巡回赛）

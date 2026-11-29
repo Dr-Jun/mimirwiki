@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/dallas-mavericks
   zh: https://mimirwiki.com/zh/wiki/dallas-mavericks
   es: https://mimirwiki.com/es/wiki/dallas-mavericks
+  de: https://mimirwiki.com/de/wiki/dallas-mavericks
+  fr: https://mimirwiki.com/fr/wiki/dallas-mavericks
+  pt: https://mimirwiki.com/pt/wiki/dallas-mavericks
+  ru: https://mimirwiki.com/ru/wiki/dallas-mavericks
+  it: https://mimirwiki.com/it/wiki/dallas-mavericks
+  hi: https://mimirwiki.com/hi/wiki/dallas-mavericks
+  ar: https://mimirwiki.com/ar/wiki/dallas-mavericks
 ---
 
 # 댈러스 매버릭스 (Dallas Mavericks)

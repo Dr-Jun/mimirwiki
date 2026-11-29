@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/fc-barcelona.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/fc-barcelona
+  ja: https://mimirwiki.com/ja/wiki/fc-barcelona
+  zh: https://mimirwiki.com/zh/wiki/fc-barcelona
+  es: https://mimirwiki.com/es/wiki/fc-barcelona
+  de: https://mimirwiki.com/de/wiki/fc-barcelona
+  fr: https://mimirwiki.com/fr/wiki/fc-barcelona
+  pt: https://mimirwiki.com/pt/wiki/fc-barcelona
+  ru: https://mimirwiki.com/ru/wiki/fc-barcelona
+  it: https://mimirwiki.com/it/wiki/fc-barcelona
+  hi: https://mimirwiki.com/hi/wiki/fc-barcelona
+  ar: https://mimirwiki.com/ar/wiki/fc-barcelona
 ---
 
 # FC Barcelona

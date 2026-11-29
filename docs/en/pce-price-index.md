@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/pce-price-index.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/pce-price-index
+  ja: https://mimirwiki.com/ja/wiki/pce-price-index
+  zh: https://mimirwiki.com/zh/wiki/pce-price-index
+  es: https://mimirwiki.com/es/wiki/pce-price-index
+  de: https://mimirwiki.com/de/wiki/pce-price-index
+  fr: https://mimirwiki.com/fr/wiki/pce-price-index
+  pt: https://mimirwiki.com/pt/wiki/pce-price-index
+  ru: https://mimirwiki.com/ru/wiki/pce-price-index
+  it: https://mimirwiki.com/it/wiki/pce-price-index
+  hi: https://mimirwiki.com/hi/wiki/pce-price-index
+  ar: https://mimirwiki.com/ar/wiki/pce-price-index
 ---
 
 # Personal Consumption Expenditures Price Index

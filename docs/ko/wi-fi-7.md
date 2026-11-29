@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/wi-fi-7
   zh: https://mimirwiki.com/zh/wiki/wi-fi-7
   es: https://mimirwiki.com/es/wiki/wi-fi-7
+  de: https://mimirwiki.com/de/wiki/wi-fi-7
+  fr: https://mimirwiki.com/fr/wiki/wi-fi-7
+  pt: https://mimirwiki.com/pt/wiki/wi-fi-7
+  ru: https://mimirwiki.com/ru/wiki/wi-fi-7
+  it: https://mimirwiki.com/it/wiki/wi-fi-7
+  hi: https://mimirwiki.com/hi/wiki/wi-fi-7
+  ar: https://mimirwiki.com/ar/wiki/wi-fi-7
 ---
 
 # 와이파이 7 (Wi-Fi 7, IEEE 802.11be)

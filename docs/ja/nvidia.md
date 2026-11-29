@@ -18,6 +18,7 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/nvidia
   zh: https://mimirwiki.com/zh/wiki/nvidia
   es: https://mimirwiki.com/es/wiki/nvidia
+  hi: https://mimirwiki.com/hi/wiki/nvidia
 ---
 
 # NVIDIA

@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/playstation-plus.jsonld
 translations:
   en: https://mimirwiki.com/wiki/playstation-plus
+  ja: https://mimirwiki.com/ja/wiki/playstation-plus
+  zh: https://mimirwiki.com/zh/wiki/playstation-plus
+  es: https://mimirwiki.com/es/wiki/playstation-plus
+  de: https://mimirwiki.com/de/wiki/playstation-plus
+  fr: https://mimirwiki.com/fr/wiki/playstation-plus
+  pt: https://mimirwiki.com/pt/wiki/playstation-plus
+  ru: https://mimirwiki.com/ru/wiki/playstation-plus
+  it: https://mimirwiki.com/it/wiki/playstation-plus
+  hi: https://mimirwiki.com/hi/wiki/playstation-plus
+  ar: https://mimirwiki.com/ar/wiki/playstation-plus
 ---
 
 # PlayStation Plus

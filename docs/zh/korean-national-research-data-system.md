@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/korean-national-research-data-system
   ja: https://mimirwiki.com/ja/wiki/korean-national-research-data-system
   es: https://mimirwiki.com/es/wiki/korean-national-research-data-system
+  de: https://mimirwiki.com/de/wiki/korean-national-research-data-system
+  fr: https://mimirwiki.com/fr/wiki/korean-national-research-data-system
+  pt: https://mimirwiki.com/pt/wiki/korean-national-research-data-system
+  ru: https://mimirwiki.com/ru/wiki/korean-national-research-data-system
+  it: https://mimirwiki.com/it/wiki/korean-national-research-data-system
+  hi: https://mimirwiki.com/hi/wiki/korean-national-research-data-system
+  ar: https://mimirwiki.com/ar/wiki/korean-national-research-data-system
 ---
 
 # 韩国国家研究数据系统

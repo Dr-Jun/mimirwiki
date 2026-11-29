@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/black-friday
   ja: https://mimirwiki.com/ja/wiki/black-friday
   zh: https://mimirwiki.com/zh/wiki/black-friday
+  de: https://mimirwiki.com/de/wiki/black-friday
+  fr: https://mimirwiki.com/fr/wiki/black-friday
+  pt: https://mimirwiki.com/pt/wiki/black-friday
+  ru: https://mimirwiki.com/ru/wiki/black-friday
+  it: https://mimirwiki.com/it/wiki/black-friday
+  hi: https://mimirwiki.com/hi/wiki/black-friday
+  ar: https://mimirwiki.com/ar/wiki/black-friday
 ---
 
 # Black Friday

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/gemini-4-neon
   ja: https://mimirwiki.com/ja/wiki/gemini-4-neon
   zh: https://mimirwiki.com/zh/wiki/gemini-4-neon
+  de: https://mimirwiki.com/de/wiki/gemini-4-neon
+  fr: https://mimirwiki.com/fr/wiki/gemini-4-neon
+  pt: https://mimirwiki.com/pt/wiki/gemini-4-neon
+  ru: https://mimirwiki.com/ru/wiki/gemini-4-neon
+  it: https://mimirwiki.com/it/wiki/gemini-4-neon
+  hi: https://mimirwiki.com/hi/wiki/gemini-4-neon
+  ar: https://mimirwiki.com/ar/wiki/gemini-4-neon
 ---
 
 # Gemini 4 Neon

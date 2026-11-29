@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/social-security-full-retirement-age
   ja: https://mimirwiki.com/ja/wiki/social-security-full-retirement-age
   zh: https://mimirwiki.com/zh/wiki/social-security-full-retirement-age
+  de: https://mimirwiki.com/de/wiki/social-security-full-retirement-age
+  fr: https://mimirwiki.com/fr/wiki/social-security-full-retirement-age
+  pt: https://mimirwiki.com/pt/wiki/social-security-full-retirement-age
+  ru: https://mimirwiki.com/ru/wiki/social-security-full-retirement-age
+  it: https://mimirwiki.com/it/wiki/social-security-full-retirement-age
+  hi: https://mimirwiki.com/hi/wiki/social-security-full-retirement-age
+  ar: https://mimirwiki.com/ar/wiki/social-security-full-retirement-age
 ---
 
 # Edad de Jubilación Plena del Seguro Social (Social Security Full Retirement Age)

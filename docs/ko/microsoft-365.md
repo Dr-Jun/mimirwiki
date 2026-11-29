@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/microsoft-365.jsonld
 translations:
   en: https://mimirwiki.com/wiki/microsoft-365
+  ja: https://mimirwiki.com/ja/wiki/microsoft-365
+  zh: https://mimirwiki.com/zh/wiki/microsoft-365
+  es: https://mimirwiki.com/es/wiki/microsoft-365
+  de: https://mimirwiki.com/de/wiki/microsoft-365
+  fr: https://mimirwiki.com/fr/wiki/microsoft-365
+  pt: https://mimirwiki.com/pt/wiki/microsoft-365
+  ru: https://mimirwiki.com/ru/wiki/microsoft-365
+  it: https://mimirwiki.com/it/wiki/microsoft-365
+  hi: https://mimirwiki.com/hi/wiki/microsoft-365
+  ar: https://mimirwiki.com/ar/wiki/microsoft-365
 ---
 
 # Microsoft 365

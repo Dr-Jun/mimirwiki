@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/nppes-npi-registry
   zh: https://mimirwiki.com/zh/wiki/nppes-npi-registry
   es: https://mimirwiki.com/es/wiki/nppes-npi-registry
+  de: https://mimirwiki.com/de/wiki/nppes-npi-registry
+  fr: https://mimirwiki.com/fr/wiki/nppes-npi-registry
+  pt: https://mimirwiki.com/pt/wiki/nppes-npi-registry
+  ru: https://mimirwiki.com/ru/wiki/nppes-npi-registry
+  it: https://mimirwiki.com/it/wiki/nppes-npi-registry
+  hi: https://mimirwiki.com/hi/wiki/nppes-npi-registry
+  ar: https://mimirwiki.com/ar/wiki/nppes-npi-registry
 ---
 
 # NPPES와 국가 의료 제공자 식별번호(NPI)

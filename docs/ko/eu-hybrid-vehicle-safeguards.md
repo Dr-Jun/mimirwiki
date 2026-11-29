@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/eu-hybrid-vehicle-safeguards
   zh: https://mimirwiki.com/zh/wiki/eu-hybrid-vehicle-safeguards
   es: https://mimirwiki.com/es/wiki/eu-hybrid-vehicle-safeguards
+  de: https://mimirwiki.com/de/wiki/eu-hybrid-vehicle-safeguards
+  fr: https://mimirwiki.com/fr/wiki/eu-hybrid-vehicle-safeguards
+  pt: https://mimirwiki.com/pt/wiki/eu-hybrid-vehicle-safeguards
+  ru: https://mimirwiki.com/ru/wiki/eu-hybrid-vehicle-safeguards
+  it: https://mimirwiki.com/it/wiki/eu-hybrid-vehicle-safeguards
+  hi: https://mimirwiki.com/hi/wiki/eu-hybrid-vehicle-safeguards
+  ar: https://mimirwiki.com/ar/wiki/eu-hybrid-vehicle-safeguards
 ---
 
 # EU 하이브리드차 수입 세이프가드 (EU Hybrid Vehicle Safeguards)

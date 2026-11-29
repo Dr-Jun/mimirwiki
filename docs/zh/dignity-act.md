@@ -17,6 +17,14 @@ translations:
   en: https://mimirwiki.com/wiki/dignity-act
   ko: https://mimirwiki.com/ko/wiki/dignity-act
   ja: https://mimirwiki.com/ja/wiki/dignity-act
+  es: https://mimirwiki.com/es/wiki/dignity-act
+  de: https://mimirwiki.com/de/wiki/dignity-act
+  fr: https://mimirwiki.com/fr/wiki/dignity-act
+  pt: https://mimirwiki.com/pt/wiki/dignity-act
+  ru: https://mimirwiki.com/ru/wiki/dignity-act
+  it: https://mimirwiki.com/it/wiki/dignity-act
+  hi: https://mimirwiki.com/hi/wiki/dignity-act
+  ar: https://mimirwiki.com/ar/wiki/dignity-act
 ---
 
 # 尊严法案（Dignity Act，H.R. 4393）

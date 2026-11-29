@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/rust-programming-language
   ja: https://mimirwiki.com/ja/wiki/rust-programming-language
   es: https://mimirwiki.com/es/wiki/rust-programming-language
+  de: https://mimirwiki.com/de/wiki/rust-programming-language
+  fr: https://mimirwiki.com/fr/wiki/rust-programming-language
+  pt: https://mimirwiki.com/pt/wiki/rust-programming-language
+  ru: https://mimirwiki.com/ru/wiki/rust-programming-language
+  it: https://mimirwiki.com/it/wiki/rust-programming-language
+  hi: https://mimirwiki.com/hi/wiki/rust-programming-language
+  ar: https://mimirwiki.com/ar/wiki/rust-programming-language
 ---
 
 # Rust（编程语言）

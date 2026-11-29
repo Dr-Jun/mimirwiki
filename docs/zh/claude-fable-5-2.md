@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/claude-fable-5-2
   ja: https://mimirwiki.com/ja/wiki/claude-fable-5-2
   es: https://mimirwiki.com/es/wiki/claude-fable-5-2
+  de: https://mimirwiki.com/de/wiki/claude-fable-5-2
+  fr: https://mimirwiki.com/fr/wiki/claude-fable-5-2
+  pt: https://mimirwiki.com/pt/wiki/claude-fable-5-2
+  ru: https://mimirwiki.com/ru/wiki/claude-fable-5-2
+  it: https://mimirwiki.com/it/wiki/claude-fable-5-2
+  hi: https://mimirwiki.com/hi/wiki/claude-fable-5-2
+  ar: https://mimirwiki.com/ar/wiki/claude-fable-5-2
 ---
 
 # Claude Fable 5.2

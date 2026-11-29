@@ -15,7 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/voyager-1.jsonld
 translations:
   en: https://mimirwiki.com/wiki/voyager-1
+  ja: https://mimirwiki.com/ja/wiki/voyager-1
+  zh: https://mimirwiki.com/zh/wiki/voyager-1
   es: https://mimirwiki.com/es/wiki/voyager-1
+  de: https://mimirwiki.com/de/wiki/voyager-1
+  fr: https://mimirwiki.com/fr/wiki/voyager-1
+  pt: https://mimirwiki.com/pt/wiki/voyager-1
+  ru: https://mimirwiki.com/ru/wiki/voyager-1
+  it: https://mimirwiki.com/it/wiki/voyager-1
+  hi: https://mimirwiki.com/hi/wiki/voyager-1
+  ar: https://mimirwiki.com/ar/wiki/voyager-1
 ---
 
 # 보이저 1호 (Voyager 1)

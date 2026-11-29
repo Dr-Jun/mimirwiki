@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/planktomya-kiiensis
   ja: https://mimirwiki.com/ja/wiki/planktomya-kiiensis
   zh: https://mimirwiki.com/zh/wiki/planktomya-kiiensis
+  de: https://mimirwiki.com/de/wiki/planktomya-kiiensis
+  fr: https://mimirwiki.com/fr/wiki/planktomya-kiiensis
+  pt: https://mimirwiki.com/pt/wiki/planktomya-kiiensis
+  ru: https://mimirwiki.com/ru/wiki/planktomya-kiiensis
+  it: https://mimirwiki.com/it/wiki/planktomya-kiiensis
+  hi: https://mimirwiki.com/hi/wiki/planktomya-kiiensis
+  ar: https://mimirwiki.com/ar/wiki/planktomya-kiiensis
 ---
 
 # Planktomya kiiensis

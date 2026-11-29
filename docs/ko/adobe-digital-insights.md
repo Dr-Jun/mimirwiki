@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/adobe-digital-insights
   zh: https://mimirwiki.com/zh/wiki/adobe-digital-insights
   es: https://mimirwiki.com/es/wiki/adobe-digital-insights
+  de: https://mimirwiki.com/de/wiki/adobe-digital-insights
+  fr: https://mimirwiki.com/fr/wiki/adobe-digital-insights
+  pt: https://mimirwiki.com/pt/wiki/adobe-digital-insights
+  ru: https://mimirwiki.com/ru/wiki/adobe-digital-insights
+  it: https://mimirwiki.com/it/wiki/adobe-digital-insights
+  hi: https://mimirwiki.com/hi/wiki/adobe-digital-insights
+  ar: https://mimirwiki.com/ar/wiki/adobe-digital-insights
 ---
 
 # 어도비 디지털 인사이트 (Adobe Digital Insights)

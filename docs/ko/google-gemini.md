@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/google-gemini
   zh: https://mimirwiki.com/zh/wiki/google-gemini
   es: https://mimirwiki.com/es/wiki/google-gemini
+  de: https://mimirwiki.com/de/wiki/google-gemini
+  fr: https://mimirwiki.com/fr/wiki/google-gemini
+  pt: https://mimirwiki.com/pt/wiki/google-gemini
+  ru: https://mimirwiki.com/ru/wiki/google-gemini
+  it: https://mimirwiki.com/it/wiki/google-gemini
+  hi: https://mimirwiki.com/hi/wiki/google-gemini
+  ar: https://mimirwiki.com/ar/wiki/google-gemini
 ---
 
 # 구글 제미나이 (Google Gemini)

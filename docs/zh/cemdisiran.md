@@ -18,6 +18,9 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/cemdisiran
   ja: https://mimirwiki.com/ja/wiki/cemdisiran
   es: https://mimirwiki.com/es/wiki/cemdisiran
+  pt: https://mimirwiki.com/pt/wiki/cemdisiran
+  hi: https://mimirwiki.com/hi/wiki/cemdisiran
+  ar: https://mimirwiki.com/ar/wiki/cemdisiran
 ---
 
 # Cemdisiran（Livsayis）

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/foodborne-disease-outbreak-surveillance-system
   zh: https://mimirwiki.com/zh/wiki/foodborne-disease-outbreak-surveillance-system
   es: https://mimirwiki.com/es/wiki/foodborne-disease-outbreak-surveillance-system
+  de: https://mimirwiki.com/de/wiki/foodborne-disease-outbreak-surveillance-system
+  fr: https://mimirwiki.com/fr/wiki/foodborne-disease-outbreak-surveillance-system
+  pt: https://mimirwiki.com/pt/wiki/foodborne-disease-outbreak-surveillance-system
+  ru: https://mimirwiki.com/ru/wiki/foodborne-disease-outbreak-surveillance-system
+  it: https://mimirwiki.com/it/wiki/foodborne-disease-outbreak-surveillance-system
+  hi: https://mimirwiki.com/hi/wiki/foodborne-disease-outbreak-surveillance-system
+  ar: https://mimirwiki.com/ar/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
 # 食品由来疾病アウトブレイク監視システム（FDOSS）

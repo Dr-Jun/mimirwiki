@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/openai
   ja: https://mimirwiki.com/ja/wiki/openai
   zh: https://mimirwiki.com/zh/wiki/openai
+  de: https://mimirwiki.com/de/wiki/openai
+  fr: https://mimirwiki.com/fr/wiki/openai
+  pt: https://mimirwiki.com/pt/wiki/openai
+  ru: https://mimirwiki.com/ru/wiki/openai
+  it: https://mimirwiki.com/it/wiki/openai
+  hi: https://mimirwiki.com/hi/wiki/openai
+  ar: https://mimirwiki.com/ar/wiki/openai
 ---
 
 # OpenAI

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/inkling-2-mini
   zh: https://mimirwiki.com/zh/wiki/inkling-2-mini
   es: https://mimirwiki.com/es/wiki/inkling-2-mini
+  de: https://mimirwiki.com/de/wiki/inkling-2-mini
+  fr: https://mimirwiki.com/fr/wiki/inkling-2-mini
+  pt: https://mimirwiki.com/pt/wiki/inkling-2-mini
+  ru: https://mimirwiki.com/ru/wiki/inkling-2-mini
+  it: https://mimirwiki.com/it/wiki/inkling-2-mini
+  hi: https://mimirwiki.com/hi/wiki/inkling-2-mini
+  ar: https://mimirwiki.com/ar/wiki/inkling-2-mini
 ---
 
 # Inkling 2 Mini

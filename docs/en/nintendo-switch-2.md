@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/nintendo-switch-2
   zh: https://mimirwiki.com/zh/wiki/nintendo-switch-2
   es: https://mimirwiki.com/es/wiki/nintendo-switch-2
+  de: https://mimirwiki.com/de/wiki/nintendo-switch-2
+  fr: https://mimirwiki.com/fr/wiki/nintendo-switch-2
+  pt: https://mimirwiki.com/pt/wiki/nintendo-switch-2
+  ru: https://mimirwiki.com/ru/wiki/nintendo-switch-2
+  it: https://mimirwiki.com/it/wiki/nintendo-switch-2
+  hi: https://mimirwiki.com/hi/wiki/nintendo-switch-2
+  ar: https://mimirwiki.com/ar/wiki/nintendo-switch-2
 ---
 
 # Nintendo Switch 2

@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/arsenal-fc
   zh: https://mimirwiki.com/zh/wiki/arsenal-fc
   es: https://mimirwiki.com/es/wiki/arsenal-fc
+  de: https://mimirwiki.com/de/wiki/arsenal-fc
+  fr: https://mimirwiki.com/fr/wiki/arsenal-fc
+  pt: https://mimirwiki.com/pt/wiki/arsenal-fc
+  ru: https://mimirwiki.com/ru/wiki/arsenal-fc
+  it: https://mimirwiki.com/it/wiki/arsenal-fc
+  hi: https://mimirwiki.com/hi/wiki/arsenal-fc
+  ar: https://mimirwiki.com/ar/wiki/arsenal-fc
 ---
 
 # Arsenal FC

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/claude-opus-5-5
   ja: https://mimirwiki.com/ja/wiki/claude-opus-5-5
   zh: https://mimirwiki.com/zh/wiki/claude-opus-5-5
+  de: https://mimirwiki.com/de/wiki/claude-opus-5-5
+  fr: https://mimirwiki.com/fr/wiki/claude-opus-5-5
+  pt: https://mimirwiki.com/pt/wiki/claude-opus-5-5
+  ru: https://mimirwiki.com/ru/wiki/claude-opus-5-5
+  it: https://mimirwiki.com/it/wiki/claude-opus-5-5
+  hi: https://mimirwiki.com/hi/wiki/claude-opus-5-5
+  ar: https://mimirwiki.com/ar/wiki/claude-opus-5-5
 ---
 
 # Claude Opus 5.5

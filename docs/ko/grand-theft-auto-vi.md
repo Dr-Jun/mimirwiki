@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/grand-theft-auto-vi
   zh: https://mimirwiki.com/zh/wiki/grand-theft-auto-vi
   es: https://mimirwiki.com/es/wiki/grand-theft-auto-vi
+  de: https://mimirwiki.com/de/wiki/grand-theft-auto-vi
+  fr: https://mimirwiki.com/fr/wiki/grand-theft-auto-vi
+  pt: https://mimirwiki.com/pt/wiki/grand-theft-auto-vi
+  ru: https://mimirwiki.com/ru/wiki/grand-theft-auto-vi
+  it: https://mimirwiki.com/it/wiki/grand-theft-auto-vi
+  hi: https://mimirwiki.com/hi/wiki/grand-theft-auto-vi
+  ar: https://mimirwiki.com/ar/wiki/grand-theft-auto-vi
 ---
 
 # 그랜드 테프트 오토 VI (Grand Theft Auto VI)

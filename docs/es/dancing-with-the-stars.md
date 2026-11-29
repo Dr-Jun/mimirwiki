@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/dancing-with-the-stars
   ja: https://mimirwiki.com/ja/wiki/dancing-with-the-stars
   zh: https://mimirwiki.com/zh/wiki/dancing-with-the-stars
+  de: https://mimirwiki.com/de/wiki/dancing-with-the-stars
+  fr: https://mimirwiki.com/fr/wiki/dancing-with-the-stars
+  pt: https://mimirwiki.com/pt/wiki/dancing-with-the-stars
+  ru: https://mimirwiki.com/ru/wiki/dancing-with-the-stars
+  it: https://mimirwiki.com/it/wiki/dancing-with-the-stars
+  hi: https://mimirwiki.com/hi/wiki/dancing-with-the-stars
+  ar: https://mimirwiki.com/ar/wiki/dancing-with-the-stars
 ---
 
 # Dancing with the Stars

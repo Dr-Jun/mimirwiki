@@ -18,6 +18,9 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/nginx
   zh: https://mimirwiki.com/zh/wiki/nginx
   es: https://mimirwiki.com/es/wiki/nginx
+  it: https://mimirwiki.com/it/wiki/nginx
+  hi: https://mimirwiki.com/hi/wiki/nginx
+  ar: https://mimirwiki.com/ar/wiki/nginx
 ---
 
 # nginx

@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/eu-quantum-act.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/eu-quantum-act
+  ja: https://mimirwiki.com/ja/wiki/eu-quantum-act
+  zh: https://mimirwiki.com/zh/wiki/eu-quantum-act
+  es: https://mimirwiki.com/es/wiki/eu-quantum-act
+  de: https://mimirwiki.com/de/wiki/eu-quantum-act
+  fr: https://mimirwiki.com/fr/wiki/eu-quantum-act
+  pt: https://mimirwiki.com/pt/wiki/eu-quantum-act
+  ru: https://mimirwiki.com/ru/wiki/eu-quantum-act
+  it: https://mimirwiki.com/it/wiki/eu-quantum-act
+  hi: https://mimirwiki.com/hi/wiki/eu-quantum-act
+  ar: https://mimirwiki.com/ar/wiki/eu-quantum-act
 ---
 
 # EU Quantum Act

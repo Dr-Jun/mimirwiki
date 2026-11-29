@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/meta-muse
   zh: https://mimirwiki.com/zh/wiki/meta-muse
   es: https://mimirwiki.com/es/wiki/meta-muse
+  de: https://mimirwiki.com/de/wiki/meta-muse
+  fr: https://mimirwiki.com/fr/wiki/meta-muse
+  pt: https://mimirwiki.com/pt/wiki/meta-muse
+  ru: https://mimirwiki.com/ru/wiki/meta-muse
+  it: https://mimirwiki.com/it/wiki/meta-muse
+  hi: https://mimirwiki.com/hi/wiki/meta-muse
+  ar: https://mimirwiki.com/ar/wiki/meta-muse
 ---
 
 # 메타 뮤즈 (Meta Muse)

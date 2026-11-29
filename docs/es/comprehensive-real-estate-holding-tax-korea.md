@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/comprehensive-real-estate-holding-tax-korea
   ja: https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea
   zh: https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea
+  de: https://mimirwiki.com/de/wiki/comprehensive-real-estate-holding-tax-korea
+  fr: https://mimirwiki.com/fr/wiki/comprehensive-real-estate-holding-tax-korea
+  pt: https://mimirwiki.com/pt/wiki/comprehensive-real-estate-holding-tax-korea
+  ru: https://mimirwiki.com/ru/wiki/comprehensive-real-estate-holding-tax-korea
+  it: https://mimirwiki.com/it/wiki/comprehensive-real-estate-holding-tax-korea
+  hi: https://mimirwiki.com/hi/wiki/comprehensive-real-estate-holding-tax-korea
+  ar: https://mimirwiki.com/ar/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 # Impuesto Integral sobre Bienes Inmuebles de Corea del Sur (Comprehensive Real Estate Holding Tax)

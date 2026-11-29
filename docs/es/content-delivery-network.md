@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/content-delivery-network
   ja: https://mimirwiki.com/ja/wiki/content-delivery-network
   zh: https://mimirwiki.com/zh/wiki/content-delivery-network
+  de: https://mimirwiki.com/de/wiki/content-delivery-network
+  fr: https://mimirwiki.com/fr/wiki/content-delivery-network
+  pt: https://mimirwiki.com/pt/wiki/content-delivery-network
+  ru: https://mimirwiki.com/ru/wiki/content-delivery-network
+  it: https://mimirwiki.com/it/wiki/content-delivery-network
+  hi: https://mimirwiki.com/hi/wiki/content-delivery-network
+  ar: https://mimirwiki.com/ar/wiki/content-delivery-network
 ---
 
 # Red de distribución de contenidos

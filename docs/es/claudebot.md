@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/claudebot
   ja: https://mimirwiki.com/ja/wiki/claudebot
   zh: https://mimirwiki.com/zh/wiki/claudebot
+  de: https://mimirwiki.com/de/wiki/claudebot
+  fr: https://mimirwiki.com/fr/wiki/claudebot
+  pt: https://mimirwiki.com/pt/wiki/claudebot
+  ru: https://mimirwiki.com/ru/wiki/claudebot
+  it: https://mimirwiki.com/it/wiki/claudebot
+  hi: https://mimirwiki.com/hi/wiki/claudebot
+  ar: https://mimirwiki.com/ar/wiki/claudebot
 ---
 
 # ClaudeBot

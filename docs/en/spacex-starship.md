@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/spacex-starship
   zh: https://mimirwiki.com/zh/wiki/spacex-starship
   es: https://mimirwiki.com/es/wiki/spacex-starship
+  de: https://mimirwiki.com/de/wiki/spacex-starship
+  fr: https://mimirwiki.com/fr/wiki/spacex-starship
+  pt: https://mimirwiki.com/pt/wiki/spacex-starship
+  ru: https://mimirwiki.com/ru/wiki/spacex-starship
+  it: https://mimirwiki.com/it/wiki/spacex-starship
+  hi: https://mimirwiki.com/hi/wiki/spacex-starship
+  ar: https://mimirwiki.com/ar/wiki/spacex-starship
 ---
 
 # SpaceX Starship

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/canada-ai-compute-access-fund
   ja: https://mimirwiki.com/ja/wiki/canada-ai-compute-access-fund
   es: https://mimirwiki.com/es/wiki/canada-ai-compute-access-fund
+  de: https://mimirwiki.com/de/wiki/canada-ai-compute-access-fund
+  fr: https://mimirwiki.com/fr/wiki/canada-ai-compute-access-fund
+  pt: https://mimirwiki.com/pt/wiki/canada-ai-compute-access-fund
+  ru: https://mimirwiki.com/ru/wiki/canada-ai-compute-access-fund
+  it: https://mimirwiki.com/it/wiki/canada-ai-compute-access-fund
+  hi: https://mimirwiki.com/hi/wiki/canada-ai-compute-access-fund
+  ar: https://mimirwiki.com/ar/wiki/canada-ai-compute-access-fund
 ---
 
 # AI算力接入基金

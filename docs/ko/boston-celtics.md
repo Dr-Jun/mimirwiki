@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/boston-celtics
   zh: https://mimirwiki.com/zh/wiki/boston-celtics
   es: https://mimirwiki.com/es/wiki/boston-celtics
+  de: https://mimirwiki.com/de/wiki/boston-celtics
+  fr: https://mimirwiki.com/fr/wiki/boston-celtics
+  pt: https://mimirwiki.com/pt/wiki/boston-celtics
+  ru: https://mimirwiki.com/ru/wiki/boston-celtics
+  it: https://mimirwiki.com/it/wiki/boston-celtics
+  hi: https://mimirwiki.com/hi/wiki/boston-celtics
+  ar: https://mimirwiki.com/ar/wiki/boston-celtics
 ---
 
 # 보스턴 셀틱스 (Boston Celtics)

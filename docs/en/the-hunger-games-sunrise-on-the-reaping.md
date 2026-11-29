@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/the-hunger-games-sunrise-on-the-reaping.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/the-hunger-games-sunrise-on-the-reaping
+  ja: https://mimirwiki.com/ja/wiki/the-hunger-games-sunrise-on-the-reaping
+  zh: https://mimirwiki.com/zh/wiki/the-hunger-games-sunrise-on-the-reaping
+  es: https://mimirwiki.com/es/wiki/the-hunger-games-sunrise-on-the-reaping
+  de: https://mimirwiki.com/de/wiki/the-hunger-games-sunrise-on-the-reaping
+  fr: https://mimirwiki.com/fr/wiki/the-hunger-games-sunrise-on-the-reaping
+  pt: https://mimirwiki.com/pt/wiki/the-hunger-games-sunrise-on-the-reaping
+  ru: https://mimirwiki.com/ru/wiki/the-hunger-games-sunrise-on-the-reaping
+  it: https://mimirwiki.com/it/wiki/the-hunger-games-sunrise-on-the-reaping
+  hi: https://mimirwiki.com/hi/wiki/the-hunger-games-sunrise-on-the-reaping
+  ar: https://mimirwiki.com/ar/wiki/the-hunger-games-sunrise-on-the-reaping
 ---
 
 # The Hunger Games: Sunrise on the Reaping

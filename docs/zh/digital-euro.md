@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/digital-euro
   ja: https://mimirwiki.com/ja/wiki/digital-euro
   es: https://mimirwiki.com/es/wiki/digital-euro
+  de: https://mimirwiki.com/de/wiki/digital-euro
+  fr: https://mimirwiki.com/fr/wiki/digital-euro
+  pt: https://mimirwiki.com/pt/wiki/digital-euro
+  ru: https://mimirwiki.com/ru/wiki/digital-euro
+  it: https://mimirwiki.com/it/wiki/digital-euro
+  hi: https://mimirwiki.com/hi/wiki/digital-euro
+  ar: https://mimirwiki.com/ar/wiki/digital-euro
 ---
 
 # 数字欧元

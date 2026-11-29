@@ -16,6 +16,15 @@ alternates:
 translations:
   en: https://mimirwiki.com/wiki/insmed
   ko: https://mimirwiki.com/ko/wiki/insmed
+  ja: https://mimirwiki.com/ja/wiki/insmed
+  zh: https://mimirwiki.com/zh/wiki/insmed
+  de: https://mimirwiki.com/de/wiki/insmed
+  fr: https://mimirwiki.com/fr/wiki/insmed
+  pt: https://mimirwiki.com/pt/wiki/insmed
+  ru: https://mimirwiki.com/ru/wiki/insmed
+  it: https://mimirwiki.com/it/wiki/insmed
+  hi: https://mimirwiki.com/hi/wiki/insmed
+  ar: https://mimirwiki.com/ar/wiki/insmed
 ---
 
 # Insmed Incorporated

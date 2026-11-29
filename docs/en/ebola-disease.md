@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/ebola-disease.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/ebola-disease
+  ja: https://mimirwiki.com/ja/wiki/ebola-disease
+  zh: https://mimirwiki.com/zh/wiki/ebola-disease
+  es: https://mimirwiki.com/es/wiki/ebola-disease
+  de: https://mimirwiki.com/de/wiki/ebola-disease
+  fr: https://mimirwiki.com/fr/wiki/ebola-disease
+  pt: https://mimirwiki.com/pt/wiki/ebola-disease
+  ru: https://mimirwiki.com/ru/wiki/ebola-disease
+  it: https://mimirwiki.com/it/wiki/ebola-disease
+  hi: https://mimirwiki.com/hi/wiki/ebola-disease
+  ar: https://mimirwiki.com/ar/wiki/ebola-disease
 ---
 
 # Ebola disease

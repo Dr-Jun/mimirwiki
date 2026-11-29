@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/small-business-saturday
   zh: https://mimirwiki.com/zh/wiki/small-business-saturday
   es: https://mimirwiki.com/es/wiki/small-business-saturday
+  de: https://mimirwiki.com/de/wiki/small-business-saturday
+  fr: https://mimirwiki.com/fr/wiki/small-business-saturday
+  pt: https://mimirwiki.com/pt/wiki/small-business-saturday
+  ru: https://mimirwiki.com/ru/wiki/small-business-saturday
+  it: https://mimirwiki.com/it/wiki/small-business-saturday
+  hi: https://mimirwiki.com/hi/wiki/small-business-saturday
+  ar: https://mimirwiki.com/ar/wiki/small-business-saturday
 ---
 
 # スモール・ビジネス・サタデー

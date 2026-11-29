@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/chatgpt
   zh: https://mimirwiki.com/zh/wiki/chatgpt
   es: https://mimirwiki.com/es/wiki/chatgpt
+  de: https://mimirwiki.com/de/wiki/chatgpt
+  fr: https://mimirwiki.com/fr/wiki/chatgpt
+  pt: https://mimirwiki.com/pt/wiki/chatgpt
+  ru: https://mimirwiki.com/ru/wiki/chatgpt
+  it: https://mimirwiki.com/it/wiki/chatgpt
+  hi: https://mimirwiki.com/hi/wiki/chatgpt
+  ar: https://mimirwiki.com/ar/wiki/chatgpt
 ---
 
 # ChatGPT

@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/ai-in-financial-services
   zh: https://mimirwiki.com/zh/wiki/ai-in-financial-services
   es: https://mimirwiki.com/es/wiki/ai-in-financial-services
+  de: https://mimirwiki.com/de/wiki/ai-in-financial-services
+  fr: https://mimirwiki.com/fr/wiki/ai-in-financial-services
+  pt: https://mimirwiki.com/pt/wiki/ai-in-financial-services
+  ru: https://mimirwiki.com/ru/wiki/ai-in-financial-services
+  it: https://mimirwiki.com/it/wiki/ai-in-financial-services
+  hi: https://mimirwiki.com/hi/wiki/ai-in-financial-services
+  ar: https://mimirwiki.com/ar/wiki/ai-in-financial-services
 ---
 
 # 금융서비스의 인공지능 (AI in Financial Services)

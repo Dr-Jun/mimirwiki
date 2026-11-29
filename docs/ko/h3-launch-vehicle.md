@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/h3-launch-vehicle
   zh: https://mimirwiki.com/zh/wiki/h3-launch-vehicle
   es: https://mimirwiki.com/es/wiki/h3-launch-vehicle
+  de: https://mimirwiki.com/de/wiki/h3-launch-vehicle
+  fr: https://mimirwiki.com/fr/wiki/h3-launch-vehicle
+  pt: https://mimirwiki.com/pt/wiki/h3-launch-vehicle
+  ru: https://mimirwiki.com/ru/wiki/h3-launch-vehicle
+  it: https://mimirwiki.com/it/wiki/h3-launch-vehicle
+  hi: https://mimirwiki.com/hi/wiki/h3-launch-vehicle
+  ar: https://mimirwiki.com/ar/wiki/h3-launch-vehicle
 ---
 
 # H3 발사체 (H3 Launch Vehicle)

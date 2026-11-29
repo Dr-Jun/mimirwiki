@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/supermoon.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/supermoon
+  ja: https://mimirwiki.com/ja/wiki/supermoon
+  zh: https://mimirwiki.com/zh/wiki/supermoon
+  es: https://mimirwiki.com/es/wiki/supermoon
+  de: https://mimirwiki.com/de/wiki/supermoon
+  fr: https://mimirwiki.com/fr/wiki/supermoon
+  pt: https://mimirwiki.com/pt/wiki/supermoon
+  ru: https://mimirwiki.com/ru/wiki/supermoon
+  it: https://mimirwiki.com/it/wiki/supermoon
+  hi: https://mimirwiki.com/hi/wiki/supermoon
+  ar: https://mimirwiki.com/ar/wiki/supermoon
 ---
 
 # Supermoon

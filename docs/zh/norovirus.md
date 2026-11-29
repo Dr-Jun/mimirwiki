@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/norovirus
   ja: https://mimirwiki.com/ja/wiki/norovirus
   es: https://mimirwiki.com/es/wiki/norovirus
+  de: https://mimirwiki.com/de/wiki/norovirus
+  fr: https://mimirwiki.com/fr/wiki/norovirus
+  pt: https://mimirwiki.com/pt/wiki/norovirus
+  ru: https://mimirwiki.com/ru/wiki/norovirus
+  it: https://mimirwiki.com/it/wiki/norovirus
+  hi: https://mimirwiki.com/hi/wiki/norovirus
+  ar: https://mimirwiki.com/ar/wiki/norovirus
 ---
 
 # 诺如病毒

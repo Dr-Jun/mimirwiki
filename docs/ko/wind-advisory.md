@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/wind-advisory.jsonld
 translations:
   en: https://mimirwiki.com/wiki/wind-advisory
+  ja: https://mimirwiki.com/ja/wiki/wind-advisory
+  zh: https://mimirwiki.com/zh/wiki/wind-advisory
+  es: https://mimirwiki.com/es/wiki/wind-advisory
+  de: https://mimirwiki.com/de/wiki/wind-advisory
+  fr: https://mimirwiki.com/fr/wiki/wind-advisory
+  pt: https://mimirwiki.com/pt/wiki/wind-advisory
+  ru: https://mimirwiki.com/ru/wiki/wind-advisory
+  it: https://mimirwiki.com/it/wiki/wind-advisory
+  hi: https://mimirwiki.com/hi/wiki/wind-advisory
+  ar: https://mimirwiki.com/ar/wiki/wind-advisory
 ---
 
 # 강풍주의보 (Wind Advisory)

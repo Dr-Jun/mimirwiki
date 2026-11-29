@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/el-nino
   ja: https://mimirwiki.com/ja/wiki/el-nino
   es: https://mimirwiki.com/es/wiki/el-nino
+  de: https://mimirwiki.com/de/wiki/el-nino
+  fr: https://mimirwiki.com/fr/wiki/el-nino
+  pt: https://mimirwiki.com/pt/wiki/el-nino
+  ru: https://mimirwiki.com/ru/wiki/el-nino
+  it: https://mimirwiki.com/it/wiki/el-nino
+  hi: https://mimirwiki.com/hi/wiki/el-nino
+  ar: https://mimirwiki.com/ar/wiki/el-nino
 ---
 
 # 厄尔尼诺

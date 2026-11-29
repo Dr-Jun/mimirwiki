@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/miss-universe.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/miss-universe
+  ja: https://mimirwiki.com/ja/wiki/miss-universe
+  zh: https://mimirwiki.com/zh/wiki/miss-universe
+  es: https://mimirwiki.com/es/wiki/miss-universe
+  de: https://mimirwiki.com/de/wiki/miss-universe
+  fr: https://mimirwiki.com/fr/wiki/miss-universe
+  pt: https://mimirwiki.com/pt/wiki/miss-universe
+  ru: https://mimirwiki.com/ru/wiki/miss-universe
+  it: https://mimirwiki.com/it/wiki/miss-universe
+  hi: https://mimirwiki.com/hi/wiki/miss-universe
+  ar: https://mimirwiki.com/ar/wiki/miss-universe
 ---
 
 # Miss Universe

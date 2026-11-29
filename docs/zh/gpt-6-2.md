@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/gpt-6-2
   ja: https://mimirwiki.com/ja/wiki/gpt-6-2
   es: https://mimirwiki.com/es/wiki/gpt-6-2
+  de: https://mimirwiki.com/de/wiki/gpt-6-2
+  fr: https://mimirwiki.com/fr/wiki/gpt-6-2
+  pt: https://mimirwiki.com/pt/wiki/gpt-6-2
+  ru: https://mimirwiki.com/ru/wiki/gpt-6-2
+  it: https://mimirwiki.com/it/wiki/gpt-6-2
+  hi: https://mimirwiki.com/hi/wiki/gpt-6-2
+  ar: https://mimirwiki.com/ar/wiki/gpt-6-2
 ---
 
 # GPT-6.2

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/hyundai-ioniq
   ja: https://mimirwiki.com/ja/wiki/hyundai-ioniq
   es: https://mimirwiki.com/es/wiki/hyundai-ioniq
+  de: https://mimirwiki.com/de/wiki/hyundai-ioniq
+  fr: https://mimirwiki.com/fr/wiki/hyundai-ioniq
+  pt: https://mimirwiki.com/pt/wiki/hyundai-ioniq
+  ru: https://mimirwiki.com/ru/wiki/hyundai-ioniq
+  it: https://mimirwiki.com/it/wiki/hyundai-ioniq
+  hi: https://mimirwiki.com/hi/wiki/hyundai-ioniq
+  ar: https://mimirwiki.com/ar/wiki/hyundai-ioniq
 ---
 
 # 现代 IONIQ (Hyundai IONIQ)

@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/huawei-mate-x8.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/huawei-mate-x8
+  ja: https://mimirwiki.com/ja/wiki/huawei-mate-x8
+  zh: https://mimirwiki.com/zh/wiki/huawei-mate-x8
+  es: https://mimirwiki.com/es/wiki/huawei-mate-x8
+  de: https://mimirwiki.com/de/wiki/huawei-mate-x8
+  fr: https://mimirwiki.com/fr/wiki/huawei-mate-x8
+  pt: https://mimirwiki.com/pt/wiki/huawei-mate-x8
+  ru: https://mimirwiki.com/ru/wiki/huawei-mate-x8
+  it: https://mimirwiki.com/it/wiki/huawei-mate-x8
+  hi: https://mimirwiki.com/hi/wiki/huawei-mate-x8
+  ar: https://mimirwiki.com/ar/wiki/huawei-mate-x8
 ---
 
 # HUAWEI Mate X8

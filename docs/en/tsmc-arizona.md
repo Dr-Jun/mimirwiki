@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/tsmc-arizona.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/tsmc-arizona
+  ja: https://mimirwiki.com/ja/wiki/tsmc-arizona
+  zh: https://mimirwiki.com/zh/wiki/tsmc-arizona
+  es: https://mimirwiki.com/es/wiki/tsmc-arizona
+  de: https://mimirwiki.com/de/wiki/tsmc-arizona
+  fr: https://mimirwiki.com/fr/wiki/tsmc-arizona
+  pt: https://mimirwiki.com/pt/wiki/tsmc-arizona
+  ru: https://mimirwiki.com/ru/wiki/tsmc-arizona
+  it: https://mimirwiki.com/it/wiki/tsmc-arizona
+  hi: https://mimirwiki.com/hi/wiki/tsmc-arizona
+  ar: https://mimirwiki.com/ar/wiki/tsmc-arizona
 ---
 
 # TSMC Arizona

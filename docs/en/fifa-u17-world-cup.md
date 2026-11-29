@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/fifa-u17-world-cup
   zh: https://mimirwiki.com/zh/wiki/fifa-u17-world-cup
   es: https://mimirwiki.com/es/wiki/fifa-u17-world-cup
+  de: https://mimirwiki.com/de/wiki/fifa-u17-world-cup
+  fr: https://mimirwiki.com/fr/wiki/fifa-u17-world-cup
+  pt: https://mimirwiki.com/pt/wiki/fifa-u17-world-cup
+  ru: https://mimirwiki.com/ru/wiki/fifa-u17-world-cup
+  it: https://mimirwiki.com/it/wiki/fifa-u17-world-cup
+  hi: https://mimirwiki.com/hi/wiki/fifa-u17-world-cup
+  ar: https://mimirwiki.com/ar/wiki/fifa-u17-world-cup
 ---
 
 # FIFA U-17 World Cup

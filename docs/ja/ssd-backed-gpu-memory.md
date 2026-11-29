@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/ssd-backed-gpu-memory
   zh: https://mimirwiki.com/zh/wiki/ssd-backed-gpu-memory
   es: https://mimirwiki.com/es/wiki/ssd-backed-gpu-memory
+  de: https://mimirwiki.com/de/wiki/ssd-backed-gpu-memory
+  fr: https://mimirwiki.com/fr/wiki/ssd-backed-gpu-memory
+  pt: https://mimirwiki.com/pt/wiki/ssd-backed-gpu-memory
+  ru: https://mimirwiki.com/ru/wiki/ssd-backed-gpu-memory
+  it: https://mimirwiki.com/it/wiki/ssd-backed-gpu-memory
+  hi: https://mimirwiki.com/hi/wiki/ssd-backed-gpu-memory
+  ar: https://mimirwiki.com/ar/wiki/ssd-backed-gpu-memory
 ---
 
 # SSD搭載GPUメモリ拡張

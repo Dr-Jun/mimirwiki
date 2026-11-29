@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/samsung-electronics-dividends
   ja: https://mimirwiki.com/ja/wiki/samsung-electronics-dividends
   es: https://mimirwiki.com/es/wiki/samsung-electronics-dividends
+  de: https://mimirwiki.com/de/wiki/samsung-electronics-dividends
+  fr: https://mimirwiki.com/fr/wiki/samsung-electronics-dividends
+  pt: https://mimirwiki.com/pt/wiki/samsung-electronics-dividends
+  ru: https://mimirwiki.com/ru/wiki/samsung-electronics-dividends
+  it: https://mimirwiki.com/it/wiki/samsung-electronics-dividends
+  hi: https://mimirwiki.com/hi/wiki/samsung-electronics-dividends
+  ar: https://mimirwiki.com/ar/wiki/samsung-electronics-dividends
 ---
 
 # 三星电子分红

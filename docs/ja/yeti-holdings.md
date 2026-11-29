@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/yeti-holdings
   zh: https://mimirwiki.com/zh/wiki/yeti-holdings
   es: https://mimirwiki.com/es/wiki/yeti-holdings
+  de: https://mimirwiki.com/de/wiki/yeti-holdings
+  fr: https://mimirwiki.com/fr/wiki/yeti-holdings
+  pt: https://mimirwiki.com/pt/wiki/yeti-holdings
+  ru: https://mimirwiki.com/ru/wiki/yeti-holdings
+  it: https://mimirwiki.com/it/wiki/yeti-holdings
+  hi: https://mimirwiki.com/hi/wiki/yeti-holdings
+  ar: https://mimirwiki.com/ar/wiki/yeti-holdings
 ---
 
 # YETIホールディングス（YETI Holdings）

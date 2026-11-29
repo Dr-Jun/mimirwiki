@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/pydantic-pax
   zh: https://mimirwiki.com/zh/wiki/pydantic-pax
   es: https://mimirwiki.com/es/wiki/pydantic-pax
+  de: https://mimirwiki.com/de/wiki/pydantic-pax
+  fr: https://mimirwiki.com/fr/wiki/pydantic-pax
+  pt: https://mimirwiki.com/pt/wiki/pydantic-pax
+  ru: https://mimirwiki.com/ru/wiki/pydantic-pax
+  it: https://mimirwiki.com/it/wiki/pydantic-pax
+  hi: https://mimirwiki.com/hi/wiki/pydantic-pax
+  ar: https://mimirwiki.com/ar/wiki/pydantic-pax
 ---
 
 # Pydantic Pax

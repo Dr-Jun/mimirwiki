@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/1password
   ja: https://mimirwiki.com/ja/wiki/1password
   zh: https://mimirwiki.com/zh/wiki/1password
+  de: https://mimirwiki.com/de/wiki/1password
+  fr: https://mimirwiki.com/fr/wiki/1password
+  pt: https://mimirwiki.com/pt/wiki/1password
+  ru: https://mimirwiki.com/ru/wiki/1password
+  it: https://mimirwiki.com/it/wiki/1password
+  hi: https://mimirwiki.com/hi/wiki/1password
+  ar: https://mimirwiki.com/ar/wiki/1password
 ---
 
 # 1Password

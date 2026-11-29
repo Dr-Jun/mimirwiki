@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/esa-hera.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/esa-hera
+  ja: https://mimirwiki.com/ja/wiki/esa-hera
+  zh: https://mimirwiki.com/zh/wiki/esa-hera
+  es: https://mimirwiki.com/es/wiki/esa-hera
+  de: https://mimirwiki.com/de/wiki/esa-hera
+  fr: https://mimirwiki.com/fr/wiki/esa-hera
+  pt: https://mimirwiki.com/pt/wiki/esa-hera
+  ru: https://mimirwiki.com/ru/wiki/esa-hera
+  it: https://mimirwiki.com/it/wiki/esa-hera
+  hi: https://mimirwiki.com/hi/wiki/esa-hera
+  ar: https://mimirwiki.com/ar/wiki/esa-hera
 ---
 
 # ESA Hera

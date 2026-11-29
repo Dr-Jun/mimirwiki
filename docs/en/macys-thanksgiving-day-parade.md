@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/macys-thanksgiving-day-parade.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/macys-thanksgiving-day-parade
+  ja: https://mimirwiki.com/ja/wiki/macys-thanksgiving-day-parade
+  zh: https://mimirwiki.com/zh/wiki/macys-thanksgiving-day-parade
+  es: https://mimirwiki.com/es/wiki/macys-thanksgiving-day-parade
+  de: https://mimirwiki.com/de/wiki/macys-thanksgiving-day-parade
+  fr: https://mimirwiki.com/fr/wiki/macys-thanksgiving-day-parade
+  pt: https://mimirwiki.com/pt/wiki/macys-thanksgiving-day-parade
+  ru: https://mimirwiki.com/ru/wiki/macys-thanksgiving-day-parade
+  it: https://mimirwiki.com/it/wiki/macys-thanksgiving-day-parade
+  hi: https://mimirwiki.com/hi/wiki/macys-thanksgiving-day-parade
+  ar: https://mimirwiki.com/ar/wiki/macys-thanksgiving-day-parade
 ---
 
 # Macy's Thanksgiving Day Parade

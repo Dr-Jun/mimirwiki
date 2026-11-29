@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/asundexian
   zh: https://mimirwiki.com/zh/wiki/asundexian
   es: https://mimirwiki.com/es/wiki/asundexian
+  de: https://mimirwiki.com/de/wiki/asundexian
+  fr: https://mimirwiki.com/fr/wiki/asundexian
+  pt: https://mimirwiki.com/pt/wiki/asundexian
+  ru: https://mimirwiki.com/ru/wiki/asundexian
+  it: https://mimirwiki.com/it/wiki/asundexian
+  hi: https://mimirwiki.com/hi/wiki/asundexian
+  ar: https://mimirwiki.com/ar/wiki/asundexian
 ---
 
 # Asundexian

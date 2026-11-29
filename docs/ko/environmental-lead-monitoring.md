@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/environmental-lead-monitoring.jsonld
 translations:
   en: https://mimirwiki.com/wiki/environmental-lead-monitoring
+  ja: https://mimirwiki.com/ja/wiki/environmental-lead-monitoring
+  zh: https://mimirwiki.com/zh/wiki/environmental-lead-monitoring
+  es: https://mimirwiki.com/es/wiki/environmental-lead-monitoring
+  de: https://mimirwiki.com/de/wiki/environmental-lead-monitoring
+  fr: https://mimirwiki.com/fr/wiki/environmental-lead-monitoring
+  pt: https://mimirwiki.com/pt/wiki/environmental-lead-monitoring
+  ru: https://mimirwiki.com/ru/wiki/environmental-lead-monitoring
+  it: https://mimirwiki.com/it/wiki/environmental-lead-monitoring
+  hi: https://mimirwiki.com/hi/wiki/environmental-lead-monitoring
+  ar: https://mimirwiki.com/ar/wiki/environmental-lead-monitoring
 ---
 
 # 환경 중 납 모니터링

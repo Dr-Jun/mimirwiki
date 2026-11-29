@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/cursor
   ja: https://mimirwiki.com/ja/wiki/cursor
   zh: https://mimirwiki.com/zh/wiki/cursor
+  de: https://mimirwiki.com/de/wiki/cursor
+  fr: https://mimirwiki.com/fr/wiki/cursor
+  pt: https://mimirwiki.com/pt/wiki/cursor
+  ru: https://mimirwiki.com/ru/wiki/cursor
+  it: https://mimirwiki.com/it/wiki/cursor
+  hi: https://mimirwiki.com/hi/wiki/cursor
+  ar: https://mimirwiki.com/ar/wiki/cursor
 ---
 
 # Cursor

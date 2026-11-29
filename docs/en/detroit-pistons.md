@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/detroit-pistons.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/detroit-pistons
+  ja: https://mimirwiki.com/ja/wiki/detroit-pistons
+  zh: https://mimirwiki.com/zh/wiki/detroit-pistons
+  es: https://mimirwiki.com/es/wiki/detroit-pistons
+  de: https://mimirwiki.com/de/wiki/detroit-pistons
+  fr: https://mimirwiki.com/fr/wiki/detroit-pistons
+  pt: https://mimirwiki.com/pt/wiki/detroit-pistons
+  ru: https://mimirwiki.com/ru/wiki/detroit-pistons
+  it: https://mimirwiki.com/it/wiki/detroit-pistons
+  hi: https://mimirwiki.com/hi/wiki/detroit-pistons
+  ar: https://mimirwiki.com/ar/wiki/detroit-pistons
 ---
 
 # Detroit Pistons

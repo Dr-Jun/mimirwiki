@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/national-rare-disease-designation-korea.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/national-rare-disease-designation-korea
+  ja: https://mimirwiki.com/ja/wiki/national-rare-disease-designation-korea
+  zh: https://mimirwiki.com/zh/wiki/national-rare-disease-designation-korea
+  es: https://mimirwiki.com/es/wiki/national-rare-disease-designation-korea
+  de: https://mimirwiki.com/de/wiki/national-rare-disease-designation-korea
+  fr: https://mimirwiki.com/fr/wiki/national-rare-disease-designation-korea
+  pt: https://mimirwiki.com/pt/wiki/national-rare-disease-designation-korea
+  ru: https://mimirwiki.com/ru/wiki/national-rare-disease-designation-korea
+  it: https://mimirwiki.com/it/wiki/national-rare-disease-designation-korea
+  hi: https://mimirwiki.com/hi/wiki/national-rare-disease-designation-korea
+  ar: https://mimirwiki.com/ar/wiki/national-rare-disease-designation-korea
 ---
 
 # National Rare Disease Designation System (South Korea)

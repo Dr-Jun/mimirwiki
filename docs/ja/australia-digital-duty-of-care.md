@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/australia-digital-duty-of-care
   zh: https://mimirwiki.com/zh/wiki/australia-digital-duty-of-care
   es: https://mimirwiki.com/es/wiki/australia-digital-duty-of-care
+  de: https://mimirwiki.com/de/wiki/australia-digital-duty-of-care
+  fr: https://mimirwiki.com/fr/wiki/australia-digital-duty-of-care
+  pt: https://mimirwiki.com/pt/wiki/australia-digital-duty-of-care
+  ru: https://mimirwiki.com/ru/wiki/australia-digital-duty-of-care
+  it: https://mimirwiki.com/it/wiki/australia-digital-duty-of-care
+  hi: https://mimirwiki.com/hi/wiki/australia-digital-duty-of-care
+  ar: https://mimirwiki.com/ar/wiki/australia-digital-duty-of-care
 ---
 
 # オーストラリアのデジタル注意義務（Digital Duty of Care）

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/shakealert
   ja: https://mimirwiki.com/ja/wiki/shakealert
   es: https://mimirwiki.com/es/wiki/shakealert
+  de: https://mimirwiki.com/de/wiki/shakealert
+  fr: https://mimirwiki.com/fr/wiki/shakealert
+  pt: https://mimirwiki.com/pt/wiki/shakealert
+  ru: https://mimirwiki.com/ru/wiki/shakealert
+  it: https://mimirwiki.com/it/wiki/shakealert
+  hi: https://mimirwiki.com/hi/wiki/shakealert
+  ar: https://mimirwiki.com/ar/wiki/shakealert
 ---
 
 # ShakeAlert 地震预警系统

@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/microsoft-copilot
   zh: https://mimirwiki.com/zh/wiki/microsoft-copilot
   es: https://mimirwiki.com/es/wiki/microsoft-copilot
+  de: https://mimirwiki.com/de/wiki/microsoft-copilot
+  fr: https://mimirwiki.com/fr/wiki/microsoft-copilot
+  pt: https://mimirwiki.com/pt/wiki/microsoft-copilot
+  ru: https://mimirwiki.com/ru/wiki/microsoft-copilot
+  it: https://mimirwiki.com/it/wiki/microsoft-copilot
+  hi: https://mimirwiki.com/hi/wiki/microsoft-copilot
+  ar: https://mimirwiki.com/ar/wiki/microsoft-copilot
 ---
 
 # 마이크로소프트 코파일럿 (Microsoft Copilot)

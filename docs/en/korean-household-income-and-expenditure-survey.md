@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/korean-household-income-and-expenditure-survey.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/korean-household-income-and-expenditure-survey
+  ja: https://mimirwiki.com/ja/wiki/korean-household-income-and-expenditure-survey
+  zh: https://mimirwiki.com/zh/wiki/korean-household-income-and-expenditure-survey
+  es: https://mimirwiki.com/es/wiki/korean-household-income-and-expenditure-survey
+  de: https://mimirwiki.com/de/wiki/korean-household-income-and-expenditure-survey
+  fr: https://mimirwiki.com/fr/wiki/korean-household-income-and-expenditure-survey
+  pt: https://mimirwiki.com/pt/wiki/korean-household-income-and-expenditure-survey
+  ru: https://mimirwiki.com/ru/wiki/korean-household-income-and-expenditure-survey
+  it: https://mimirwiki.com/it/wiki/korean-household-income-and-expenditure-survey
+  hi: https://mimirwiki.com/hi/wiki/korean-household-income-and-expenditure-survey
+  ar: https://mimirwiki.com/ar/wiki/korean-household-income-and-expenditure-survey
 ---
 
 # Household Income and Expenditure Survey (South Korea)

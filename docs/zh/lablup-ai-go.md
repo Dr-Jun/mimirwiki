@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/lablup-ai-go
   ja: https://mimirwiki.com/ja/wiki/lablup-ai-go
   es: https://mimirwiki.com/es/wiki/lablup-ai-go
+  de: https://mimirwiki.com/de/wiki/lablup-ai-go
+  fr: https://mimirwiki.com/fr/wiki/lablup-ai-go
+  pt: https://mimirwiki.com/pt/wiki/lablup-ai-go
+  ru: https://mimirwiki.com/ru/wiki/lablup-ai-go
+  it: https://mimirwiki.com/it/wiki/lablup-ai-go
+  hi: https://mimirwiki.com/hi/wiki/lablup-ai-go
+  ar: https://mimirwiki.com/ar/wiki/lablup-ai-go
 ---
 
 # Lablup AI:GO

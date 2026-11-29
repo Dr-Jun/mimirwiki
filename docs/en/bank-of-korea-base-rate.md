@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/bank-of-korea-base-rate
   zh: https://mimirwiki.com/zh/wiki/bank-of-korea-base-rate
   es: https://mimirwiki.com/es/wiki/bank-of-korea-base-rate
+  de: https://mimirwiki.com/de/wiki/bank-of-korea-base-rate
+  fr: https://mimirwiki.com/fr/wiki/bank-of-korea-base-rate
+  pt: https://mimirwiki.com/pt/wiki/bank-of-korea-base-rate
+  ru: https://mimirwiki.com/ru/wiki/bank-of-korea-base-rate
+  it: https://mimirwiki.com/it/wiki/bank-of-korea-base-rate
+  hi: https://mimirwiki.com/hi/wiki/bank-of-korea-base-rate
+  ar: https://mimirwiki.com/ar/wiki/bank-of-korea-base-rate
 ---
 
 # Bank of Korea Base Rate

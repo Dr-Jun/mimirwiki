@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/seasonal-influenza-surveillance-korea
   ja: https://mimirwiki.com/ja/wiki/seasonal-influenza-surveillance-korea
   zh: https://mimirwiki.com/zh/wiki/seasonal-influenza-surveillance-korea
+  de: https://mimirwiki.com/de/wiki/seasonal-influenza-surveillance-korea
+  fr: https://mimirwiki.com/fr/wiki/seasonal-influenza-surveillance-korea
+  pt: https://mimirwiki.com/pt/wiki/seasonal-influenza-surveillance-korea
+  ru: https://mimirwiki.com/ru/wiki/seasonal-influenza-surveillance-korea
+  it: https://mimirwiki.com/it/wiki/seasonal-influenza-surveillance-korea
+  hi: https://mimirwiki.com/hi/wiki/seasonal-influenza-surveillance-korea
+  ar: https://mimirwiki.com/ar/wiki/seasonal-influenza-surveillance-korea
 ---
 
 # Vigilancia de la influenza estacional en Corea del Sur

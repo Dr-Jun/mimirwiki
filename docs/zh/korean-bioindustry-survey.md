@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/korean-bioindustry-survey
   ja: https://mimirwiki.com/ja/wiki/korean-bioindustry-survey
   es: https://mimirwiki.com/es/wiki/korean-bioindustry-survey
+  de: https://mimirwiki.com/de/wiki/korean-bioindustry-survey
+  fr: https://mimirwiki.com/fr/wiki/korean-bioindustry-survey
+  pt: https://mimirwiki.com/pt/wiki/korean-bioindustry-survey
+  ru: https://mimirwiki.com/ru/wiki/korean-bioindustry-survey
+  it: https://mimirwiki.com/it/wiki/korean-bioindustry-survey
+  hi: https://mimirwiki.com/hi/wiki/korean-bioindustry-survey
+  ar: https://mimirwiki.com/ar/wiki/korean-bioindustry-survey
 ---
 
 # 韩国生物产业实态调查（South Korean Bioindustry Survey）

@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/iphone-duo
   zh: https://mimirwiki.com/zh/wiki/iphone-duo
   es: https://mimirwiki.com/es/wiki/iphone-duo
+  de: https://mimirwiki.com/de/wiki/iphone-duo
+  fr: https://mimirwiki.com/fr/wiki/iphone-duo
+  pt: https://mimirwiki.com/pt/wiki/iphone-duo
+  ru: https://mimirwiki.com/ru/wiki/iphone-duo
+  it: https://mimirwiki.com/it/wiki/iphone-duo
+  hi: https://mimirwiki.com/hi/wiki/iphone-duo
+  ar: https://mimirwiki.com/ar/wiki/iphone-duo
 ---
 
 # iPhone Duo

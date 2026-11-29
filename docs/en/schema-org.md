@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/schema-org
   zh: https://mimirwiki.com/zh/wiki/schema-org
   es: https://mimirwiki.com/es/wiki/schema-org
+  de: https://mimirwiki.com/de/wiki/schema-org
+  fr: https://mimirwiki.com/fr/wiki/schema-org
+  pt: https://mimirwiki.com/pt/wiki/schema-org
+  ru: https://mimirwiki.com/ru/wiki/schema-org
+  it: https://mimirwiki.com/it/wiki/schema-org
+  hi: https://mimirwiki.com/hi/wiki/schema-org
+  ar: https://mimirwiki.com/ar/wiki/schema-org
 ---
 
 # Schema.org

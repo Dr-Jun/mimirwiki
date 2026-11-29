@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/united-fidelity-bank
   ja: https://mimirwiki.com/ja/wiki/united-fidelity-bank
   es: https://mimirwiki.com/es/wiki/united-fidelity-bank
+  de: https://mimirwiki.com/de/wiki/united-fidelity-bank
+  fr: https://mimirwiki.com/fr/wiki/united-fidelity-bank
+  pt: https://mimirwiki.com/pt/wiki/united-fidelity-bank
+  ru: https://mimirwiki.com/ru/wiki/united-fidelity-bank
+  it: https://mimirwiki.com/it/wiki/united-fidelity-bank
+  hi: https://mimirwiki.com/hi/wiki/united-fidelity-bank
+  ar: https://mimirwiki.com/ar/wiki/united-fidelity-bank
 ---
 
 # United Fidelity Bank

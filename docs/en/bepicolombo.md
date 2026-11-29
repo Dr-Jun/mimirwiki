@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/bepicolombo
   zh: https://mimirwiki.com/zh/wiki/bepicolombo
   es: https://mimirwiki.com/es/wiki/bepicolombo
+  de: https://mimirwiki.com/de/wiki/bepicolombo
+  fr: https://mimirwiki.com/fr/wiki/bepicolombo
+  pt: https://mimirwiki.com/pt/wiki/bepicolombo
+  ru: https://mimirwiki.com/ru/wiki/bepicolombo
+  it: https://mimirwiki.com/it/wiki/bepicolombo
+  hi: https://mimirwiki.com/hi/wiki/bepicolombo
+  ar: https://mimirwiki.com/ar/wiki/bepicolombo
 ---
 
 # BepiColombo

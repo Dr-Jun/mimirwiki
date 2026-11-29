@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/pablo-hernandez-de-cos
   ja: https://mimirwiki.com/ja/wiki/pablo-hernandez-de-cos
   es: https://mimirwiki.com/es/wiki/pablo-hernandez-de-cos
+  de: https://mimirwiki.com/de/wiki/pablo-hernandez-de-cos
+  fr: https://mimirwiki.com/fr/wiki/pablo-hernandez-de-cos
+  pt: https://mimirwiki.com/pt/wiki/pablo-hernandez-de-cos
+  ru: https://mimirwiki.com/ru/wiki/pablo-hernandez-de-cos
+  it: https://mimirwiki.com/it/wiki/pablo-hernandez-de-cos
+  hi: https://mimirwiki.com/hi/wiki/pablo-hernandez-de-cos
+  ar: https://mimirwiki.com/ar/wiki/pablo-hernandez-de-cos
 ---
 
 # 帕布洛·埃尔南德斯·德科斯（Pablo Hernández de Cos）

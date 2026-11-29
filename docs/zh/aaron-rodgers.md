@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/aaron-rodgers
   ja: https://mimirwiki.com/ja/wiki/aaron-rodgers
   es: https://mimirwiki.com/es/wiki/aaron-rodgers
+  de: https://mimirwiki.com/de/wiki/aaron-rodgers
+  fr: https://mimirwiki.com/fr/wiki/aaron-rodgers
+  pt: https://mimirwiki.com/pt/wiki/aaron-rodgers
+  ru: https://mimirwiki.com/ru/wiki/aaron-rodgers
+  it: https://mimirwiki.com/it/wiki/aaron-rodgers
+  hi: https://mimirwiki.com/hi/wiki/aaron-rodgers
+  ar: https://mimirwiki.com/ar/wiki/aaron-rodgers
 ---
 
 # 亚伦·罗杰斯

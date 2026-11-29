@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/perplexity
   ja: https://mimirwiki.com/ja/wiki/perplexity
   zh: https://mimirwiki.com/zh/wiki/perplexity
+  de: https://mimirwiki.com/de/wiki/perplexity
+  fr: https://mimirwiki.com/fr/wiki/perplexity
+  pt: https://mimirwiki.com/pt/wiki/perplexity
+  ru: https://mimirwiki.com/ru/wiki/perplexity
+  it: https://mimirwiki.com/it/wiki/perplexity
+  hi: https://mimirwiki.com/hi/wiki/perplexity
+  ar: https://mimirwiki.com/ar/wiki/perplexity
 ---
 
 # Perplexity

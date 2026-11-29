@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/deepseek
   ja: https://mimirwiki.com/ja/wiki/deepseek
   es: https://mimirwiki.com/es/wiki/deepseek
+  de: https://mimirwiki.com/de/wiki/deepseek
+  fr: https://mimirwiki.com/fr/wiki/deepseek
+  pt: https://mimirwiki.com/pt/wiki/deepseek
+  ru: https://mimirwiki.com/ru/wiki/deepseek
+  it: https://mimirwiki.com/it/wiki/deepseek
+  hi: https://mimirwiki.com/hi/wiki/deepseek
+  ar: https://mimirwiki.com/ar/wiki/deepseek
 ---
 
 # DeepSeek
