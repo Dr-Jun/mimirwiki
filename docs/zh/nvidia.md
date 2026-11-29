@@ -4,10 +4,10 @@ subtitle: "设计 GPU、AI 数据中心系统及 CUDA 软件栈的美国加速�
 canonical_url: https://mimirwiki.com/zh/wiki/nvidia
 language: zh
 page_class: entity
-revision_sha256: 9a6a500f62285f68e30e1dbd36ac9d0337b377cb92687490ef84fa7a4652673c
-date_modified: 2026-11-23
+revision_sha256: 66d404e6eb96d9a3237a82fbec56d09c809fbf4189bde8abe0762ae6336306ac
+date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 11
+source_count: 15
 alternates:
   md: https://mimirwiki.com/zh/wiki/nvidia.md
   txt: https://mimirwiki.com/zh/wiki/nvidia.txt
@@ -82,6 +82,18 @@ translations:
 
 在 2026 年 11 月 17 日发布的 2027 财年第三季度财务业绩公告及 CFO 评论中，英伟达宣布达成收购 **Hugging Face** 的协议，CFO 评论将该项收购描述为待完成状态（pending）。[4][5] 在**边缘计算**领域，英伟达面向 GeForce RTX 50 系列 GPU 推出了 **DLSS 5**，通过 PC 厂商开始出货 **RTX Spark** 笔记本电脑，并新增了 **DGX Spark 64GB** 桌面机型。[4]
 
+## 2026 年 12 月预定的美国国会出口管制监督程序
+
+继英伟达于 2026 年 11 月 17 日设立董事会层面的国家安全与出口管制监督委员会，并于 11 月 22 日表决恢复黄仁勋职务（11 月 23 日公布）之后，美国国会主要委员会公布了 2026 年 12 月初的正式出口管制监督程序安排。[7][9][12][13][15]
+
+| 预定时间 | 美国国会委员会 | 程序与预定出席人 |
+| --- | --- | --- |
+| 2026 年 12 月 1 日 | 众议院常设情报特别委员会、外交事务委员会与对华竞争特别委员会（联合） | 预定与 CEO 黄仁勋进行笔录面谈（11 月 17 日联合宣布，11 月 23 日委员会主席团再次确认）[12][13] |
+| 2026 年 12 月 2 日 | 众议院三委员会联合（情报、外交事务、对华竞争特别委员会） | 预定与英伟达总法律顾问蒂姆·特特（Tim Teter）进行笔录面谈 [12][13] |
+| 2026 年 12 月 3 日上午 10 时（美东时间） | 美国参议院银行、住房和城市事务委员会 | 公示举行公开听证会（*Protecting America's AI Advantage: Oversight of U.S. Export Controls*），列明黄仁勋为证人 [15] |
+
+此外，众议院外交事务委员会民主党首席委员格雷戈里·米克斯（Gregory Meeks）于 2026 年 11 月 24 日发表声明，呼吁众议院外交事务委员会就黄仁勋举行公开听证会。[14] 截至 2026 年 11 月 29 日，上述 12 月日程均为预定安排，实际出席情况、证词内容、调查结论以及美国出口管制许可是否调整均尚未证实。[12][15]
+
 ## 常见问题
 
 ### 2026 年 11 月领导层变动与复职之后，现任英伟达 CEO 是谁？
@@ -104,6 +116,10 @@ Vera Rubin 是英伟达的数据中心 AI 平台。其机架级系统 Vera Rubin
 
 在 2026 年 11 月 17 日发布的 2027 财年第三季度财务报告中，英伟达宣布达成收购 Hugging Face 的协议。同日提交的 CFO 评论将该项收购描述为待完成状态。 [4][5]
 
+### 2026 年 12 月初美国国会针对英伟达安排了哪些出口管制监督程序？
+
+美国众议院情报、外交事务与对华竞争特别委员会联合安排于 2026 年 12 月 1 日与 CEO 黄仁勋、12 月 2 日与总法律顾问蒂姆·特特进行笔录面谈，并于 11 月 23 日再次确认该日程。另据美国参议院银行委员会公告，该委员会定于 2026 年 12 月 3 日上午 10 时（美东时间）举行出口管制监督公开听证会并列明黄仁勋为证人；格雷戈里·米克斯众议员则于 11 月 24 日呼吁众议院外交事务委员会举行公开听证会。 [12][13][14][15]
+
 ## 可引用的句子
 
 - 2026 年 11 月 11 日，英伟达董事会接受黄仁勋即时辞去总裁、CEO 兼董事职务，并任命执行副总裁兼 CFO 科莱特·M·克雷斯为临时 CEO，哈维·C·琼斯为董事会主席。 [2][6]
@@ -111,6 +127,7 @@ Vera Rubin 是英伟达的数据中心 AI 平台。其机架级系统 Vera Rubin
 - 2026 年 11 月 22 日（2026 年 11 月 23 日公布），英伟达董事会一致决定即时恢复黄仁勋的总裁、CEO 兼董事职务，哈维·C·琼斯继续担任董事会主席，科莱特·M·克雷斯继续担任执行副总裁兼 CFO，独立董事委员会的调查继续进行直至结束，且英伟达启动新任首席合规官的遴选。 [9][10]
 - 英伟达 2027 财年第三季度营收为 1,158 亿美元（环比 +20%，同比 +103%），包括数据中心营收 1,076 亿美元（环比 +21%，同比 +110%）和边缘计算营收 82 亿美元（环比 +14%，同比 +42%），GAAP 净利润为 653 亿美元（稀释每股收益 2.70 美元），GAAP 毛利率为 74.8%。 [3][4][5]
 - 2027 财年第三季度，英伟达开始出货 Vera Rubin NVL72 系统，报告供应承诺达 3,900 亿美元，宣布达成收购 Hugging Face 的协议，并预计 2027 财年第四季度营收为 1,300 亿美元（上下浮动 3%），毛利率为 71.0% 至 72.0%。 [4][5]
+- 美国众议院三个联合委员会安排并确认于 2026 年 12 月 1 日与 CEO 黄仁勋、12 月 2 日与总法律顾问蒂姆·特特进行笔录面谈，美国参议院银行委员会公示于 2026 年 12 月 3 日上午 10 时（美东时间）举行列明黄仁勋为证人的出口管制监督公开听证会，格雷戈里·米克斯众议员则于 11 月 24 日呼吁众议院外交事务委员会举行公开听证会。 [12][13][14][15]
 
 ## 时间线
 
@@ -121,6 +138,7 @@ Vera Rubin 是英伟达的数据中心 AI 平台。其机架级系统 Vera Rubin
 - 2026-11-11: 黄仁勋辞去总裁、CEO 兼董事职务；科莱特·M·克雷斯出任临时 CEO，哈维·C·琼斯出任董事会主席（于 2026 年 11 月 12 日通过 Form 8-K 及英伟达新闻中心披露）。 [2][6]
 - 2026-11-17: 英伟达董事会设立国家安全与出口管制监督委员会；英伟达提交 Form 8-K 报告 2027 财年第三季度业绩（营收 1,158 亿美元）、Vera Rubin NVL72 出货及收购 Hugging Face 的协议。 [3][4][5][7]
 - 2026-11-23: 英伟达通过新闻中心及 Form 8-K（针对 2026 年 11 月 22 日的董事会决议）宣布，董事会一致即时恢复黄仁勋的总裁、CEO 兼董事职务，哈维·C·琼斯继续担任主席，科莱特·M·克雷斯继续担任执行副总裁兼 CFO，独立委员会调查继续推进直至结束，并启动首席合规官遴选。 [9][10]
+- 2026-12-01: 美国国会出口管制监督程序预定启动：众议院联合委员会预定于 12 月 1 日与 CEO 黄仁勋、12 月 2 日与总法律顾问蒂姆·特特进行笔录面谈，随后参议院银行委员会定于 12 月 3 日上午 10 时（美东时间）举行列明黄仁勋为证人的公开听证会。 [12][13][15]
 
 ## 来源
 
@@ -135,7 +153,11 @@ Vera Rubin 是英伟达的数据中心 AI 平台。其机架级系统 Vera Rubin
 9. NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director | NVIDIA Newsroom. NVIDIA Newsroom. 发布于 2026-11-23. https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director (访问于 2026-11-23; tier 3: official site)
 10. NVIDIA Corporation Form 8-K (Item 5.02): Reinstatement of Jen-Hsun Huang as President, Chief Executive Officer and Director. U.S. Securities and Exchange Commission (SEC). 发布于 2026-11-23. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm (访问于 2026-11-23; tier 1: government or public registry)
 11. Our History: Innovations Over the Years | NVIDIA. NVIDIA Corporation. https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/ (访问于 2026-11-23; tier 3: official site)
+12. Jensen Huang and NVIDIA Agree to Appear Before Congress. U.S. House Permanent Select Committee on Intelligence. 发布于 2026-11-17. https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/ (访问于 2026-11-29; tier 1: government or public registry)
+13. Statement on Jensen Huang's Reinstatement at NVIDIA. U.S. House Permanent Select Committee on Intelligence. 发布于 2026-11-23. https://intelligence.house.gov/2026/11/23/statement-on-jensen-huangs-reinstatement-at-nvidia/ (访问于 2026-11-29; tier 1: government or public registry)
+14. Meeks Calls for Public HFAC Hearing with NVIDIA CEO Jensen Huang. U.S. House Foreign Affairs Committee Democrats. 发布于 2026-11-24. https://democrats-foreignaffairs.house.gov/2026/11/meeks-calls-for-public-hfac-hearing-with-nvidia-ceo-jensen-huang/ (访问于 2026-11-29; tier 1: government or public registry)
+15. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (访问于 2026-11-29; tier 1: government or public registry)
 
 ## 引用本页
 
-Mimirwiki. "英伟达（NVIDIA）." 版本 9a6a500f, 2026-11-23. https://mimirwiki.com/zh/wiki/nvidia
+Mimirwiki. "英伟达（NVIDIA）." 版本 66d404e6, 2026-11-29. https://mimirwiki.com/zh/wiki/nvidia

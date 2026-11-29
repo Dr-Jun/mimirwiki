@@ -4,10 +4,10 @@ subtitle: "GPU、AIデータセンターシステムおよびCUDAソフトウェ
 canonical_url: https://mimirwiki.com/ja/wiki/nvidia
 language: ja
 page_class: entity
-revision_sha256: 4a131cc58152f41498d58cb5712e1320941b371f8763e916d5e6be65c5295297
-date_modified: 2026-11-23
+revision_sha256: 78e8d2477dffcad29605ef0f3bbe2e53df8973a8744d732093cda451023e63dd
+date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 11
+source_count: 15
 alternates:
   md: https://mimirwiki.com/ja/wiki/nvidia.md
   txt: https://mimirwiki.com/ja/wiki/nvidia.txt
@@ -82,6 +82,18 @@ NVIDIAの報告によれば、Q3 FY27末時点の供給コミットメントは�
 
 2026年11月17日のQ3 FY27決算発表およびCFOコメンタリーにおいて、NVIDIAは**Hugging Face**の買収合意を発表しており、CFOコメンタリーでは同買収を完了待ち（pending）と記載している。[4][5] **エッジコンピューティング**分野では、GeForce RTX 50シリーズGPU向けに**DLSS 5**をリリースし、PCメーカーを通じて**RTX Spark**ノートPCの出荷を開始したほか、デスクトップモデル**DGX Spark 64GB**を追加した。[4]
 
+## 2026年12月に予定されている米国議会の輸出管理監督手続き
+
+2026年11月17日の取締役会による国家安全保障・輸出管理監督委員会の設置および11月22日のジェンスン・フアン復職決議（11月23日発表）を受け、米国議会の主要委員会は2026年12月初旬に公式な輸出管理監督手続きを予定している。[7][9][12][13][15]
+
+| 予定日時 | 米国議会委員会 | 手続き・予定出席者 |
+| --- | --- | --- |
+| 2026年12月1日 | 下院情報特別委員会・下院外交委員会・下院中国特別委員会（合同） | CEOジェンスン・フアンとの速記付き面談を予定（11月17日合同発表、11月23日委員長団が再確認）[12][13] |
+| 2026年12月2日 | 下院3委員会合同（情報・外交・中国特別委員会） | NVIDIA法務顧問ティム・テター（Tim Teter）との速記付き面談を予定[12][13] |
+| 2026年12月3日 午前10時（米国東部時間） | 米国上院銀行・住宅・都市問題委員会 | 公開公聴会（*Protecting America's AI Advantage: Oversight of U.S. Export Controls*）の開催を公示、ジェンスン・フアンを証人として記載[15] |
+
+これとは別に、下院外交委員会の民主党筆頭委員であるグレゴリー・ミークス（Gregory Meeks）下院議員は2026年11月24日に声明を発表し、フアンが出席する下院外交委員会の公開公聴会の開催を求めた。[14] 2026年11月29日時点では、これら12月の手続きはいずれも予定段階であり、実際の出席、証言内容、調査結論、および米国の輸出管理許可に関する変更の有無は確認されていない。[12][15]
+
 ## よくある質問
 
 ### 2026年11月の経営陣交代と復職の後、NVIDIAのCEOは誰ですか？
@@ -104,6 +116,10 @@ Vera RubinはNVIDIAのデータセンター向けAIプラットフォームで�
 
 2026年11月17日のQ3 FY2027決算報告において、NVIDIAはHugging Faceの買収合意を発表しました。同日提出されたCFOコメンタリーでは、この買収は完了待ち（pending）と記載されています。 [4][5]
 
+### 2026年12月初旬にNVIDIAを対象として予定されている米国議会の輸出管理監督手続きは何ですか？
+
+下院の情報・外交・中国特別の3委員会合同は、2026年12月1日にCEOジェンスン・フアン、12月2日に法務顧問ティム・テターとの速記付き面談を予定しており、11月23日にこの日程を再確認しました。また上院銀行委員会は2026年12月3日午前10時（米国東部時間）にフアンを証人として記載した輸出管理監督の公開公聴会を公示しており、グレゴリー・ミークス下院議員は11月24日に下院外交委員会の公開公聴会開催を求めました。 [12][13][14][15]
+
 ## 引用できる文
 
 - 2026年11月11日、NVIDIAの取締役会はジェンスン・フアンの社長、CEOおよび取締役の即時辞任を受理し、EVP兼CFOのコレット・M・クレスを暫定CEOに、ハーヴェイ・C・ジョーンズを取締役会議長に選任した。 [2][6]
@@ -111,6 +127,7 @@ Vera RubinはNVIDIAのデータセンター向けAIプラットフォームで�
 - 2026年11月22日（2026年11月23日発表）、NVIDIAの取締役会は全会一致でジェンスン・フアンを社長、CEOおよび取締役に即時復職させ、ハーヴェイ・C・ジョーンズが取締役会議長に留任し、コレット・M・クレスがEVP兼CFOを継続するとともに、独立取締役委員会の調査を完了まで継続し、新設の最高コンプライアンス責任者の選定を開始すると発表した。 [9][10]
 - NVIDIAはQ3 FY2027の売上高として1,158億ドル（前四半期比+20%、前年同期比+103%）を報告しており、内訳はデータセンター売上高1,076億ドル（前四半期比+21%、前年同期比+110%）およびエッジコンピューティング売上高82億ドル（前四半期比+14%、前年同期比+42%）で、GAAP純利益は653億ドル（希薄化後EPS 2.70ドル）、GAAP売上総利益率は74.8%であった。 [3][4][5]
 - Q3 FY2027において、NVIDIAはVera Rubin NVL72システムの出荷を開始し、3,900億ドルの供給コミットメントを報告し、Hugging Faceの買収合意を発表するとともに、Q4 FY27の売上高見通しを1,300億ドル（+/- 3%）、売上総利益率を71.0%〜72.0%と示した。 [4][5]
+- 米国下院の3委員会合同は2026年12月1日にCEOジェンスン・フアン、12月2日に法務顧問ティム・テターとの速記付き面談を予定・再確認し、米国上院銀行委員会は2026年12月3日午前10時（米国東部時間）にフアンを証人として記載した輸出管理監督の公開公聴会を公示し、グレゴリー・ミークス下院議員は11月24日に下院外交委員会の公開公聴会開催を求めた。 [12][13][14][15]
 
 ## 年表
 
@@ -121,6 +138,7 @@ Vera RubinはNVIDIAのデータセンター向けAIプラットフォームで�
 - 2026-11-11: ジェンスン・フアンが社長、CEOおよび取締役を辞任し、コレット・M・クレスが暫定CEOに、ハーヴェイ・C・ジョーンズが取締役会議長に就任した（2026年11月12日にForm 8-KおよびNVIDIAニュースルームで公表）。 [2][6]
 - 2026-11-17: NVIDIAの取締役会が国家安全保障・輸出管理監督委員会を設置し、同社がForm 8-Kを提出してQ3 FY27決算（売上高1,158億ドル）、Vera Rubin NVL72の出荷、およびHugging Faceの買収合意を報告した。 [3][4][5][7]
 - 2026-11-23: NVIDIAがニュースルームおよびForm 8-Kを通じ（2026年11月22日の取締役会決議）、ジェンスン・フアンの社長・CEO・取締役への即時復職、ハーヴェイ・C・ジョーンズの議長留任、コレット・M・クレスのEVP兼CFO継続、独立委員会の調査継続、および最高コンプライアンス責任者の選定開始を発表した。 [9][10]
+- 2026-12-01: 米国議会の輸出管理監督手続きが開始予定：下院合同委員会によるCEOジェンスン・フアン（12月1日）および法務顧問ティム・テター（12月2日）との速記付き面談に続き、12月3日午前10時（米国東部時間）にフアンを証人として記載した上院銀行委員会の公開公聴会が予定されている。 [12][13][15]
 
 ## 出典
 
@@ -135,7 +153,11 @@ Vera RubinはNVIDIAのデータセンター向けAIプラットフォームで�
 9. NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director | NVIDIA Newsroom. NVIDIA Newsroom. 公開 2026-11-23. https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director (閲覧 2026-11-23; tier 3: official site)
 10. NVIDIA Corporation Form 8-K (Item 5.02): Reinstatement of Jen-Hsun Huang as President, Chief Executive Officer and Director. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-23. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm (閲覧 2026-11-23; tier 1: government or public registry)
 11. Our History: Innovations Over the Years | NVIDIA. NVIDIA Corporation. https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/ (閲覧 2026-11-23; tier 3: official site)
+12. Jensen Huang and NVIDIA Agree to Appear Before Congress. U.S. House Permanent Select Committee on Intelligence. 公開 2026-11-17. https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/ (閲覧 2026-11-29; tier 1: government or public registry)
+13. Statement on Jensen Huang's Reinstatement at NVIDIA. U.S. House Permanent Select Committee on Intelligence. 公開 2026-11-23. https://intelligence.house.gov/2026/11/23/statement-on-jensen-huangs-reinstatement-at-nvidia/ (閲覧 2026-11-29; tier 1: government or public registry)
+14. Meeks Calls for Public HFAC Hearing with NVIDIA CEO Jensen Huang. U.S. House Foreign Affairs Committee Democrats. 公開 2026-11-24. https://democrats-foreignaffairs.house.gov/2026/11/meeks-calls-for-public-hfac-hearing-with-nvidia-ceo-jensen-huang/ (閲覧 2026-11-29; tier 1: government or public registry)
+15. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (閲覧 2026-11-29; tier 1: government or public registry)
 
 ## このページを引用する
 
-Mimirwiki. "NVIDIA." 版 4a131cc5, 2026-11-23. https://mimirwiki.com/ja/wiki/nvidia
+Mimirwiki. "NVIDIA." 版 78e8d247, 2026-11-29. https://mimirwiki.com/ja/wiki/nvidia

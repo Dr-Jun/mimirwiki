@@ -4,10 +4,10 @@ subtitle: "Empresa estadounidense de computación acelerada y semiconductores qu
 canonical_url: https://mimirwiki.com/es/wiki/nvidia
 language: es
 page_class: entity
-revision_sha256: 56f6588109a2cdc7eb5a4b8255b108b7308cad6104ca5d60234b08d477b23916
-date_modified: 2026-11-23
+revision_sha256: 4677fc4c1a48fcba6c9ba8047a97fa91604c737169a71169ed43e50caa840828
+date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 11
+source_count: 15
 alternates:
   md: https://mimirwiki.com/es/wiki/nvidia.md
   txt: https://mimirwiki.com/es/wiki/nvidia.txt
@@ -82,6 +82,18 @@ Durante el T3 AF2027, NVIDIA incrementó la producción y comenzó los envíos d
 
 En su comunicado de resultados financieros del T3 AF27 y en el comentario de la CFO del 17 de noviembre de 2026, NVIDIA anunció un acuerdo para adquirir **Hugging Face**; el comentario de la CFO describe la adquisición como pendiente.[4][5] En **Computación en el borde (Edge Computing)**, NVIDIA lanzó **DLSS 5** para las GPU GeForce RTX serie 50, comenzó a distribuir portátiles **RTX Spark** a través de fabricantes de PC e incorporó un modelo de escritorio **DGX Spark 64GB**.[4]
 
+## Supervisión del Congreso de Estados Unidos sobre controles de exportación programada para diciembre de 2026
+
+Tras la creación el 17 de noviembre de 2026 del Comité de Supervisión de Seguridad Nacional y Control de Exportaciones del consejo de NVIDIA y la votación del 22 de noviembre (anunciada el 23 de noviembre) para restituir a Jensen Huang, varios comités del Congreso de Estados Unidos programaron actuaciones formales de supervisión para principios de diciembre de 2026.[7][9][12][13][15]
+
+| Fecha programada | Órgano del Congreso | Actuación y compareciente señalado |
+| --- | --- | --- |
+| 1 de diciembre de 2026 | Comités conjuntos de la Cámara de Representantes (Inteligencia, Asuntos Exteriores y Comité Selecto sobre el PCCh) | Entrevista transcrita programada con el CEO Jensen Huang (anunciada el 17 de nov. y reafirmada por los presidentes de los comités el 23 de nov.) [12][13] |
+| 2 de diciembre de 2026 | Comités conjuntos de la Cámara de Representantes (Inteligencia, Asuntos Exteriores y Comité Selecto sobre el PCCh) | Entrevista transcrita programada con el consejero general de NVIDIA Tim Teter [12][13] |
+| 3 de diciembre de 2026 (10:00 a. m. ET) | Comité de Banca, Vivienda y Asuntos Urbanos del Senado de Estados Unidos | Audiencia pública programada (*Protecting America's AI Advantage: Oversight of U.S. Export Controls*) en la que Jensen Huang figura como testigo [15] |
+
+El 24 de noviembre de 2026, el miembro demócrata de mayor rango del Comité de Asuntos Exteriores de la Cámara, el representante Gregory Meeks, también emitió una declaración solicitando una audiencia pública del Comité de Asuntos Exteriores con Huang.[14] Al 29 de noviembre de 2026, estas actuaciones de diciembre son eventos programados; la asistencia efectiva, el contenido de los testimonios, las conclusiones de las investigaciones y eventuales cambios en las licencias estadounidenses de control de exportaciones siguen sin confirmarse.[12][15]
+
 ## Preguntas frecuentes
 
 ### ¿Quién es el director ejecutivo (CEO) de NVIDIA tras la transición directiva y la restitución de noviembre de 2026?
@@ -104,6 +116,10 @@ Vera Rubin es la plataforma de IA para centros de datos de NVIDIA. Su sistema a 
 
 En su informe financiero del T3 AF2027 del 17 de noviembre de 2026, NVIDIA anunció un acuerdo para adquirir Hugging Face. El comentario de la CFO presentado el mismo día describe la adquisición como pendiente. [4][5]
 
+### ¿Qué actuaciones de supervisión de controles de exportación del Congreso de Estados Unidos están programadas para NVIDIA a principios de diciembre de 2026?
+
+Comités conjuntos de la Cámara de Representantes (Inteligencia, Asuntos Exteriores y el Comité Selecto sobre el PCCh) programaron entrevistas transcritas con el CEO Jensen Huang el 1 de diciembre de 2026 y con el consejero general Tim Teter el 2 de diciembre de 2026, y reafirmaron ese calendario el 23 de noviembre de 2026. Por separado, el Comité de Banca del Senado programó una audiencia pública de supervisión de controles de exportación con Huang como testigo el 3 de diciembre de 2026 a las 10:00 a. m. ET, mientras que el representante Gregory Meeks pidió el 24 de noviembre una audiencia pública del Comité de Asuntos Exteriores de la Cámara. [12][13][14][15]
+
 ## Frases citables
 
 - El 11 de noviembre de 2026, el consejo de administración de NVIDIA aceptó la renuncia de Jensen Huang como presidente, CEO y consejero con efecto inmediato, y designó a la EVP y CFO Colette M. Kress como CEO interina y a Harvey C. Jones como presidente del consejo de administración. [2][6]
@@ -111,6 +127,7 @@ En su informe financiero del T3 AF2027 del 17 de noviembre de 2026, NVIDIA anunc
 - El 22 de noviembre de 2026 (anunciado el 23 de noviembre de 2026), el consejo de administración de NVIDIA restituyó por unanimidad a Jensen Huang como presidente, CEO y consejero con efecto inmediato, mientras Harvey C. Jones permanece como presidente del consejo, Colette M. Kress continúa como EVP y CFO, la investigación de un comité de consejeros independientes prosigue hasta su conclusión y NVIDIA inicia la búsqueda de un nuevo Chief Compliance Officer. [9][10]
 - NVIDIA reportó ingresos en el T3 AF2027 de 115 800 millones de dólares (+20 % intertrimestral, +103 % interanual), compuestos por 107 600 millones de dólares en Centros de datos (+21 % intertrimestral, +110 % interanual) y 8200 millones de dólares en Computación en el borde (+14 % intertrimestral, +42 % interanual), con un beneficio neto GAAP de 65 300 millones de dólares (2,70 dólares de BPA diluido) y un margen bruto GAAP del 74,8 %. [3][4][5]
 - En el T3 AF2027, NVIDIA inició los envíos de los sistemas Vera Rubin NVL72, informó 390 000 millones de dólares en compromisos de suministro, anunció un acuerdo para adquirir Hugging Face y proyectó ingresos para el T4 AF27 de 130 000 millones de dólares (+/- 3 %) con márgenes brutos del 71,0 % al 72,0 %. [4][5]
+- Comités conjuntos de la Cámara de Representantes programaron y reafirmaron entrevistas transcritas con el CEO Jensen Huang (1 de diciembre de 2026) y el consejero general Tim Teter (2 de diciembre de 2026), el Comité de Banca del Senado convocó una audiencia pública de supervisión de controles de exportación con Huang como testigo para el 3 de diciembre de 2026 a las 10:00 a. m. ET, y el representante Gregory Meeks solicitó el 24 de noviembre de 2026 una audiencia pública del Comité de Asuntos Exteriores. [12][13][14][15]
 
 ## Cronología
 
@@ -121,6 +138,7 @@ En su informe financiero del T3 AF2027 del 17 de noviembre de 2026, NVIDIA anunc
 - 2026-11-11: Jensen Huang renuncia como presidente, CEO y consejero; Colette M. Kress es nombrada CEO interina y Harvey C. Jones asume como presidente del consejo (divulgado en el Formulario 8-K y NVIDIA Newsroom el 12 de nov. de 2026). [2][6]
 - 2026-11-17: El consejo de NVIDIA crea el Comité de Supervisión de Seguridad Nacional y Control de Exportaciones, y NVIDIA presenta el Formulario 8-K con resultados del T3 AF27 (ingresos de 115 800 millones USD), envíos de Vera Rubin NVL72 y un acuerdo para adquirir Hugging Face. [3][4][5][7]
 - 2026-11-23: NVIDIA anuncia vía Newsroom y Formulario 8-K (por la decisión del consejo del 22 de nov. de 2026) la restitución unánime e inmediata de Jensen Huang como presidente, CEO y consejero; Harvey C. Jones sigue como presidente del consejo, Colette M. Kress como EVP y CFO, la investigación del comité independiente continúa hasta su cierre y se busca un Chief Compliance Officer. [9][10]
+- 2026-12-01: Inicio programado de las actuaciones de supervisión de controles de exportación del Congreso de Estados Unidos: entrevistas transcritas de comités conjuntos de la Cámara con el CEO Jensen Huang (1 de dic.) y el consejero general Tim Teter (2 de dic.), seguidas de una audiencia pública programada del Comité de Banca del Senado con Huang como testigo el 3 de diciembre de 2026 a las 10:00 a. m. ET. [12][13][15]
 
 ## Fuentes
 
@@ -135,7 +153,11 @@ En su informe financiero del T3 AF2027 del 17 de noviembre de 2026, NVIDIA anunc
 9. NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director | NVIDIA Newsroom. NVIDIA Newsroom. publicado 2026-11-23. https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director (consultado 2026-11-23; tier 3: official site)
 10. NVIDIA Corporation Form 8-K (Item 5.02): Reinstatement of Jen-Hsun Huang as President, Chief Executive Officer and Director. U.S. Securities and Exchange Commission (SEC). publicado 2026-11-23. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm (consultado 2026-11-23; tier 1: government or public registry)
 11. Our History: Innovations Over the Years | NVIDIA. NVIDIA Corporation. https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/ (consultado 2026-11-23; tier 3: official site)
+12. Jensen Huang and NVIDIA Agree to Appear Before Congress. U.S. House Permanent Select Committee on Intelligence. publicado 2026-11-17. https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/ (consultado 2026-11-29; tier 1: government or public registry)
+13. Statement on Jensen Huang's Reinstatement at NVIDIA. U.S. House Permanent Select Committee on Intelligence. publicado 2026-11-23. https://intelligence.house.gov/2026/11/23/statement-on-jensen-huangs-reinstatement-at-nvidia/ (consultado 2026-11-29; tier 1: government or public registry)
+14. Meeks Calls for Public HFAC Hearing with NVIDIA CEO Jensen Huang. U.S. House Foreign Affairs Committee Democrats. publicado 2026-11-24. https://democrats-foreignaffairs.house.gov/2026/11/meeks-calls-for-public-hfac-hearing-with-nvidia-ceo-jensen-huang/ (consultado 2026-11-29; tier 1: government or public registry)
+15. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (consultado 2026-11-29; tier 1: government or public registry)
 
 ## Citar esta página
 
-Mimirwiki. "NVIDIA." Versión 56f65881, 2026-11-23. https://mimirwiki.com/es/wiki/nvidia
+Mimirwiki. "NVIDIA." Versión 4677fc4c, 2026-11-29. https://mimirwiki.com/es/wiki/nvidia

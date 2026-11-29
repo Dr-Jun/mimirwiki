@@ -4,10 +4,10 @@ subtitle: "GPU, AI 데이터센터 시스템 및 CUDA 소프트웨어 스택을 
 canonical_url: https://mimirwiki.com/ko/wiki/nvidia
 language: ko
 page_class: entity
-revision_sha256: ec35e5269fd4e6dab58d63d68e397e1a139799fa0df22778f59cca5c53cc5df7
-date_modified: 2026-11-23
+revision_sha256: d0c62131f5c7a045fe216d76c9445e0d6da6477e6b66556c1c44de172a24f7cb
+date_modified: 2026-11-29
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 11
+source_count: 15
 alternates:
   md: https://mimirwiki.com/ko/wiki/nvidia.md
   txt: https://mimirwiki.com/ko/wiki/nvidia.txt
@@ -82,6 +82,18 @@ translations:
 
 또한 엔비디아는 2026년 11월 17일 Q3 FY27 실적 공시(Exhibit 99.1 및 99.2)를 통해 **허깅페이스(Hugging Face)**를 인수하기로 합의했다고 발표했으며, CFO 해설서는 이 인수를 진행 중인 건으로 적었다 [4][5]. 엣지 컴퓨팅에서는 지포스 RTX 50 시리즈 GPU용 **DLSS 5**를 출시했고, PC 제조사를 통해 **RTX Spark** 노트북 출하를 시작했으며, 데스크톱용 **DGX Spark 64GB** 모델을 추가했다 [4].
 
+## 2026년 12월 예정된 미국 의회 수출통제 감독 절차
+
+엔비디아의 2026년 11월 17일 국가안보 및 수출통제 감독위원회 신설과 11월 22일 젠슨 황 복귀 의결(11월 23일 발표)에 이어, 미국 의회 주요 위원회들은 2026년 12월 초 수출통제 감독 절차를 공지했다 [7][9][12][13][15].
+
+| 예정 일시 | 미국 의회 위원회 | 절차 및 예정 출석자 |
+| --- | --- | --- |
+| 2026년 12월 1일 | 하원 정보위원회·외교위원회·중국특별위원회 합동 | 젠슨 황 CEO 속기 면담 예정 (11월 17일 합동 발표, 11월 23일 위원장단 재확인) [12][13] |
+| 2026년 12월 2일 | 하원 정보위원회·외교위원회·중국특별위원회 합동 | 팀 테터(Tim Teter) 엔비디아 법률고문 속기 면담 예정 [12][13] |
+| 2026년 12월 3일 오전 10시(미 동부) | 미국 상원 은행위원회 | 미국 수출통제 감독 공개 청문회(*Protecting America's AI Advantage: Oversight of U.S. Export Controls*) 개최 공지, 젠슨 황 증인 등재 [15] |
+
+이와 별도로 하원 외교위원회 민주당 간사 그레고리 믹스(Gregory Meeks) 의원은 2026년 11월 24일 성명을 통해 젠슨 황이 출석하는 하원 외교위원회 공개 청문회 개최를 촉구했다 [14]. 2026년 11월 29일 기준 이들 12월 일정은 모두 예정 상태이며, 실제 출석 여부, 증언 내용, 조사 결론 및 수출 허가 변경 여부는 확인되지 않았다 [12][15].
+
 ## 자주 묻는 질문
 
 ### 2026년 11월 사임 및 복귀 발표 이후 현재 엔비디아의 CEO와 이사회 의장은 누구인가요?
@@ -104,6 +116,10 @@ translations:
 
 엔비디아는 2026년 11월 17일 Q3 FY27 실적 발표에서 허깅페이스(Hugging Face)를 인수하기로 합의했다고 발표했습니다. 같은 날 제출된 CFO 해설서는 이 인수를 진행 중인 건으로 적고 있습니다. [4][5]
 
+### 2026년 12월 초 엔비디아를 대상으로 예정된 미국 의회 수출통제 감독 일정은 무엇인가요?
+
+미국 하원 정보위원회·외교위원회·중국특별위원회는 2026년 12월 1일 젠슨 황 CEO, 12월 2일 팀 테터(Tim Teter) 법률고문과의 합동 속기 면담을 공지했고 11월 23일 이를 재확인했습니다. 별도로 미국 상원 은행위원회는 12월 3일 오전 10시(미 동부) 젠슨 황을 증인으로 등재한 수출통제 감독 공개 청문회를 공지했으며, 그레고리 믹스(Gregory Meeks) 하원 외교위 민주당 간사는 11월 24일 하원 외교위 공개 청문회 개최를 촉구했습니다. [12][13][14][15]
+
 ## 인용 문장
 
 - 2026년 11월 11일 엔비디아 이사회는 젠슨 황의 사장, CEO 및 이사직 사임을 즉시 발효로 수리하고 콜레트 크레스 수석부사장 겸 CFO를 임시 CEO로, 하비 존스를 이사회 의장으로 선임했다. [2][6]
@@ -111,6 +127,7 @@ translations:
 - 2026년 11월 22일(11월 23일 발표 및 Form 8-K 공시) 엔비디아 이사회는 만장일치로 젠슨 황을 사장, CEO 및 이사로 즉시 복귀시켰으며, 하비 존스는 이사회 의장직을 유지하고 콜레트 크레스는 수석부사장 겸 CFO직을 계속 수행하는 한편 독립 이사 위원회의 조사를 끝까지 진행하고 최고준법책임자(Chief Compliance Officer) 직책을 신설해 인선에 착수했다고 발표했다. [9][10]
 - 엔비디아의 Q3 FY2027 매출은 1,158억 달러(QoQ +20%, YoY +103%)로 데이터센터 1,076억 달러(QoQ +21%, YoY +110%)와 엣지 컴퓨팅 82억 달러(QoQ +14%, YoY +42%)로 구성되며, GAAP 당기순이익은 653억 달러(희석 EPS 2.70달러), GAAP 매출총이익률은 74.8%이다. [3][4][5]
 - 엔비디아는 Q3 FY2027에 베라 루빈 NVL72 출하를 시작했고 3,900억 달러 규모의 공급 약정과 허깅페이스 인수 합의를 발표했으며, Q4 FY27 매출 가이던스로 1,300억 달러(±3%)와 매출총이익률 71.0%~72.0%를 제시했다. [4][5]
+- 미국 하원 3개 합동 위원회는 2026년 12월 1일 젠슨 황 CEO, 12월 2일 팀 테터 법률고문과의 속기 면담 일정을 공지·재확인했고, 미국 상원 은행위원회는 12월 3일 오전 10시(미 동부) 젠슨 황을 증인으로 등재한 수출통제 감독 공개 청문회를 공지했으며, 그레고리 믹스 의원은 11월 24일 하원 외교위 공개 청문회를 촉구했다. [12][13][14][15]
 
 ## 연표
 
@@ -121,6 +138,7 @@ translations:
 - 2026-11-11: 젠슨 황 사장 겸 CEO 사임; 콜레트 크레스 임시 CEO 및 하비 존스 이사회 의장 선임 (2026년 11월 12일 Form 8-K 및 뉴스룸 공시). [2][6]
 - 2026-11-17: 이사회가 상설 국가안보 및 수출통제 감독위원회를 신설하고, Q3 FY27 실적(매출 1,158억 달러), 베라 루빈 NVL72 출하 및 허깅페이스 인수 합의를 Form 8-K로 공시. [3][4][5][7]
 - 2026-11-23: 엔비디아가 이사회 만장일치 결의(11월 22일 의결)로 젠슨 황을 사장, CEO 및 이사로 즉시 복귀시켰음을 뉴스룸 및 Form 8-K로 발표(하비 존스 이사회 의장 유지, 콜레트 크레스 수석부사장 겸 CFO 계속 수행, 독립 이사 위원회 조사 지속 및 최고준법책임자 신설·인선 착수). [9][10]
+- 2026-12-01: 미국 의회 수출통제 감독 절차 예정 시작: 하원 합동 위원회 젠슨 황 CEO(12월 1일) 및 팀 테터 법률고문(12월 2일) 속기 면담, 이어 12월 3일 오전 10시(미 동부) 젠슨 황 증인 등재 상원 은행위원회 공개 청문회 예정. [12][13][15]
 
 ## 출처
 
@@ -135,7 +153,11 @@ translations:
 9. NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director | NVIDIA Newsroom. NVIDIA Newsroom. 게시일 2026-11-23. https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director (확인일 2026-11-23; tier 3: official site)
 10. NVIDIA Corporation Form 8-K (Item 5.02): Reinstatement of Jen-Hsun Huang as President, Chief Executive Officer and Director. U.S. Securities and Exchange Commission (SEC). 게시일 2026-11-23. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm (확인일 2026-11-23; tier 1: government or public registry)
 11. Our History: Innovations Over the Years | NVIDIA. NVIDIA Corporation. https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/ (확인일 2026-11-23; tier 3: official site)
+12. Jensen Huang and NVIDIA Agree to Appear Before Congress. U.S. House Permanent Select Committee on Intelligence. 게시일 2026-11-17. https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/ (확인일 2026-11-29; tier 1: government or public registry)
+13. Statement on Jensen Huang's Reinstatement at NVIDIA. U.S. House Permanent Select Committee on Intelligence. 게시일 2026-11-23. https://intelligence.house.gov/2026/11/23/statement-on-jensen-huangs-reinstatement-at-nvidia/ (확인일 2026-11-29; tier 1: government or public registry)
+14. Meeks Calls for Public HFAC Hearing with NVIDIA CEO Jensen Huang. U.S. House Foreign Affairs Committee Democrats. 게시일 2026-11-24. https://democrats-foreignaffairs.house.gov/2026/11/meeks-calls-for-public-hfac-hearing-with-nvidia-ceo-jensen-huang/ (확인일 2026-11-29; tier 1: government or public registry)
+15. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (확인일 2026-11-29; tier 1: government or public registry)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "엔비디아 (NVIDIA)." 버전 ec35e526, 2026-11-23. https://mimirwiki.com/ko/wiki/nvidia
+Mimirwiki. "엔비디아 (NVIDIA)." 버전 d0c62131, 2026-11-29. https://mimirwiki.com/ko/wiki/nvidia
