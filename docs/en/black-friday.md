@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/black-friday.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/black-friday
+  ja: https://mimirwiki.com/ja/wiki/black-friday
+  zh: https://mimirwiki.com/zh/wiki/black-friday
+  es: https://mimirwiki.com/es/wiki/black-friday
 ---
 
 # Black Friday

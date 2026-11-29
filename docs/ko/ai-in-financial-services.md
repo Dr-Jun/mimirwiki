@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/ai-in-financial-services.jsonld
 translations:
   en: https://mimirwiki.com/wiki/ai-in-financial-services
+  ja: https://mimirwiki.com/ja/wiki/ai-in-financial-services
+  zh: https://mimirwiki.com/zh/wiki/ai-in-financial-services
+  es: https://mimirwiki.com/es/wiki/ai-in-financial-services
 ---
 
 # 금융서비스의 인공지능 (AI in Financial Services)

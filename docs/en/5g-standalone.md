@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/5g-standalone.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/5g-standalone
+  ja: https://mimirwiki.com/ja/wiki/5g-standalone
+  zh: https://mimirwiki.com/zh/wiki/5g-standalone
+  es: https://mimirwiki.com/es/wiki/5g-standalone
 ---
 
 # 5G Standalone (SA)

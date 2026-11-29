@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/bank-of-korea-base-rate.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/bank-of-korea-base-rate
+  ja: https://mimirwiki.com/ja/wiki/bank-of-korea-base-rate
+  zh: https://mimirwiki.com/zh/wiki/bank-of-korea-base-rate
+  es: https://mimirwiki.com/es/wiki/bank-of-korea-base-rate
 ---
 
 # Bank of Korea Base Rate

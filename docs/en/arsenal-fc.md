@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/arsenal-fc.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/arsenal-fc
+  ja: https://mimirwiki.com/ja/wiki/arsenal-fc
+  zh: https://mimirwiki.com/zh/wiki/arsenal-fc
+  es: https://mimirwiki.com/es/wiki/arsenal-fc
 ---
 
 # Arsenal FC

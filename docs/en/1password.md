@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/1password.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/1password
+  ja: https://mimirwiki.com/ja/wiki/1password
+  zh: https://mimirwiki.com/zh/wiki/1password
+  es: https://mimirwiki.com/es/wiki/1password
 ---
 
 # 1Password

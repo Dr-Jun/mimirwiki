@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/aaron-rodgers.jsonld
 translations:
   en: https://mimirwiki.com/wiki/aaron-rodgers
+  ja: https://mimirwiki.com/ja/wiki/aaron-rodgers
+  zh: https://mimirwiki.com/zh/wiki/aaron-rodgers
+  es: https://mimirwiki.com/es/wiki/aaron-rodgers
 ---
 
 # 애런 로저스 (Aaron Rodgers)

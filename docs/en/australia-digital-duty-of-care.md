@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/australia-digital-duty-of-care.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/australia-digital-duty-of-care
+  ja: https://mimirwiki.com/ja/wiki/australia-digital-duty-of-care
+  zh: https://mimirwiki.com/zh/wiki/australia-digital-duty-of-care
+  es: https://mimirwiki.com/es/wiki/australia-digital-duty-of-care
 ---
 
 # Australia's Digital Duty of Care

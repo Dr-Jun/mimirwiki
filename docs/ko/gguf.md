@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/gguf.jsonld
 translations:
   en: https://mimirwiki.com/wiki/gguf
+  ja: https://mimirwiki.com/ja/wiki/gguf
+  zh: https://mimirwiki.com/zh/wiki/gguf
+  es: https://mimirwiki.com/es/wiki/gguf
 ---
 
 # GGUF 모델 파일 형식 (GGUF)

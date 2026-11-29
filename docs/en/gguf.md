@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/gguf.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/gguf
+  ja: https://mimirwiki.com/ja/wiki/gguf
+  zh: https://mimirwiki.com/zh/wiki/gguf
+  es: https://mimirwiki.com/es/wiki/gguf
 ---
 
 # GGUF (GGML Universal File)

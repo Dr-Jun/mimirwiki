@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/bepicolombo.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/bepicolombo
+  ja: https://mimirwiki.com/ja/wiki/bepicolombo
+  zh: https://mimirwiki.com/zh/wiki/bepicolombo
+  es: https://mimirwiki.com/es/wiki/bepicolombo
 ---
 
 # BepiColombo

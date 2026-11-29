@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/analog-devices.jsonld
 translations:
   en: https://mimirwiki.com/wiki/analog-devices
+  ja: https://mimirwiki.com/ja/wiki/analog-devices
+  zh: https://mimirwiki.com/zh/wiki/analog-devices
+  es: https://mimirwiki.com/es/wiki/analog-devices
 ---
 
 # 아나로그디바이스 (Analog Devices, ADI)
