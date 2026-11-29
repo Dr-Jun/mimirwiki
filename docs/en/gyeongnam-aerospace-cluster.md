@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/gyeongnam-aerospace-cluster.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/gyeongnam-aerospace-cluster
+  ja: https://mimirwiki.com/ja/wiki/gyeongnam-aerospace-cluster
+  zh: https://mimirwiki.com/zh/wiki/gyeongnam-aerospace-cluster
+  es: https://mimirwiki.com/es/wiki/gyeongnam-aerospace-cluster
 ---
 
 # Gyeongnam Aerospace Cluster

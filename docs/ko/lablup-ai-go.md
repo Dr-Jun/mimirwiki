@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/lablup-ai-go.jsonld
 translations:
   en: https://mimirwiki.com/wiki/lablup-ai-go
+  ja: https://mimirwiki.com/ja/wiki/lablup-ai-go
+  zh: https://mimirwiki.com/zh/wiki/lablup-ai-go
+  es: https://mimirwiki.com/es/wiki/lablup-ai-go
 ---
 
 # 래블업 에이아이고 (Lablup AI:GO)

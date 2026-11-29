@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/hayabusa2.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/hayabusa2
+  ja: https://mimirwiki.com/ja/wiki/hayabusa2
+  zh: https://mimirwiki.com/zh/wiki/hayabusa2
+  es: https://mimirwiki.com/es/wiki/hayabusa2
 ---
 
 # Hayabusa2

@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/eu-hybrid-vehicle-safeguards.jsonld
 translations:
   en: https://mimirwiki.com/wiki/eu-hybrid-vehicle-safeguards
+  ja: https://mimirwiki.com/ja/wiki/eu-hybrid-vehicle-safeguards
+  zh: https://mimirwiki.com/zh/wiki/eu-hybrid-vehicle-safeguards
+  es: https://mimirwiki.com/es/wiki/eu-hybrid-vehicle-safeguards
 ---
 
 # EU 하이브리드차 수입 세이프가드 (EU Hybrid Vehicle Safeguards)

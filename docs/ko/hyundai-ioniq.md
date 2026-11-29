@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/hyundai-ioniq.jsonld
 translations:
   en: https://mimirwiki.com/wiki/hyundai-ioniq
+  ja: https://mimirwiki.com/ja/wiki/hyundai-ioniq
+  zh: https://mimirwiki.com/zh/wiki/hyundai-ioniq
+  es: https://mimirwiki.com/es/wiki/hyundai-ioniq
 ---
 
 # 현대 아이오닉 (Hyundai IONIQ)

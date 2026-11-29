@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/small-business-saturday.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/small-business-saturday
+  ja: https://mimirwiki.com/ja/wiki/small-business-saturday
+  zh: https://mimirwiki.com/zh/wiki/small-business-saturday
+  es: https://mimirwiki.com/es/wiki/small-business-saturday
 ---
 
 # Small Business Saturday

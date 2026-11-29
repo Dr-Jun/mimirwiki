@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/el-nino.jsonld
 translations:
   en: https://mimirwiki.com/wiki/el-nino
+  ja: https://mimirwiki.com/ja/wiki/el-nino
+  zh: https://mimirwiki.com/zh/wiki/el-nino
+  es: https://mimirwiki.com/es/wiki/el-nino
 ---
 
 # 엘니뇨 (El Niño)

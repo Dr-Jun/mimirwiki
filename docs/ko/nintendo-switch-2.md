@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/nintendo-switch-2.jsonld
 translations:
   en: https://mimirwiki.com/wiki/nintendo-switch-2
+  ja: https://mimirwiki.com/ja/wiki/nintendo-switch-2
+  zh: https://mimirwiki.com/zh/wiki/nintendo-switch-2
+  es: https://mimirwiki.com/es/wiki/nintendo-switch-2
 ---
 
 # 닌텐도 스위치 2 (Nintendo Switch 2)

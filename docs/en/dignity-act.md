@@ -15,6 +15,8 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/dignity-act.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/dignity-act
+  ja: https://mimirwiki.com/ja/wiki/dignity-act
+  zh: https://mimirwiki.com/zh/wiki/dignity-act
 ---
 
 # Dignity Act (H.R. 4393)

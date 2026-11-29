@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/korean-national-research-data-system.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/korean-national-research-data-system
+  ja: https://mimirwiki.com/ja/wiki/korean-national-research-data-system
+  zh: https://mimirwiki.com/zh/wiki/korean-national-research-data-system
+  es: https://mimirwiki.com/es/wiki/korean-national-research-data-system
 ---
 
 # South Korea's National Research Data System

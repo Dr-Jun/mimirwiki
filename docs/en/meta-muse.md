@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/meta-muse.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/meta-muse
+  ja: https://mimirwiki.com/ja/wiki/meta-muse
+  zh: https://mimirwiki.com/zh/wiki/meta-muse
+  es: https://mimirwiki.com/es/wiki/meta-muse
 ---
 
 # Meta Muse

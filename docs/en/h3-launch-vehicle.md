@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/h3-launch-vehicle.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/h3-launch-vehicle
+  ja: https://mimirwiki.com/ja/wiki/h3-launch-vehicle
+  zh: https://mimirwiki.com/zh/wiki/h3-launch-vehicle
+  es: https://mimirwiki.com/es/wiki/h3-launch-vehicle
 ---
 
 # H3 Launch Vehicle

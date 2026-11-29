@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/llama-cpp.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/llama-cpp
+  ja: https://mimirwiki.com/ja/wiki/llama-cpp
+  zh: https://mimirwiki.com/zh/wiki/llama-cpp
+  es: https://mimirwiki.com/es/wiki/llama-cpp
 ---
 
 # llama.cpp

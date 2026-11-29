@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/respiratory-syncytial-virus.jsonld
 translations:
   en: https://mimirwiki.com/wiki/respiratory-syncytial-virus
+  ja: https://mimirwiki.com/ja/wiki/respiratory-syncytial-virus
+  zh: https://mimirwiki.com/zh/wiki/respiratory-syncytial-virus
+  es: https://mimirwiki.com/es/wiki/respiratory-syncytial-virus
 ---
 
 # 호흡기세포융합바이러스 (Respiratory Syncytial Virus, RSV)

@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/social-security-full-retirement-age.jsonld
 translations:
   en: https://mimirwiki.com/wiki/social-security-full-retirement-age
+  ja: https://mimirwiki.com/ja/wiki/social-security-full-retirement-age
+  zh: https://mimirwiki.com/zh/wiki/social-security-full-retirement-age
+  es: https://mimirwiki.com/es/wiki/social-security-full-retirement-age
 ---
 
 # 미국 사회보장연금 정상 수급 연령 (Social Security Full Retirement Age)

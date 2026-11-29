@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/ssd-backed-gpu-memory.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/ssd-backed-gpu-memory
+  ja: https://mimirwiki.com/ja/wiki/ssd-backed-gpu-memory
+  zh: https://mimirwiki.com/zh/wiki/ssd-backed-gpu-memory
+  es: https://mimirwiki.com/es/wiki/ssd-backed-gpu-memory
 ---
 
 # SSD-backed GPU Memory Expansion

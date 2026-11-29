@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/pablo-hernandez-de-cos.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/pablo-hernandez-de-cos
+  ja: https://mimirwiki.com/ja/wiki/pablo-hernandez-de-cos
+  zh: https://mimirwiki.com/zh/wiki/pablo-hernandez-de-cos
+  es: https://mimirwiki.com/es/wiki/pablo-hernandez-de-cos
 ---
 
 # Pablo Hernández de Cos

@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/planktomya-kiiensis.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/planktomya-kiiensis
+  ja: https://mimirwiki.com/ja/wiki/planktomya-kiiensis
+  zh: https://mimirwiki.com/zh/wiki/planktomya-kiiensis
+  es: https://mimirwiki.com/es/wiki/planktomya-kiiensis
 ---
 
 # Planktomya kiiensis

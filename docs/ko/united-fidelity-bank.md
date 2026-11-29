@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/united-fidelity-bank.jsonld
 translations:
   en: https://mimirwiki.com/wiki/united-fidelity-bank
+  ja: https://mimirwiki.com/ja/wiki/united-fidelity-bank
+  zh: https://mimirwiki.com/zh/wiki/united-fidelity-bank
+  es: https://mimirwiki.com/es/wiki/united-fidelity-bank
 ---
 
 # 유나이티드 피델리티 뱅크 (United Fidelity Bank)

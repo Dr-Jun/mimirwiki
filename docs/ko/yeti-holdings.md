@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/yeti-holdings.jsonld
 translations:
   en: https://mimirwiki.com/wiki/yeti-holdings
+  ja: https://mimirwiki.com/ja/wiki/yeti-holdings
+  zh: https://mimirwiki.com/zh/wiki/yeti-holdings
+  es: https://mimirwiki.com/es/wiki/yeti-holdings
 ---
 
 # 예티 홀딩스 (YETI Holdings)

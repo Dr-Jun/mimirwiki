@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/exoplanet-transit-method.jsonld
 translations:
   en: https://mimirwiki.com/wiki/exoplanet-transit-method
+  ja: https://mimirwiki.com/ja/wiki/exoplanet-transit-method
+  zh: https://mimirwiki.com/zh/wiki/exoplanet-transit-method
+  es: https://mimirwiki.com/es/wiki/exoplanet-transit-method
 ---
 
 # 외계행성 통과법 (Exoplanet Transit Method)

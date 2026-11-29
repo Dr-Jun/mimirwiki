@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/shakealert.jsonld
 translations:
   en: https://mimirwiki.com/wiki/shakealert
+  ja: https://mimirwiki.com/ja/wiki/shakealert
+  zh: https://mimirwiki.com/zh/wiki/shakealert
+  es: https://mimirwiki.com/es/wiki/shakealert
 ---
 
 # 셰이크얼럿 (ShakeAlert)

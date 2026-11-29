@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/digital-euro.jsonld
 translations:
   en: https://mimirwiki.com/wiki/digital-euro
+  ja: https://mimirwiki.com/ja/wiki/digital-euro
+  zh: https://mimirwiki.com/zh/wiki/digital-euro
+  es: https://mimirwiki.com/es/wiki/digital-euro
 ---
 
 # 디지털 유로 (Digital Euro)

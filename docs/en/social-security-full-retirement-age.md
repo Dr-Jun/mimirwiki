@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/social-security-full-retirement-age.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/social-security-full-retirement-age
+  ja: https://mimirwiki.com/ja/wiki/social-security-full-retirement-age
+  zh: https://mimirwiki.com/zh/wiki/social-security-full-retirement-age
+  es: https://mimirwiki.com/es/wiki/social-security-full-retirement-age
 ---
 
 # Social Security Full Retirement Age

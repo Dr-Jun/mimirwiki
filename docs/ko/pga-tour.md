@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/pga-tour.jsonld
 translations:
   en: https://mimirwiki.com/wiki/pga-tour
+  ja: https://mimirwiki.com/ja/wiki/pga-tour
+  zh: https://mimirwiki.com/zh/wiki/pga-tour
+  es: https://mimirwiki.com/es/wiki/pga-tour
 ---
 
 # 미국프로골프투어 (PGA TOUR)

@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/nh-nonghyup-bank.jsonld
 translations:
   en: https://mimirwiki.com/wiki/nh-nonghyup-bank
+  ja: https://mimirwiki.com/ja/wiki/nh-nonghyup-bank
+  zh: https://mimirwiki.com/zh/wiki/nh-nonghyup-bank
+  es: https://mimirwiki.com/es/wiki/nh-nonghyup-bank
 ---
 
 # NH농협은행 (NH NongHyup Bank)

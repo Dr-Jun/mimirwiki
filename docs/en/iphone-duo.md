@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/iphone-duo.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/iphone-duo
+  ja: https://mimirwiki.com/ja/wiki/iphone-duo
+  zh: https://mimirwiki.com/zh/wiki/iphone-duo
+  es: https://mimirwiki.com/es/wiki/iphone-duo
 ---
 
 # iPhone Duo

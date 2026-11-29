@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/norovirus.jsonld
 translations:
   en: https://mimirwiki.com/wiki/norovirus
+  ja: https://mimirwiki.com/ja/wiki/norovirus
+  zh: https://mimirwiki.com/zh/wiki/norovirus
+  es: https://mimirwiki.com/es/wiki/norovirus
 ---
 
 # 노로바이러스 (Norovirus)

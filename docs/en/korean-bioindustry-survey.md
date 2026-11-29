@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/korean-bioindustry-survey.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/korean-bioindustry-survey
+  ja: https://mimirwiki.com/ja/wiki/korean-bioindustry-survey
+  zh: https://mimirwiki.com/zh/wiki/korean-bioindustry-survey
+  es: https://mimirwiki.com/es/wiki/korean-bioindustry-survey
 ---
 
 # South Korean Bioindustry Survey

@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/fifa-u17-world-cup.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/fifa-u17-world-cup
+  ja: https://mimirwiki.com/ja/wiki/fifa-u17-world-cup
+  zh: https://mimirwiki.com/zh/wiki/fifa-u17-world-cup
+  es: https://mimirwiki.com/es/wiki/fifa-u17-world-cup
 ---
 
 # FIFA U-17 World Cup

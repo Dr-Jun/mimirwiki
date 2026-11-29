@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/obicetrapib.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/obicetrapib
+  ja: https://mimirwiki.com/ja/wiki/obicetrapib
+  zh: https://mimirwiki.com/zh/wiki/obicetrapib
+  es: https://mimirwiki.com/es/wiki/obicetrapib
 ---
 
 # Obicetrapib

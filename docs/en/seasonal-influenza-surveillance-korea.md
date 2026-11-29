@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/seasonal-influenza-surveillance-korea.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/seasonal-influenza-surveillance-korea
+  ja: https://mimirwiki.com/ja/wiki/seasonal-influenza-surveillance-korea
+  zh: https://mimirwiki.com/zh/wiki/seasonal-influenza-surveillance-korea
+  es: https://mimirwiki.com/es/wiki/seasonal-influenza-surveillance-korea
 ---
 
 # Seasonal Influenza Surveillance in South Korea

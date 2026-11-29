@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/wi-fi-7.jsonld
 translations:
   en: https://mimirwiki.com/wiki/wi-fi-7
+  ja: https://mimirwiki.com/ja/wiki/wi-fi-7
+  zh: https://mimirwiki.com/zh/wiki/wi-fi-7
+  es: https://mimirwiki.com/es/wiki/wi-fi-7
 ---
 
 # 와이파이 7 (Wi-Fi 7, IEEE 802.11be)

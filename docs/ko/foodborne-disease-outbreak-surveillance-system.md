@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/foodborne-disease-outbreak-surveillance-system.jsonld
 translations:
   en: https://mimirwiki.com/wiki/foodborne-disease-outbreak-surveillance-system
+  ja: https://mimirwiki.com/ja/wiki/foodborne-disease-outbreak-surveillance-system
+  zh: https://mimirwiki.com/zh/wiki/foodborne-disease-outbreak-surveillance-system
+  es: https://mimirwiki.com/es/wiki/foodborne-disease-outbreak-surveillance-system
 ---
 
 # 미국 식품매개질환 집단발생 감시체계 (FDOSS)

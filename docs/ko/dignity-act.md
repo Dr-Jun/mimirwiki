@@ -15,6 +15,8 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/dignity-act.jsonld
 translations:
   en: https://mimirwiki.com/wiki/dignity-act
+  ja: https://mimirwiki.com/ja/wiki/dignity-act
+  zh: https://mimirwiki.com/zh/wiki/dignity-act
 ---
 
 # 미국 존엄법안 (Dignity Act, H.R. 4393)

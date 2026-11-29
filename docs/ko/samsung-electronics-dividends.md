@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/samsung-electronics-dividends.jsonld
 translations:
   en: https://mimirwiki.com/wiki/samsung-electronics-dividends
+  ja: https://mimirwiki.com/ja/wiki/samsung-electronics-dividends
+  zh: https://mimirwiki.com/zh/wiki/samsung-electronics-dividends
+  es: https://mimirwiki.com/es/wiki/samsung-electronics-dividends
 ---
 
 # 삼성전자 배당금 (Samsung Electronics Dividends)

@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/section-301-trade-act.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/section-301-trade-act
+  ja: https://mimirwiki.com/ja/wiki/section-301-trade-act
+  zh: https://mimirwiki.com/zh/wiki/section-301-trade-act
+  es: https://mimirwiki.com/es/wiki/section-301-trade-act
 ---
 
 # Section 301 of the Trade Act of 1974

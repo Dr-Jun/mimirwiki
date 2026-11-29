@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/ribitol.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/ribitol
+  ja: https://mimirwiki.com/ja/wiki/ribitol
+  zh: https://mimirwiki.com/zh/wiki/ribitol
+  es: https://mimirwiki.com/es/wiki/ribitol
 ---
 
 # Ribitol (Welgemda)

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/gguf
   zh: https://mimirwiki.com/zh/wiki/gguf
   es: https://mimirwiki.com/es/wiki/gguf
+  de: https://mimirwiki.com/de/wiki/gguf
+  fr: https://mimirwiki.com/fr/wiki/gguf
+  pt: https://mimirwiki.com/pt/wiki/gguf
+  ru: https://mimirwiki.com/ru/wiki/gguf
+  it: https://mimirwiki.com/it/wiki/gguf
+  hi: https://mimirwiki.com/hi/wiki/gguf
+  ar: https://mimirwiki.com/ar/wiki/gguf
 ---
 
 # GGUF（GGML Universal File）

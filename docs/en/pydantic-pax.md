@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/pydantic-pax.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/pydantic-pax
+  ja: https://mimirwiki.com/ja/wiki/pydantic-pax
+  zh: https://mimirwiki.com/zh/wiki/pydantic-pax
+  es: https://mimirwiki.com/es/wiki/pydantic-pax
 ---
 
 # Pydantic Pax
