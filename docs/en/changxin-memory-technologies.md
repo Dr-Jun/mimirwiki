@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/changxin-memory-technologies.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/changxin-memory-technologies
+  ja: https://mimirwiki.com/ja/wiki/changxin-memory-technologies
+  zh: https://mimirwiki.com/zh/wiki/changxin-memory-technologies
+  es: https://mimirwiki.com/es/wiki/changxin-memory-technologies
 ---
 
 # ChangXin Memory Technologies

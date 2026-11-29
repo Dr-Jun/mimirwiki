@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/dell-technologies.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/dell-technologies
+  ja: https://mimirwiki.com/ja/wiki/dell-technologies
+  zh: https://mimirwiki.com/zh/wiki/dell-technologies
+  es: https://mimirwiki.com/es/wiki/dell-technologies
 ---
 
 # Dell Technologies

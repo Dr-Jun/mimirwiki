@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/dallas-mavericks.jsonld
 translations:
   en: https://mimirwiki.com/wiki/dallas-mavericks
+  ja: https://mimirwiki.com/ja/wiki/dallas-mavericks
+  zh: https://mimirwiki.com/zh/wiki/dallas-mavericks
+  es: https://mimirwiki.com/es/wiki/dallas-mavericks
 ---
 
 # 댈러스 매버릭스 (Dallas Mavericks)

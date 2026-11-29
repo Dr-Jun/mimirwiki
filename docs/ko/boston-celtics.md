@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/boston-celtics.jsonld
 translations:
   en: https://mimirwiki.com/wiki/boston-celtics
+  ja: https://mimirwiki.com/ja/wiki/boston-celtics
+  zh: https://mimirwiki.com/zh/wiki/boston-celtics
+  es: https://mimirwiki.com/es/wiki/boston-celtics
 ---
 
 # 보스턴 셀틱스 (Boston Celtics)

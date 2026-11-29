@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/comprehensive-real-estate-holding-tax-korea.jsonld
 translations:
   en: https://mimirwiki.com/wiki/comprehensive-real-estate-holding-tax-korea
+  ja: https://mimirwiki.com/ja/wiki/comprehensive-real-estate-holding-tax-korea
+  zh: https://mimirwiki.com/zh/wiki/comprehensive-real-estate-holding-tax-korea
+  es: https://mimirwiki.com/es/wiki/comprehensive-real-estate-holding-tax-korea
 ---
 
 # 종합부동산세 (Comprehensive Real Estate Holding Tax)

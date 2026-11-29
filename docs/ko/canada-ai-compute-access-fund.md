@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/canada-ai-compute-access-fund.jsonld
 translations:
   en: https://mimirwiki.com/wiki/canada-ai-compute-access-fund
+  ja: https://mimirwiki.com/ja/wiki/canada-ai-compute-access-fund
+  zh: https://mimirwiki.com/zh/wiki/canada-ai-compute-access-fund
+  es: https://mimirwiki.com/es/wiki/canada-ai-compute-access-fund
 ---
 
 # 캐나다 AI 연산 접근 기금 (AI Compute Access Fund)

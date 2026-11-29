@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/cyber-monday.jsonld
 translations:
   en: https://mimirwiki.com/wiki/cyber-monday
+  ja: https://mimirwiki.com/ja/wiki/cyber-monday
+  zh: https://mimirwiki.com/zh/wiki/cyber-monday
+  es: https://mimirwiki.com/es/wiki/cyber-monday
 ---
 
 # 사이버 먼데이 (Cyber Monday)

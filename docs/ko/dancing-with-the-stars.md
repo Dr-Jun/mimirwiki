@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/ko/wiki/dancing-with-the-stars.jsonld
 translations:
   en: https://mimirwiki.com/wiki/dancing-with-the-stars
+  ja: https://mimirwiki.com/ja/wiki/dancing-with-the-stars
+  zh: https://mimirwiki.com/zh/wiki/dancing-with-the-stars
+  es: https://mimirwiki.com/es/wiki/dancing-with-the-stars
 ---
 
 # Dancing with the Stars

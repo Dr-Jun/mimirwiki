@@ -15,6 +15,9 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/claude-opus-5-5.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/claude-opus-5-5
+  ja: https://mimirwiki.com/ja/wiki/claude-opus-5-5
+  zh: https://mimirwiki.com/zh/wiki/claude-opus-5-5
+  es: https://mimirwiki.com/es/wiki/claude-opus-5-5
 ---
 
 # Claude Opus 5.5
