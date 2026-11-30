@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/remy-cointreau.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/remy-cointreau
+  ja: https://mimirwiki.com/ja/wiki/remy-cointreau
+  zh: https://mimirwiki.com/zh/wiki/remy-cointreau
+  es: https://mimirwiki.com/es/wiki/remy-cointreau
+  de: https://mimirwiki.com/de/wiki/remy-cointreau
+  fr: https://mimirwiki.com/fr/wiki/remy-cointreau
+  pt: https://mimirwiki.com/pt/wiki/remy-cointreau
+  ru: https://mimirwiki.com/ru/wiki/remy-cointreau
+  it: https://mimirwiki.com/it/wiki/remy-cointreau
+  hi: https://mimirwiki.com/hi/wiki/remy-cointreau
+  ar: https://mimirwiki.com/ar/wiki/remy-cointreau
 ---
 
 # Rémy Cointreau

@@ -4,10 +4,10 @@ subtitle: "Thinking Machines Lab open-weight looped Mixture-of-Experts vision-la
 canonical_url: https://mimirwiki.com/wiki/inkling-2-mini
 language: en
 page_class: entity
-revision_sha256: 1bb6980c112aa9426452400eb238264f50f171933ac762d6b04e8a150c10a326
-date_modified: 2026-11-23
+revision_sha256: b1f227cbf3219fb053a3462315ac5f7c606f0a309999829fcc8249aabd016b1e
+date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 11
 alternates:
   md: https://mimirwiki.com/wiki/inkling-2-mini.md
   txt: https://mimirwiki.com/wiki/inkling-2-mini.txt
@@ -29,7 +29,7 @@ translations:
 
 # Inkling 2 Mini
 
-> Released on November 20, 2026, under the Apache 2.0 license, Inkling 2 Mini (`thinkingmachines/Inkling-2-Mini`) is a 26.4B-parameter looped Mixture-of-Experts vision-language model with a 1-million-token context window. By cycling through its 12 middle layers three times per token (48 logical layer visits, 3.4B unique active parameters, 5.4B effective activations) and training natively in 4-bit NVFP4 and 8-bit MXFP8 (~20 GB footprint), it runs offline on consumer laptops while scoring 48.2% on DeepSWE v1.1, 79.2% on SWE-bench Verified, and 20.1 on the Artificial Analysis Intelligence Index v5.0.
+> Released on November 20, 2026, under Apache 2.0, Inkling 2 Mini (`thinkingmachines/Inkling-2-Mini`) is a 26.4B-parameter looped MoE vision-language model (3.4B unique active, 5.4B effective activations, 1M context) trained natively in NVFP4/MXFP8 (~20 GB). It scores 48.2% on DeepSWE v1.1 and 20.1 on AAv5, with community deployments including Mia's AI Lab DGX Spark TensorFold v3 and a 10.10 GB 2.5 bpw EXL3 quantization.
 
 Inkling 2 Mini is an open-weight vision-language model released on November 20, 2026, by Thinking Machines Lab, the artificial intelligence research company led by former OpenAI chief technology officer Mira Murati. Built on a 24-layer looped Mixture-of-Experts (MoE) Transformer architecture with 26.4 billion total parameters, the model executes its middle 12 layers three times per token to yield 48 effective layer applications and 5.4 billion effective weight activations per token from 3.4 billion unique active parameters, running locally within an approximately 20 GB mixed-precision (NVFP4/MXFP8) footprint under an Apache 2.0 license.
 
@@ -126,6 +126,15 @@ Inkling 2 Mini launched with day-zero inference support across cloud and local r
 
 For local GGUF execution in `llama.cpp` or Unsloth, recommended sampling parameters are `temperature = 1.0`, `top_p = 1.0`, `top_k = 0`, and `min_p = 0.0`, using a build with looped-layer layout support and per-expert NVFP4 scales (such as `ggml-org/Inkling-2-Mini-GGUF` or `unsloth/Inkling-2-Mini-GGUF`).[2][6]
 
+## Inkling 2 Mini community deployments: DGX Spark TensorFold v3 and 10.10 GB EXL3
+
+Following the upstream release of **Inkling 2 Mini**, independent publishers released optimized local serving recipes and compressed derivative checkpoints that illustrate the distinction between upstream weights, on-disk file size, runtime memory, and hardware-specific throughput:[7][8][9][11]
+
+- **NVIDIA DGX Spark with TensorFold Zig Engine (Mia's AI Lab, Recipe v3, November 29, 2026)**: Targets a single NVIDIA DGX Spark (GB10, 128 GB unified memory) running TensorFold's Zig/CUDA engine with 49 patches, FP8 KV cache, native CUDA vision, and Inco AI's `Inkling-2-Mini-DFlash2` speculative drafter across 8 concurrent 262,144-token streams.[7][8][10] In the publisher's `sparkDash` prose tests (temperature 0.7, thinking on, top_k 20), the configuration reported **72.5 tok/s** for 1 stream, **229.9 tok/s** aggregate across 8 streams (30.5 tok/s per stream), and **5,624.8 tok/s** prefill on a 32K prompt using a local `Inkling-2-Mini-Derisked` derivative checkpoint, while noting that the default upstream checkpoint reaches roughly **69 tok/s** on 1 stream under the same settings.[7][8]
+- **10.10 GB EXL3 Derivative Quantization (`grant-ai/Inkling-2-Mini-EXL3`, updated November 29, 2026)**: Compresses the 26.4B MoE experts to `2.49 bpw` EXL3 alongside Block-FP8 dense/vision weights and a bundled NVFP4 DFlash2 drafter into a **10.10 GB (9.41 GiB)** all-in package.[9][11] In the publisher's Apple Silicon **M5 Ultra (64-core)** benchmarks (thinking on), the build reported single-stream decode of **259.8 tok/s** (code), **156.5 tok/s** (prose), and **182.7 tok/s** (pooled), with **556.3 tok/s** pooled across 8 streams.[9]
+
+Compressed checkpoint file size is distinct from peak runtime memory, which also includes KV caches and activations that scale with context length and concurrency.[7][11] As of **November 30, 2026**, independent controlled reproductions across identical prompts and hardware, measured peak runtime memory footprints, and broad downstream quality comparisons for these derivative builds remain unconfirmed.[8][9]
+
 ## Frequently asked questions
 
 ### How does Inkling 2 Mini's looped transformer architecture work?
@@ -144,6 +153,10 @@ On the Artificial Analysis Intelligence Index v5.0, Inkling 2 Mini ties Alibaba'
 
 TML-d24-varloop-research is an open-weight research checkpoint that shares Inkling 2 Mini's 24-layer MoE architecture but was trained to accept a variable number of passes (from 1 to 5, and tested up to 10) through its middle 12 layers via the loop_num_passes configuration parameter. Thinking Machines Lab released it so safety and interpretability researchers can measure how recurrent latent looping affects chain-of-thought length, monitorability, and reasoning depth. [2]
 
+### How do the DGX Spark TensorFold v3 recipe and the 10.10 GB EXL3 build differ from the upstream Inkling 2 Mini checkpoint?
+
+The upstream checkpoint is an approximately 20 GB NVFP4/MXFP8 release. Mia's AI Lab recipe v3 serves Inkling 2 Mini on a single 128 GB NVIDIA DGX Spark with TensorFold's Zig engine and DFlash2 drafts (reporting 72.5 tok/s single-stream and 229.9 tok/s 8-stream prose in its tests), while grant-ai's EXL3 build compresses the model and bundled drafter to 10.10 GB on disk; on-disk file size does not equal peak runtime memory. [7][8][9][11]
+
 ## Quotable sentences
 
 - Thinking Machines Lab released Inkling 2 Mini on November 20, 2026, under an Apache 2.0 license as a 26.4-billion-parameter looped Mixture-of-Experts vision-language model supporting a 1-million-token context window. [1][2][5]
@@ -152,22 +165,29 @@ TML-d24-varloop-research is an open-weight research checkpoint that shares Inkli
 - On standardized evaluations, Inkling 2 Mini leads all sub-100B open-weight models on DeepSWE v1.1 (48.2%), SWE-bench Pro v2 Hard (77.9%), SWE-bench Verified (79.2%), BrowseComp (79.0%), DeepSearchQA (85.3%), and OmniDocBench v1.6 (92.8%), while tying Qwen3.8-27B at 20.1 on the Artificial Analysis Intelligence Index v5.0. [1][3][4]
 - In Stanford University's Intelligence per Watt evaluation on an NVIDIA DGX Spark, Inkling 2 Mini scored 0.703 intelligence per joule, outperforming Qwen3.6-35B-A3B (0.430), Gemma-4-26B-A4B (0.159), and Qwen3.5-27B (0.036). [1][3]
 - Experiments on the companion variable-loop checkpoint (TML-d24-varloop-research) showed that increasing loop passes from 1 to 3 expanded the model's no-CoT reasoning horizon from 16 seconds to 37 seconds while maintaining chain-of-thought legibility and showing no increase in agentic sabotage. [1][2][3]
+- Community deployments reported on November 29, 2026 include Mia's AI Lab DGX Spark TensorFold recipe v3 (72.5 tok/s single-stream and 229.9 tok/s 8-stream prose on a Derisked checkpoint; ~69 tok/s upstream) and grant-ai's 10.10 GB 2.5 bpw EXL3 build tested on an M5 Ultra. [7][8][9]
 
 ## Timeline
 
 - 2018: Dehghani et al. publish Universal Transformers, establishing foundational concepts for weight-sharing recurrent transformer layers cited by Thinking Machines Lab. [1]
 - 2026-11-20: Thinking Machines Lab releases Inkling 2 Mini and the companion TML-d24-varloop-research checkpoint under the Apache 2.0 license with day-zero support in Transformers, llama.cpp, MLX, SGLang, LM Studio, and Unsloth. [1]
 - 2026-11-21: Independent benchmark analyses confirm Inkling 2 Mini on the Pareto frontier of the Artificial Analysis Intelligence Index v5.0 with a score of 20.1. [3]
+- 2026-11-29: Mia's AI Lab publishes DGX Spark TensorFold recipe v3 and grant-ai updates its 10.10 GB 2.5 bpw EXL3 derivative build of Inkling 2 Mini. [8][9]
 
 ## Sources
 
-1. Introducing Inkling 2 Mini - Thinking Machines Lab. Thinking Machines Lab. published 2026-11-20. https://thinkingmachines.ai/news/inkling-2-mini/ (checked 2026-11-23; tier 3: official site)
-2. Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup. Hugging Face. published 2026-11-20. https://huggingface.co/blog/inkling2mini (checked 2026-11-23; tier 3: official site)
-3. Thinking Machines wows with Inkling 2 Mini looped transformer model that runs locally on laptops. VentureBeat. published 2026-11-21. https://venturebeat.com/technology/thinking-machines-wows-with-inkling-2-mini-looped-transformer-model-that-runs-locally-on-laptops (checked 2026-11-23; tier 2: academic or news)
-4. Thinking Machines has released Inkling 2 Mini, an open weights looped transformer. Artificial Analysis. published 2026-11-20. https://artificialanalysis.ai/articles/inkling-2-mini (checked 2026-11-23; tier 2: academic or news)
-5. Inkling 2 Mini - LM Studio Model Directory. Element Labs (LM Studio). https://lmstudio.ai/models/inkling-2-mini (checked 2026-11-23; tier 3: official site)
-6. Inkling 2 Mini - Run Locally Guide | Unsloth Documentation. Unsloth. https://unsloth.ai/docs/models/inkling-2-mini (checked 2026-11-23; tier 3: official site)
+1. Introducing Inkling 2 Mini - Thinking Machines Lab. Thinking Machines Lab. published 2026-11-20. https://thinkingmachines.ai/news/inkling-2-mini/ (checked 2026-11-30; tier 3: official site)
+2. Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup. Hugging Face. published 2026-11-20. https://huggingface.co/blog/inkling2mini (checked 2026-11-30; tier 3: official site)
+3. thinkingmachines/Inkling-2-Mini - Hugging Face Model Card. Thinking Machines Lab (Hugging Face). published 2026-11-20. https://huggingface.co/thinkingmachines/Inkling-2-Mini (checked 2026-11-30; tier 3: official site)
+4. Thinking Machines has released Inkling 2 Mini, an open weights looped transformer. Artificial Analysis. published 2026-11-20. https://artificialanalysis.ai/articles/inkling-2-mini (checked 2026-11-30; tier 2: academic or news)
+5. Inkling 2 Mini - LM Studio Model Directory. Element Labs (LM Studio). https://lmstudio.ai/models/inkling-2-mini (checked 2026-11-30; tier 3: official site)
+6. Inkling 2 Mini - Run Locally Guide | Unsloth Documentation. Unsloth. https://unsloth.ai/docs/models/inkling-2-mini (checked 2026-11-30; tier 3: official site)
+7. Inkling 2 Mini on one DGX Spark with TensorFold's Zig engine. Mia's AI Lab. https://mia-ai.net/models/Inkling-2-Mini-DGX-Spark-TensorFold (checked 2026-11-30; tier 2: academic or news)
+8. MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold (Recipe v3 Performance). GitHub (MiaAI-Lab). published 2026-11-29. https://github.com/MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold#performance (checked 2026-11-30; tier 2: academic or news)
+9. grant-ai/Inkling-2-Mini-EXL3 - Hugging Face. grant-ai (Hugging Face). published 2026-11-29. https://huggingface.co/grant-ai/Inkling-2-Mini-EXL3 (checked 2026-11-30; tier 2: academic or news)
+10. DGX Spark User Guide. NVIDIA. https://docs.nvidia.com/dgx/dgx-spark/ (checked 2026-11-30; tier 3: official site)
+11. Quantization concepts - Transformers Documentation. Hugging Face. https://huggingface.co/docs/transformers/en/quantization/concept_guide (checked 2026-11-30; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Inkling 2 Mini." Version 1bb6980c, 2026-11-23. https://mimirwiki.com/wiki/inkling-2-mini
+Mimirwiki. "Inkling 2 Mini." Version b1f227cb, 2026-11-30. https://mimirwiki.com/wiki/inkling-2-mini

@@ -4,10 +4,10 @@ subtitle: "Google and Google DeepMind's natively multimodal artificial intellige
 canonical_url: https://mimirwiki.com/wiki/google-gemini
 language: en
 page_class: entity
-revision_sha256: 18414d40322d83e3f5bb426ea7494cfa446423472101fe2bdda39c7475036e2b
-date_modified: 2026-11-23
+revision_sha256: 12f318ea9b0673c180aac35c87a2bcada96a8ea85d5c5d5338d8670dd772843b
+date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 10
+source_count: 12
 alternates:
   md: https://mimirwiki.com/wiki/google-gemini.md
   txt: https://mimirwiki.com/wiki/google-gemini.txt
@@ -29,7 +29,7 @@ translations:
 
 # Google Gemini
 
-> Developed by Google DeepMind, Google Gemini is a natively multimodal AI model series and product ecosystem spanning consumer subscriptions (Google AI Plus, Pro, and Ultra) and developer platforms (Google AI Studio and Gemini Enterprise Agent Platform). As of November 2026, the flagship Gemini 4 family comprises Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Argon, and Gemini 4 Hydrogen, each supporting a 1-million-token context window, up to 64K/1M output tokens across text, image, audio, video, and PDF inputs, and promotional paid API rates of $2.00 input / $10.00 output per million tokens for Carbon and Argon through November 30, 2026 ($4.00/$20.00 starting December 1, 2026).
+> Developed by Google DeepMind, Google Gemini is a natively multimodal AI model series and product ecosystem spanning consumer Google One AI plans, Google Workspace for business, and developer platforms (Google AI Studio and Gemini Developer API). As of November 2026, the Gemini 4 family (Carbon, Neon, Argon, Hydrogen) supports a 1M-token context window, and Google expanded enterprise deployments including a November 24, 2026 Golden State franchise partnership.
 
 Google Gemini is the flagship family of natively multimodal artificial intelligence foundation models and assistant applications developed by Google DeepMind and Alphabet Inc. First introduced in December 2023 with Gemini 1.0 and expanded through Gemini 1.5, 2.5, 3, and the chemical-element-named Gemini 4 generation (`gemini-4-carbon`, `gemini-4-neon`, `gemini-4-argon`, and `gemini-4-hydrogen`), Gemini powers all 15 of Google's half-billion-user products (including seven products with over two billion users) as well as Google AI Studio, the Gemini Developer API, and the Google Cloud Gemini Enterprise Agent Platform.
 
@@ -111,6 +111,12 @@ For consumers, creators, and independent developers, Google distributes Gemini c
 
 Across the Gemini application ecosystem, Deep Research autonomously browses and synthesizes hundreds of websites in real time into multi-page research reports, while Tasks in Gemini executes background multi-step web workflows on the user's behalf.[2]
 
+## Google Gemini enterprise deployments and Golden State partnership
+
+Google deploys **Google Gemini** for business and enterprise organizations through Google Workspace AI tools (including Gemini, Gemini Notebook, Studio automation, and custom agents) and the Google Cloud Gemini Enterprise Agent Platform.[1][12]
+
+On **November 24, 2026**, Google announced an expanded partnership with **Golden State**, naming Google Gemini the **Official AI Assistant Partner** and **Official Generative AI & Enterprise LLM Partner** of the NBA's Golden State Warriors, the 2026 WNBA Champion Golden State Valkyries, and **Chase Center** (where Google has been a Founding Partner since 2019).[11] According to Google, the collaboration covers interactive game-day videoboard features inside Chase Center, digital fan channels for viewers following from home, and deploying Gemini for business behind the scenes to build custom AI agents across business and basketball operations.[11] As of **November 30, 2026**, individual feature rollout dates, measured operational impact, and the specific underlying Gemini model variant used by Golden State have not been disclosed in the announcement.[11]
+
 ## Frequently asked questions
 
 ### What are the differences between Gemini 4 Carbon, Neon, Argon, and Hydrogen?
@@ -129,6 +135,10 @@ Google AI Plus (400 GB storage) includes Gemini 4 Hydrogen. Google AI Pro (5 TB 
 
 Gemini API rate limits are applied per Google Cloud project across RPM, TPM, and RPD (resetting at midnight Pacific time), plus a rolling 10-minute spend limit. Linking a billing account unlocks Tier 1 ($250 monthly cap, $10 per 10-minute spend limit); $100 in cumulative Google Cloud spend plus 3 days unlocks Tier 2 ($2,000 monthly cap, $200 per 10-minute spend limit); and $1,000 in cumulative spend plus 30 days unlocks Tier 3 ($20,000 to $100,000+ monthly cap, $200 per 10-minute spend limit). [5]
 
+### How is Google Gemini being used in the Golden State partnership announced in November 2026?
+
+Under the November 24, 2026 partnership with the Golden State Warriors, Valkyries, and Chase Center, Google Gemini powers interactive videoboard and digital fan experiences while Golden State deploys Gemini for business to build custom AI agents for business and basketball operations. The announcement does not specify which individual Gemini model variant is used. [11]
+
 ## Quotable sentences
 
 - According to Alphabet Inc.'s FY2025 Form 10-K filed in February 2026, Gemini models are integrated into all 15 of Google's half-billion-user products, including seven products with more than two billion users. [1]
@@ -137,6 +147,7 @@ Gemini API rate limits are applied per Google Cloud project across RPM, TPM, and
 - Google's specialized API lineup includes Genie 4 (streaming steerable 24 fps interactive worlds with 48 kHz stereo audio over WebRTC/WebSockets), Gemini Omni Flash (generating and editing up to 15 seconds of video with native audio), Nano Banana 2.1 (image generation), and Gemini Decision 1. [3][5]
 - The Gemini Developer API enforces rolling 10-minute spend rate limits of $10 at Tier 1 ($250 monthly cap) and $200 at Tier 2 ($2,000 monthly cap, requiring $100+ cumulative spend) and Tier 3 ($20,000-$100,000+ monthly cap, requiring $1,000+ cumulative spend and 30 days). [5]
 - Consumer Google One AI plans map directly to Gemini 4 model tiers: Google AI Plus (400 GB) includes Gemini 4 Hydrogen, Google AI Pro (5 TB, 200 Colab compute units, $10 monthly Cloud credit) includes Gemini 4 Neon, and Google AI Ultra (20 TB+, 2,000 Colab compute units, $40 monthly Cloud credit) unlocks Gemini 4 Carbon and Project Genie. [2]
+- On November 24, 2026, Google expanded its partnership with Golden State, making Google Gemini the Official AI Assistant Partner and Official Generative AI & Enterprise LLM Partner of the Warriors, Valkyries, and Chase Center. [11]
 
 ## Timeline
 
@@ -145,20 +156,23 @@ Gemini API rate limits are applied per Google Cloud project across RPM, TPM, and
 - 2025-07-07: Google DeepMind submits the Gemini 2.5 technical report (arXiv:2507.06261), advancing thinking tokens and agentic reasoning. [9]
 - 2026-02-05: Alphabet Inc. reports in its FY2025 Form 10-K that Gemini powers all 15 of Google's 500M+-user products, including seven 2B+-user products. [1]
 - 2026-11-18: Google DeepMind releases Gemini 4 Neon alongside the Gemini 4 Carbon, Argon, and Hydrogen lineup in Google AI Studio and Google Antigravity. [10]
+- 2026-11-24: Google expands its Golden State partnership, naming Gemini the Official AI Assistant and Enterprise LLM Partner of the Warriors, Valkyries, and Chase Center. [11]
 
 ## Sources
 
-1. Alphabet Inc. Form 10-K for the Fiscal Year Ended December 31, 2025 (CIK 0001652044). U.S. Securities and Exchange Commission (EDGAR). published 2026-02-05. https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm (checked 2026-11-23; tier 1: government or public registry)
-2. Google AI plans with Cloud Storage - Google One. Google. https://one.google.com/about/google-ai-plans/ (checked 2026-11-23; tier 3: official site)
-3. Models - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/models?auto_signin=false (checked 2026-11-23; tier 3: official site)
-4. Gemini Developer API pricing - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/pricing?auto_signin=false (checked 2026-11-23; tier 3: official site)
-5. Rate limits - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/rate-limits?auto_signin=false (checked 2026-11-23; tier 3: official site)
-6. Available regions for Google AI Studio and Gemini API. Google. https://aistudio.google.com/docs/available-regions?auto_signin=false (checked 2026-11-23; tier 3: official site)
-7. Gemini: A Family of Highly Capable Multimodal Models (arXiv:2312.11805). arXiv / Gemini Team Google. published 2023-12-19. https://arxiv.org/abs/2312.11805 (checked 2026-11-23; tier 2: academic or news)
-8. Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context (arXiv:2403.05530). arXiv / Gemini Team Google. published 2024-03-08. https://arxiv.org/abs/2403.05530 (checked 2026-11-23; tier 2: academic or news)
-9. Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities (arXiv:2507.06261). arXiv / Google DeepMind. published 2025-07-07. https://arxiv.org/abs/2507.06261 (checked 2026-11-23; tier 2: academic or news)
-10. Introducing Gemini 4 Neon. Google. published 2026-11-18. https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ (checked 2026-11-23; tier 3: official site)
+1. Alphabet Inc. Form 10-K for the Fiscal Year Ended December 31, 2025 (CIK 0001652044). U.S. Securities and Exchange Commission (EDGAR). published 2026-02-05. https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm (checked 2026-11-30; tier 1: government or public registry)
+2. Google AI plans with Cloud Storage - Google One. Google. https://one.google.com/about/google-ai-plans/ (checked 2026-11-30; tier 3: official site)
+3. Models - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/models?auto_signin=false (checked 2026-11-30; tier 3: official site)
+4. Gemini Developer API pricing - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/pricing?auto_signin=false (checked 2026-11-30; tier 3: official site)
+5. Rate limits - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/rate-limits?auto_signin=false (checked 2026-11-30; tier 3: official site)
+6. Available regions for Google AI Studio and Gemini API. Google. https://aistudio.google.com/docs/available-regions?auto_signin=false (checked 2026-11-30; tier 3: official site)
+7. Gemini: A Family of Highly Capable Multimodal Models (arXiv:2312.11805). arXiv / Gemini Team Google. published 2023-12-19. https://arxiv.org/abs/2312.11805 (checked 2026-11-30; tier 2: academic or news)
+8. Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context (arXiv:2403.05530). arXiv / Gemini Team Google. published 2024-03-08. https://arxiv.org/abs/2403.05530 (checked 2026-11-30; tier 2: academic or news)
+9. Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities (arXiv:2507.06261). arXiv / Google DeepMind. published 2025-07-07. https://arxiv.org/abs/2507.06261 (checked 2026-11-30; tier 2: academic or news)
+10. Introducing Gemini 4 Neon. Google. published 2026-11-18. https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ (checked 2026-11-30; tier 3: official site)
+11. Google Gemini partnership with Golden State. Google. published 2026-11-24. https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/ (checked 2026-11-30; tier 3: official site)
+12. AI Tools for Business | Google Workspace. Google. https://workspace.google.com/solutions/ai/ (checked 2026-11-30; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "Google Gemini." Version 18414d40, 2026-11-23. https://mimirwiki.com/wiki/google-gemini
+Mimirwiki. "Google Gemini." Version 12f318ea, 2026-11-30. https://mimirwiki.com/wiki/google-gemini

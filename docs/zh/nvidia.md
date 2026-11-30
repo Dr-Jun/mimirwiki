@@ -19,6 +19,7 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/nvidia
   es: https://mimirwiki.com/es/wiki/nvidia
   hi: https://mimirwiki.com/hi/wiki/nvidia
+  ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
 # 英伟达（NVIDIA）

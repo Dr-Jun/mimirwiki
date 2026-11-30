@@ -19,6 +19,7 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/nvidia
   zh: https://mimirwiki.com/zh/wiki/nvidia
   es: https://mimirwiki.com/es/wiki/nvidia
+  ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
 # NVIDIA

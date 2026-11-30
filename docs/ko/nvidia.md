@@ -19,6 +19,7 @@ translations:
   zh: https://mimirwiki.com/zh/wiki/nvidia
   es: https://mimirwiki.com/es/wiki/nvidia
   hi: https://mimirwiki.com/hi/wiki/nvidia
+  ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
 # 엔비디아 (NVIDIA)

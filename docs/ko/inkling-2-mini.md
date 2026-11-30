@@ -4,10 +4,10 @@ subtitle: "싱킹머신즈랩이 로컬 노트북 및 에이전트 추론을 위
 canonical_url: https://mimirwiki.com/ko/wiki/inkling-2-mini
 language: ko
 page_class: entity
-revision_sha256: a1ef4c4ab9973a1cbd48f1ae5383b52c0f905e90bae9cf53810644c5ac2fab05
-date_modified: 2026-11-23
+revision_sha256: 5c3c2ee0366e42c94774939ff497858598cb2e72c4f62ac3f1aef516290e5d98
+date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 6
+source_count: 11
 alternates:
   md: https://mimirwiki.com/ko/wiki/inkling-2-mini.md
   txt: https://mimirwiki.com/ko/wiki/inkling-2-mini.txt
@@ -29,7 +29,7 @@ translations:
 
 # 인클링 2 미니 (Inkling 2 Mini)
 
-> 2026년 11월 20일 아파치 2.0 라이선스로 출시된 인클링 2 미니(`thinkingmachines/Inkling-2-Mini`)는 100만 토큰 컨텍스트 윈도를 지원하는 264억 파라미터 루프형 MoE 비전-언어 모델이다. 중간 12개 계층을 3회 순환 실행(논리적 48계층 방문, 고유 활성 3.4B, 유효 활성화 5.4B)하고 4비트 NVFP4 및 8비트 MXFP8로 네이티브 학습(약 20GB 용량)되어 일반 노트북에서도 오프라인으로 작동하며, DeepSWE v1.1 48.2%, SWE-bench Verified 79.2%, 아티피셜 애널리시스 지능 지수(AAv5) 20.1점을 기록했다.
+> 2026년 11월 20일 아파치 2.0으로 공개된 인클링 2 미니(`thinkingmachines/Inkling-2-Mini`)는 100만 토큰 컨텍스트를 지원하는 264억 파라미터 루프형 MoE 비전-언어 모델(유효 활성 5.4B, NVFP4/MXFP8 약 20GB)이다. DeepSWE v1.1 48.2%와 AAv5 20.1점을 기록했으며, 11월 29일 기준 DGX Spark용 TensorFold v3 구성과 10.10GB 2.5 bpw EXL3 파생 압축판이 공개됐다.
 
 인클링 2 미니(Inkling 2 Mini)는 전 오픈AI 최고기술책임자(CTO) 미라 무라티(Mira Murati)가 이끄는 인공지능 연구 기업 싱킹머신즈랩(Thinking Machines Lab)이 2026년 11월 20일 아파치 2.0(Apache 2.0) 라이선스로 공개한 오픈웨이트 비전-언어 모델(Vision-Language Model, VLM)이다. 총 264억(26.4B) 파라미터 규모의 24계층 루프형 전문가 혼합(Looped Mixture-of-Experts, MoE) 트랜스포머 아키텍처를 채택해 중간 12개 계층을 토큰당 세 번 반복 실행함으로써, 34억(3.4B) 개의 고유 활성 파라미터만으로 48계층 연산 효과와 토큰당 54억(5.4B) 유효 가중치 활성화를 달성하며 약 20GB의 혼합 정밀도(NVFP4/MXFP8) 메모리 공간에서 로컬 구동된다.
 
@@ -126,6 +126,15 @@ translations:
 
 `llama.cpp` 및 언슬로스 환경에서 권장되는 샘플링 설정은 `temperature = 1.0`, `top_p = 1.0`, `top_k = 0`, `min_p = 0.0`이며, 루프 계층 레이아웃과 전문가별 NVFP4 스케일을 지원하는 빌드(`ggml-org/Inkling-2-Mini-GGUF` 또는 `unsloth/Inkling-2-Mini-GGUF`)를 사용해야 한다.[2][6]
 
+## 인클링 2 미니 커뮤니티 실행 구성: DGX Spark TensorFold v3 및 10.10GB EXL3
+
+원본 **인클링 2 미니(Inkling 2 Mini)** 공개 이후 배포자들이 최적화 실행 구성과 파생 양자화 빌드를 발표했으며, 원본 모델·압축 파일 크기·실제 구동 메모리·벤치마크 속도는 각 배포 조건을 구분해 해석해야 한다:[7][8][9][11]
+
+- **NVIDIA DGX Spark용 TensorFold Zig 엔진 구성 (Mia's AI Lab, v3, 2026년 11월 29일)**: 128GB 통합 메모리를 갖춘 단일 NVIDIA DGX Spark(GB10)에서 49개 패치를 적용한 TensorFold Zig/CUDA 엔진, FP8 KV 캐시, 네이티브 CUDA 비전 및 Inco AI의 `Inkling-2-Mini-DFlash2` 투기적 디코딩 드래프터를 결합해 262,144토큰 창으로 최대 8개 동시 요청을 처리한다.[7][8][10] 배포자의 `sparkDash` 산문(prose) 시험(temperature 0.7, thinking 활성, top_k 20)에서는 `Inkling-2-Mini-Derisked` 파생 체크포인트 기준 단일 요청 **72.5토큰/초**, 동시 8개 요청 합계 **229.9토큰/초**(스트림당 30.5토큰/초), 32K 프롬프트 프리필 **5,624.8토큰/초**를 보고했으며, 동일 조건에서 기본 원본 체크포인트는 단일 요청 약 **69토큰/초**를 기록했다고 명시했다.[7][8]
+- **10.10GB EXL3 파생 압축판 (`grant-ai/Inkling-2-Mini-EXL3`, 2026년 11월 29일 갱신)**: 26.4B MoE 전문가를 `2.49 bpw` EXL3로 양자화하고 Block-FP8 밀집·비전 가중치와 NVFP4 DFlash2 드래프터를 하나로 묶어 전체 파일 크기를 **10.10GB(9.41GiB)**로 축소했다.[9][11] 배포자의 애플 실리콘 **M5 Ultra(64코어)** 시험(thinking 활성)에서는 단일 스트림 디코드 **259.8토큰/초**(코드), **156.5토큰/초**(산문), **182.7토큰/초**(통합) 및 8스트림 합계 **556.3토큰/초**(통합)를 보고했다.[9]
+
+압축된 체크포인트 파일 크기는 컨텍스트 길이와 동시 요청 수에 따라 커지는 KV 캐시·활성화 값을 포함한 실제 실행 중 최대 메모리와 별개다.[7][11] **2026년 11월 30일** 기준, 장비와 프롬프트를 통제한 독립 제3자 재현 측정, 실제 최대 구동 메모리 및 다양한 과제에서의 품질 변화는 확인되지 않았다.[8][9]
+
 ## 자주 묻는 질문
 
 ### 인클링 2 미니의 루프형 트랜스포머 아키텍처는 어떻게 작동하나요?
@@ -144,6 +153,10 @@ translations:
 
 인클링 2 미니와 동일한 24계층 MoE 아키텍처를 공유하면서 중간 12개 계층의 루프 반복 횟수(loop_num_passes)를 1회에서 5회까지(실험에서는 최대 10회까지) 추론 시점에 자유롭게 변경할 수 있도록 학습된 연구용 오픈웨이트 체크포인트입니다. 잠재 공간에서의 루프 깊이가 추론 성능과 사고 사슬(CoT) 감시 가능성에 미치는 영향을 연구자가 직접 비교할 수 있도록 공개되었습니다. [2]
 
+### DGX Spark TensorFold v3 구성과 10.10GB EXL3 압축판은 원본 인클링 2 미니와 어떻게 다른가요?
+
+원본 체크포인트는 약 20GB NVFP4/MXFP8 모델입니다. Mia's AI Lab의 v3 구성은 128GB DGX Spark에서 TensorFold Zig 엔진과 DFlash2 드래프터를 조합한 실행 레시피(자체 시험 단일 72.5토큰/초, 8요청 합계 229.9토큰/초)이며, grant-ai의 EXL3 빌드는 드래프터를 포함해 파일 크기를 10.10GB로 압축한 파생판입니다. 다만 파일 크기와 실행 시 실제 최대 메모리는 별개입니다. [7][8][9][11]
+
 ## 인용 문장
 
 - 싱킹머신즈랩은 2026년 11월 20일 아파치 2.0 라이선스로 100만 토큰 컨텍스트 윈도를 지원하는 264억 파라미터 루프형 MoE 비전-언어 모델 인클링 2 미니를 출시했다. [1][2][5]
@@ -152,22 +165,29 @@ translations:
 - 인클링 2 미니는 100B 미만 오픈웨이트 모델 중 DeepSWE v1.1(48.2%), SWE-bench Pro v2 Hard(77.9%), SWE-bench Verified(79.2%), BrowseComp(79.0%), DeepSearchQA(85.3%), OmniDocBench v1.6(92.8%)에서 1위를 기록했으며 아티피셜 애널리시스 지능 지수 v5.0에서 20.1점으로 Qwen3.8-27B와 공동 1위에 올랐다. [1][3][4]
 - 스탠퍼드 대학교 연구진의 엔비디아 DGX 스파크 기반 줄당 지능(Intelligence per Joule) 측정에서 인클링 2 미니는 0.703을 기록해 Qwen3.6-35B-A3B(0.430), Gemma-4-26B-A4B(0.159), Qwen3.5-27B(0.036)를 앞섰다. [1][3]
 - 가변 루프 연구 체크포인트(TML-d24-varloop-research) 실험에서 루프 횟수를 1회에서 3회로 늘리자 무-CoT 추론 시간 지평이 16초에서 37초로 확장되었으며, CoT 길이는 절반 이하로 줄어들면서도 가독성이 유지되었고 에이전트 사보타주 빈도는 증가하지 않았다. [1][2][3]
+- 2026년 11월 29일 기준 커뮤니티 배포 사례로 Mia's AI Lab의 DGX Spark TensorFold v3(Derisked 기준 단일 72.5토큰/초·동시 8요청 229.9토큰/초, 원본 약 69토큰/초)와 grant-ai의 10.10GB 2.5 bpw EXL3 빌드(M5 Ultra 시험)가 보고됐다. [7][8][9]
 
 ## 연표
 
 - 2018: 데가니(Dehghani) 등이 가중치 공유 순환 트랜스포머 개념을 제시한 유니버설 트랜스포머(Universal Transformers) 논문을 발표. [1]
 - 2026-11-20: 싱킹머신즈랩이 아파치 2.0 라이선스로 인클링 2 미니와 가변 루프 연구 모델(TML-d24-varloop-research)을 출시하고 Transformers, llama.cpp, MLX, SGLang, LM Studio, Unsloth 동시 지원을 개시. [1]
 - 2026-11-21: 아티피셜 애널리시스 지능 지수 v5.0에서 20.1점으로 활성 파라미터 대비 지능 파레토 프런티어 등재 확인. [3]
+- 2026-11-29: Mia's AI Lab이 DGX Spark용 TensorFold 구성 v3를, grant-ai가 10.10GB 2.5 bpw EXL3 파생 압축판을 각각 공개·갱신. [8][9]
 
 ## 출처
 
-1. Introducing Inkling 2 Mini - Thinking Machines Lab. Thinking Machines Lab. 게시일 2026-11-20. https://thinkingmachines.ai/news/inkling-2-mini/ (확인일 2026-11-23; tier 3: official site)
-2. Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup. Hugging Face. 게시일 2026-11-20. https://huggingface.co/blog/inkling2mini (확인일 2026-11-23; tier 3: official site)
-3. Thinking Machines wows with Inkling 2 Mini looped transformer model that runs locally on laptops. VentureBeat. 게시일 2026-11-21. https://venturebeat.com/technology/thinking-machines-wows-with-inkling-2-mini-looped-transformer-model-that-runs-locally-on-laptops (확인일 2026-11-23; tier 2: academic or news)
-4. Thinking Machines has released Inkling 2 Mini, an open weights looped transformer. Artificial Analysis. 게시일 2026-11-20. https://artificialanalysis.ai/articles/inkling-2-mini (확인일 2026-11-23; tier 2: academic or news)
-5. Inkling 2 Mini - LM Studio Model Directory. Element Labs (LM Studio). https://lmstudio.ai/models/inkling-2-mini (확인일 2026-11-23; tier 3: official site)
-6. Inkling 2 Mini - Run Locally Guide | Unsloth Documentation. Unsloth. https://unsloth.ai/docs/models/inkling-2-mini (확인일 2026-11-23; tier 3: official site)
+1. Introducing Inkling 2 Mini - Thinking Machines Lab. Thinking Machines Lab. 게시일 2026-11-20. https://thinkingmachines.ai/news/inkling-2-mini/ (확인일 2026-11-30; tier 3: official site)
+2. Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup. Hugging Face. 게시일 2026-11-20. https://huggingface.co/blog/inkling2mini (확인일 2026-11-30; tier 3: official site)
+3. thinkingmachines/Inkling-2-Mini - Hugging Face Model Card. Thinking Machines Lab (Hugging Face). 게시일 2026-11-20. https://huggingface.co/thinkingmachines/Inkling-2-Mini (확인일 2026-11-30; tier 3: official site)
+4. Thinking Machines has released Inkling 2 Mini, an open weights looped transformer. Artificial Analysis. 게시일 2026-11-20. https://artificialanalysis.ai/articles/inkling-2-mini (확인일 2026-11-30; tier 2: academic or news)
+5. Inkling 2 Mini - LM Studio Model Directory. Element Labs (LM Studio). https://lmstudio.ai/models/inkling-2-mini (확인일 2026-11-30; tier 3: official site)
+6. Inkling 2 Mini - Run Locally Guide | Unsloth Documentation. Unsloth. https://unsloth.ai/docs/models/inkling-2-mini (확인일 2026-11-30; tier 3: official site)
+7. Inkling 2 Mini on one DGX Spark with TensorFold's Zig engine. Mia's AI Lab. https://mia-ai.net/models/Inkling-2-Mini-DGX-Spark-TensorFold (확인일 2026-11-30; tier 2: academic or news)
+8. MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold (Recipe v3 Performance). GitHub (MiaAI-Lab). 게시일 2026-11-29. https://github.com/MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold#performance (확인일 2026-11-30; tier 2: academic or news)
+9. grant-ai/Inkling-2-Mini-EXL3 - Hugging Face. grant-ai (Hugging Face). 게시일 2026-11-29. https://huggingface.co/grant-ai/Inkling-2-Mini-EXL3 (확인일 2026-11-30; tier 2: academic or news)
+10. DGX Spark User Guide. NVIDIA. https://docs.nvidia.com/dgx/dgx-spark/ (확인일 2026-11-30; tier 3: official site)
+11. Quantization concepts - Transformers Documentation. Hugging Face. https://huggingface.co/docs/transformers/en/quantization/concept_guide (확인일 2026-11-30; tier 2: academic or news)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "인클링 2 미니 (Inkling 2 Mini)." 버전 a1ef4c4a, 2026-11-23. https://mimirwiki.com/ko/wiki/inkling-2-mini
+Mimirwiki. "인클링 2 미니 (Inkling 2 Mini)." 버전 5c3c2ee0, 2026-11-30. https://mimirwiki.com/ko/wiki/inkling-2-mini

@@ -4,10 +4,10 @@ subtitle: "구글 및 구글 딥마인드의 네이티브 멀티모달 인공지
 canonical_url: https://mimirwiki.com/ko/wiki/google-gemini
 language: ko
 page_class: entity
-revision_sha256: 7ae7eb30a0d0156d52c35cb91cff56e8ea7344411eb4d60da5b68d0369dfb43a
-date_modified: 2026-11-23
+revision_sha256: f0457be08b5a4b9534dd6ea79745c81b2b6a54d7d4a35c719c5340c6b0d812e8
+date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 10
+source_count: 12
 alternates:
   md: https://mimirwiki.com/ko/wiki/google-gemini.md
   txt: https://mimirwiki.com/ko/wiki/google-gemini.txt
@@ -29,7 +29,7 @@ translations:
 
 # 구글 제미나이 (Google Gemini)
 
-> 구글 딥마인드가 개발한 구글 제미나이는 소비자용 구독 요금제(구글 AI 플러스·프로·울트라)와 개발자 플랫폼(구글 AI 스튜디오 및 제미나이 개발자 API)을 아우르는 멀티모달 AI 모델·서비스 제품군이다. 2026년 11월 기준 주력 제미나이 4 라인업은 카본(Carbon), 네온(Neon), 아르곤(Argon), 하이드로젠(Hydrogen) 4종으로 구성되어 모두 100만 토큰 컨텍스트 윈도와 텍스트·이미지·오디오·비디오·PDF 입력을 지원하며, 카본과 아르곤은 2026년 11월 30일까지 입력 2달러/출력 10달러(12월 1일부터 4달러/20달러)의 유료 API 요금이 적용된다.
+> 구글 딥마인드가 개발한 구글 제미나이는 소비자용 구글 원 AI 구독, 기업용 구글 워크스페이스 및 개발자 API 플랫폼(구글 AI 스튜디오)을 아우르는 멀티모달 AI 제품군이다. 2026년 11월 기준 제미나이 4(Carbon·Neon·Argon·Hydrogen)는 100만 토큰 컨텍스트를 지원하며, 2026년 11월 24일 골든스테이트 구단·체이스 센터와의 기업·팬 경험 협력 확대가 발표됐다.
 
 구글 제미나이(Google Gemini)는 구글 딥마인드(Google DeepMind)와 알파벳(Alphabet Inc.)이 개발한 네이티브 멀티모달 인공지능(AI) 파운데이션 모델 제품군이자 AI 어시스턴트 서비스 생태계이다. 2023년 12월 제미나이 1.0으로 처음 공개된 이래 제미나이 1.5, 2.5, 3 세대를 거쳐 화학 원소 명칭을 채택한 제미나이 4 시리즈(`gemini-4-carbon`, `gemini-4-neon`, `gemini-4-argon`, `gemini-4-hydrogen`)로 진화했으며, 20억 명 이상이 사용하는 7개 핵심 서비스를 포함해 사용자 5억 명 이상인 구글의 15개 전 제품과 구글 AI 스튜디오(Google AI Studio), 제미나이 엔터프라이즈 에이전트 플랫폼(Gemini Enterprise Agent Platform)의 기반 엔진으로 탑재되어 있다.
 
@@ -111,6 +111,12 @@ API 속도 제한은 API 키 단위가 아니라 구글 클라우드 프로젝�
 
 제미나이 앱의 핵심 에이전트 기능인 딥 리서치(Deep Research)는 실시간으로 수백 개의 웹사이트를 탐색·분석해 수 분 내에 다중 페이지 연구 보고서를 작성하며, 제미나이 태스크(Tasks)는 사용자가 목표를 부여하면 백그라운드에서 여러 사이트를 오가며 다단계 작업을 자율 수행한다.[2]
 
+## 구글 제미나이 기업 활용과 골든스테이트 협력 사례
+
+구글은 기업 고객을 대상으로 **구글 워크스페이스(Google Workspace)** 내 제미나이, 제미나이 노트북, 스튜디오 자동화 도구 및 구글 클라우드 제미나이 엔터프라이즈 에이전트 플랫폼을 통해 **구글 제미나이(Google Gemini)**를 공급한다.[1][12]
+
+**2026년 11월 24일** 구글은 골든스테이트(Golden State)와의 협력을 확대해 구글 제미나이가 NBA 골든스테이트 워리어스, 2026년 WNBA 우승팀 골든스테이트 발키리스, 그리고 2019년부터 구글이 창립 파트너로 참여한 **체이스 센터(Chase Center)**의 **공식 AI 어시스턴트 파트너**이자 **공식 생성형 AI·기업용 LLM 파트너**가 된다고 발표했다.[11] 협력 범위에는 체이스 센터 내부의 양방향 전광판 기능과 원격 팬을 위한 디지털 채널 경험 개선, 그리고 구단 내부에서 비즈니스·농구 운영을 지원할 맞춤 AI 에이전트 구축(Gemini for business)이 포함된다.[11] **2026년 11월 30일** 기준, 개별 기능의 실제 공개 시점, 정량적 도입 효과 및 구단이 사용하는 구체적 제미나이 세부 모델(예: Gemini 4 Neon 여부)은 공식 발표에 명시되지 않았다.[11]
+
 ## 자주 묻는 질문
 
 ### 제미나이 4 카본(Carbon), 네온(Neon), 아르곤(Argon), 하이드로젠(Hydrogen)은 각각 어떤 차이가 있나요?
@@ -129,6 +135,10 @@ API 속도 제한은 API 키 단위가 아니라 구글 클라우드 프로젝�
 
 속도 제한은 API 키가 아닌 구글 클라우드 프로젝트 단위로 적용됩니다. 결제 계정을 연결하면 Tier 1(월 청구 한도 250달러, 10분 롤링 지출 한도 10달러)이 되며, 구글 클라우드 누적 결제액 100달러 이상 및 첫 결제 후 3일이 지나면 Tier 2(월 2,000달러 한도, 10분 지출 한도 200달러), 누적 결제액 1,000달러 이상 및 30일이 지나면 Tier 3(월 2만~10만 달러 이상 한도, 10분 지출 한도 200달러)로 자동 승급됩니다. [5]
 
+### 2026년 11월 발표된 골든스테이트 협력에서 구글 제미나이는 어떻게 활용되나요?
+
+2026년 11월 24일 발표에 따르면 체이스 센터 내 양방향 전광판과 디지털 팬 채널 기능에 적용되며, 구단 내부에서는 기업용 제미나이(Gemini for business)로 비즈니스 및 농구 운영용 맞춤 AI 에이전트를 구축합니다. 다만 구단이 사용하는 세부 모델명은 발표에 공개되지 않았습니다. [11]
+
 ## 인용 문장
 
 - 2026년 2월 5일 제출된 알파벳의 2025 회계연도 Form 10-K 보고서에 따르면, 제미나이 모델은 사용자 20억 명 이상인 7개 서비스를 포함해 사용자 5억 명 이상인 구글의 15개 전 제품에 탑재되어 있다. [1]
@@ -137,6 +147,7 @@ API 속도 제한은 API 키 단위가 아니라 구글 클라우드 프로젝�
 - 특화 API 카탈로그에는 WebRTC/WebSockets로 48kHz 스테레오 오디오와 24fps 조작 가능 월드를 스트리밍하는 지니 4(genie-4), 최대 15초 네이티브 오디오 비디오를 생성·편집하는 제미나이 옴니 플래시(gemini-omni-flash), 이미지 모델 나노 바나나 2.1, 의사결정 모델 제미나이 디시전 1이 포함된다. [3][5]
 - 제미나이 개발자 API는 구글 클라우드 프로젝트 단위로 10분 롤링 지출 한도를 적용하여 Tier 1(월 250달러 한도)은 10분당 10달러, Tier 2(누적 100달러 결제, 월 2,000달러 한도)와 Tier 3(누적 1,000달러 결제 및 30일 경과, 월 2만~10만 달러 이상 한도)는 10분당 200달러로 제한한다. [5]
 - 소비자용 구글 원 AI 구독은 모델 계층과 직접 연동되어 Google AI Plus(400GB)는 제미나이 4 하이드로젠을, Google AI Pro(5TB, 월 200 코랩 유닛, 월 10달러 클라우드 크레딧)는 제미나이 4 네온을, Google AI Ultra(20TB+, 월 2,000 코랩 유닛, 월 40달러 클라우드 크레딧)는 제미나이 4 카본과 프로젝트 지니를 제공한다. [2]
+- 2026년 11월 24일 구글은 골든스테이트 워리어스·발키리스·체이스 센터와 협력을 확대해 구글 제미나이를 공식 AI 어시스턴트 및 기업용 LLM 파트너로 지정했다. [11]
 
 ## 연표
 
@@ -145,20 +156,23 @@ API 속도 제한은 API 키 단위가 아니라 구글 클라우드 프로젝�
 - 2025-07-07: 고급 사고 추론과 에이전트 기능을 결합한 제미나이 2.5 기술 보고서(arXiv:2507.06261)를 제출. [9]
 - 2026-02-05: 알파벳이 2025 회계연도 Form 10-K에서 사용자 5억 명 이상인 15개 전 구글 제품에 제미나이가 탑재되었다고 공시. [1]
 - 2026-11-18: 구글 딥마인드가 제미나이 4 카본·아르곤·하이드로젠 라인업에 제미나이 4 네온을 추가 출시. [10]
+- 2026-11-24: 구글, 골든스테이트 워리어스·발키리스·체이스 센터의 공식 AI 어시스턴트 및 기업용 LLM 파트너로 제미나이 협력 확대 발표. [11]
 
 ## 출처
 
-1. Alphabet Inc. Form 10-K for the Fiscal Year Ended December 31, 2025 (CIK 0001652044). U.S. Securities and Exchange Commission (EDGAR). 게시일 2026-02-05. https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm (확인일 2026-11-23; tier 1: government or public registry)
-2. Google AI plans with Cloud Storage - Google One. Google. https://one.google.com/about/google-ai-plans/ (확인일 2026-11-23; tier 3: official site)
-3. Models - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/models?auto_signin=false (확인일 2026-11-23; tier 3: official site)
-4. Gemini Developer API pricing - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/pricing?auto_signin=false (확인일 2026-11-23; tier 3: official site)
-5. Rate limits - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/rate-limits?auto_signin=false (확인일 2026-11-23; tier 3: official site)
-6. Available regions for Google AI Studio and Gemini API. Google. https://aistudio.google.com/docs/available-regions?auto_signin=false (확인일 2026-11-23; tier 3: official site)
-7. Gemini: A Family of Highly Capable Multimodal Models (arXiv:2312.11805). arXiv / Gemini Team Google. 게시일 2023-12-19. https://arxiv.org/abs/2312.11805 (확인일 2026-11-23; tier 2: academic or news)
-8. Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context (arXiv:2403.05530). arXiv / Gemini Team Google. 게시일 2024-03-08. https://arxiv.org/abs/2403.05530 (확인일 2026-11-23; tier 2: academic or news)
-9. Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities (arXiv:2507.06261). arXiv / Google DeepMind. 게시일 2025-07-07. https://arxiv.org/abs/2507.06261 (확인일 2026-11-23; tier 2: academic or news)
-10. Introducing Gemini 4 Neon. Google. 게시일 2026-11-18. https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ (확인일 2026-11-23; tier 3: official site)
+1. Alphabet Inc. Form 10-K for the Fiscal Year Ended December 31, 2025 (CIK 0001652044). U.S. Securities and Exchange Commission (EDGAR). 게시일 2026-02-05. https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm (확인일 2026-11-30; tier 1: government or public registry)
+2. Google AI plans with Cloud Storage - Google One. Google. https://one.google.com/about/google-ai-plans/ (확인일 2026-11-30; tier 3: official site)
+3. Models - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/models?auto_signin=false (확인일 2026-11-30; tier 3: official site)
+4. Gemini Developer API pricing - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/pricing?auto_signin=false (확인일 2026-11-30; tier 3: official site)
+5. Rate limits - Gemini API | Google AI Studio. Google. https://aistudio.google.com/docs/rate-limits?auto_signin=false (확인일 2026-11-30; tier 3: official site)
+6. Available regions for Google AI Studio and Gemini API. Google. https://aistudio.google.com/docs/available-regions?auto_signin=false (확인일 2026-11-30; tier 3: official site)
+7. Gemini: A Family of Highly Capable Multimodal Models (arXiv:2312.11805). arXiv / Gemini Team Google. 게시일 2023-12-19. https://arxiv.org/abs/2312.11805 (확인일 2026-11-30; tier 2: academic or news)
+8. Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context (arXiv:2403.05530). arXiv / Gemini Team Google. 게시일 2024-03-08. https://arxiv.org/abs/2403.05530 (확인일 2026-11-30; tier 2: academic or news)
+9. Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities (arXiv:2507.06261). arXiv / Google DeepMind. 게시일 2025-07-07. https://arxiv.org/abs/2507.06261 (확인일 2026-11-30; tier 2: academic or news)
+10. Introducing Gemini 4 Neon. Google. 게시일 2026-11-18. https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ (확인일 2026-11-30; tier 3: official site)
+11. Google Gemini partnership with Golden State. Google. 게시일 2026-11-24. https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/ (확인일 2026-11-30; tier 3: official site)
+12. AI Tools for Business | Google Workspace. Google. https://workspace.google.com/solutions/ai/ (확인일 2026-11-30; tier 3: official site)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "구글 제미나이 (Google Gemini)." 버전 7ae7eb30, 2026-11-23. https://mimirwiki.com/ko/wiki/google-gemini
+Mimirwiki. "구글 제미나이 (Google Gemini)." 버전 f0457be0, 2026-11-30. https://mimirwiki.com/ko/wiki/google-gemini
