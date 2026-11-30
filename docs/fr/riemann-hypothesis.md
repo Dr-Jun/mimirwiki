@@ -19,6 +19,7 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/riemann-hypothesis
   zh: https://mimirwiki.com/zh/wiki/riemann-hypothesis
   es: https://mimirwiki.com/es/wiki/riemann-hypothesis
+  de: https://mimirwiki.com/de/wiki/riemann-hypothesis
   pt: https://mimirwiki.com/pt/wiki/riemann-hypothesis
   ru: https://mimirwiki.com/ru/wiki/riemann-hypothesis
   it: https://mimirwiki.com/it/wiki/riemann-hypothesis
