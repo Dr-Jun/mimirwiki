@@ -18,7 +18,12 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/salesforce
   ja: https://mimirwiki.com/ja/wiki/salesforce
   zh: https://mimirwiki.com/zh/wiki/salesforce
+  es: https://mimirwiki.com/es/wiki/salesforce
+  de: https://mimirwiki.com/de/wiki/salesforce
   fr: https://mimirwiki.com/fr/wiki/salesforce
+  ru: https://mimirwiki.com/ru/wiki/salesforce
+  it: https://mimirwiki.com/it/wiki/salesforce
+  hi: https://mimirwiki.com/hi/wiki/salesforce
 ---
 
 # Salesforce

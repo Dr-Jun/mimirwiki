@@ -4,7 +4,7 @@ subtitle: "U.S. semiconductor company designing data infrastructure, networking,
 canonical_url: https://mimirwiki.com/wiki/marvell-technology
 language: en
 page_class: entity
-revision_sha256: e689ddf8bcaf38e4745e17ae49bc0716468902fdee79cf8681871f767e393ce7
+revision_sha256: 7170df920a0b4bc44bc74d8d6f3972e7c4ee3b753ceb8f697e076c32d0eecbb7
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 6
@@ -17,8 +17,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/marvell-technology
   ja: https://mimirwiki.com/ja/wiki/marvell-technology
   zh: https://mimirwiki.com/zh/wiki/marvell-technology
+  de: https://mimirwiki.com/de/wiki/marvell-technology
+  fr: https://mimirwiki.com/fr/wiki/marvell-technology
+  pt: https://mimirwiki.com/pt/wiki/marvell-technology
+  ru: https://mimirwiki.com/ru/wiki/marvell-technology
   it: https://mimirwiki.com/it/wiki/marvell-technology
   hi: https://mimirwiki.com/hi/wiki/marvell-technology
+  ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
 # Marvell Technology
@@ -34,8 +39,8 @@ Marvell Technology, Inc. (NASDAQ: MRVL) is a U.S.-incorporated semiconductor com
 - **Stock Listing:** NASDAQ: MRVL (Nasdaq Global Select Market) [6]
 - **Chairman and CEO:** Matt Murphy (as of 2026-08-27) [4]
 - **Q2 FY2027 Net Revenue:** $2.739 billion (up 37% year over year; quarter ended August 1, 2026) (as of 2026-08-27) [4]
-- **Data Center Revenue Share (Q2 FY2027):** $2,171.5 million (79% of total revenue) (as of 2026-08-28) [5]
-- **Q3 FY2027 Earnings Call Date:** December 1, 2026 at 1:30 p.m. Pacific Time (as of 2026-11-30) [1]
+- **Q2 FY2027 Data Center Share:** $2,171.5 million (79% of total revenue) (as of 2026-08-28) [5]
+- **Q3 FY2027 Earnings Date:** December 1, 2026 at 1:30 p.m. Pacific Time (as of 2026-11-30) [1]
 
 ## Basic facts
 
@@ -45,7 +50,7 @@ Marvell Technology, Inc. (NASDAQ: MRVL) is a U.S.-incorporated semiconductor com
 - **Ticker Symbol:** NASDAQ: MRVL [6]
 - **Chairman and CEO:** Matt Murphy [4]
 - **Common Shares Outstanding:** 876.9 million (as of August 21, 2026) [5]
-- **Q2 FY2027 GAAP / Non-GAAP Gross Margin:** 53.1% GAAP / 58.9% non-GAAP [4]
+- **Q2 FY2027 Gross Margin:** 53.1% GAAP / 58.9% non-GAAP [4]
 - **Q3 FY2027 Revenue Outlook:** $3.150 billion +/- 5% (issued August 27, 2026) [4]
 
 ## Marvell Technology business overview and end markets
@@ -118,4 +123,4 @@ On August 27, 2026, Marvell guided Q3 FY2027 net revenue to $3.150 billion +/- 5
 
 ## Cite this page
 
-Mimirwiki. "Marvell Technology." Version e689ddf8, 2026-11-30. https://mimirwiki.com/wiki/marvell-technology
+Mimirwiki. "Marvell Technology." Version 7170df92, 2026-11-30. https://mimirwiki.com/wiki/marvell-technology

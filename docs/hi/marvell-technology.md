@@ -18,7 +18,12 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/marvell-technology
   ja: https://mimirwiki.com/ja/wiki/marvell-technology
   zh: https://mimirwiki.com/zh/wiki/marvell-technology
+  de: https://mimirwiki.com/de/wiki/marvell-technology
+  fr: https://mimirwiki.com/fr/wiki/marvell-technology
+  pt: https://mimirwiki.com/pt/wiki/marvell-technology
+  ru: https://mimirwiki.com/ru/wiki/marvell-technology
   it: https://mimirwiki.com/it/wiki/marvell-technology
+  ar: https://mimirwiki.com/ar/wiki/marvell-technology
 ---
 
 # मार्वेल टेक्नोलॉजी (Marvell Technology)

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/neladalkib
   zh: https://mimirwiki.com/zh/wiki/neladalkib
   es: https://mimirwiki.com/es/wiki/neladalkib
+  de: https://mimirwiki.com/de/wiki/neladalkib
+  fr: https://mimirwiki.com/fr/wiki/neladalkib
+  pt: https://mimirwiki.com/pt/wiki/neladalkib
+  ru: https://mimirwiki.com/ru/wiki/neladalkib
+  it: https://mimirwiki.com/it/wiki/neladalkib
+  hi: https://mimirwiki.com/hi/wiki/neladalkib
+  ar: https://mimirwiki.com/ar/wiki/neladalkib
 ---
 
 # Neladalkib（Nelkarmi）

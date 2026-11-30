@@ -4,7 +4,7 @@ subtitle: "U.S. enterprise cloud software company providing customer relationshi
 canonical_url: https://mimirwiki.com/wiki/salesforce
 language: en
 page_class: entity
-revision_sha256: 64810a648bd8024f421e6730300f3c9ab94a57aab788ecd95881fb5b93ffc818
+revision_sha256: 27e5da85bf76ff0dd93ea286c9c3e4e553c7d05c73f15efaf85cbf5c51a0a4f9
 date_modified: 2026-11-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
 source_count: 7
@@ -17,8 +17,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/salesforce
   ja: https://mimirwiki.com/ja/wiki/salesforce
   zh: https://mimirwiki.com/zh/wiki/salesforce
+  es: https://mimirwiki.com/es/wiki/salesforce
+  de: https://mimirwiki.com/de/wiki/salesforce
   fr: https://mimirwiki.com/fr/wiki/salesforce
   pt: https://mimirwiki.com/pt/wiki/salesforce
+  ru: https://mimirwiki.com/ru/wiki/salesforce
+  it: https://mimirwiki.com/it/wiki/salesforce
+  hi: https://mimirwiki.com/hi/wiki/salesforce
 ---
 
 # Salesforce
@@ -35,7 +40,7 @@ Salesforce, Inc. (NYSE: CRM) is a San Francisco-based enterprise cloud software 
 - **Headquarters:** Salesforce Tower, 415 Mission Street, San Francisco, California [6]
 - **Chair and CEO:** Marc Benioff (as of 2026-08-26) [4]
 - **Q2 FY2027 Revenue:** $11.3 billion (up 11% year over year; quarter ended July 31, 2026) (as of 2026-08-26) [4]
-- **Agentforce & Data 360 ARR (Q2 FY2027):** Nearly $3.9 billion (up over 210% year over year); Agentforce ARR over $1.5 billion (as of 2026-08-26) [4]
+- **Q2 FY2027 Agentforce ARR:** Nearly $3.9 billion (up over 210% year over year); Agentforce ARR over $1.5 billion (as of 2026-08-26) [4]
 
 ## Basic facts
 
@@ -45,7 +50,7 @@ Salesforce, Inc. (NYSE: CRM) is a San Francisco-based enterprise cloud software 
 - **Chair and CEO:** Marc Benioff [4]
 - **President, CFO and COO:** Robin Washington [4]
 - **Core Platforms:** CRM (Sales, Service, Marketing, Commerce), Agentforce, Data 360, Slack, Tableau, Informatica [2]
-- **Q2 FY2027 cRPO / Total RPO:** $33.5 billion cRPO (+14% Y/Y) / $66.3 billion total RPO (+11% Y/Y) [4]
+- **Q2 FY2027 cRPO / RPO:** $33.5 billion cRPO (+14% Y/Y) / $66.3 billion total RPO (+11% Y/Y) [4]
 - **Cumulative AWS Marketplace Sales:** Over $8 billion (as of November 30, 2026) [6]
 
 ## Salesforce platform scope and core products
@@ -116,4 +121,4 @@ As of November 30, 2026, the Tableau and Informatica plugins for AWS Quick, Kiro
 
 ## Cite this page
 
-Mimirwiki. "Salesforce." Version 64810a64, 2026-11-30. https://mimirwiki.com/wiki/salesforce
+Mimirwiki. "Salesforce." Version 27e5da85, 2026-11-30. https://mimirwiki.com/wiki/salesforce
