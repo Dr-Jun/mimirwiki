@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/llms-txt
   zh: https://mimirwiki.com/zh/wiki/llms-txt
   es: https://mimirwiki.com/es/wiki/llms-txt
+  de: https://mimirwiki.com/de/wiki/llms-txt
+  fr: https://mimirwiki.com/fr/wiki/llms-txt
+  pt: https://mimirwiki.com/pt/wiki/llms-txt
+  ru: https://mimirwiki.com/ru/wiki/llms-txt
+  it: https://mimirwiki.com/it/wiki/llms-txt
+  hi: https://mimirwiki.com/hi/wiki/llms-txt
+  ar: https://mimirwiki.com/ar/wiki/llms-txt
 ---
 
 # llms.txt

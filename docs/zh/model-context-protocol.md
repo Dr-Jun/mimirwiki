@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/model-context-protocol
   ja: https://mimirwiki.com/ja/wiki/model-context-protocol
   es: https://mimirwiki.com/es/wiki/model-context-protocol
+  de: https://mimirwiki.com/de/wiki/model-context-protocol
+  fr: https://mimirwiki.com/fr/wiki/model-context-protocol
+  pt: https://mimirwiki.com/pt/wiki/model-context-protocol
+  ru: https://mimirwiki.com/ru/wiki/model-context-protocol
+  it: https://mimirwiki.com/it/wiki/model-context-protocol
+  hi: https://mimirwiki.com/hi/wiki/model-context-protocol
+  ar: https://mimirwiki.com/ar/wiki/model-context-protocol
 ---
 
 # 模型上下文协议

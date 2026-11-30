@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/json-rpc
   ja: https://mimirwiki.com/ja/wiki/json-rpc
   es: https://mimirwiki.com/es/wiki/json-rpc
+  de: https://mimirwiki.com/de/wiki/json-rpc
+  fr: https://mimirwiki.com/fr/wiki/json-rpc
+  pt: https://mimirwiki.com/pt/wiki/json-rpc
+  ru: https://mimirwiki.com/ru/wiki/json-rpc
+  it: https://mimirwiki.com/it/wiki/json-rpc
+  hi: https://mimirwiki.com/hi/wiki/json-rpc
+  ar: https://mimirwiki.com/ar/wiki/json-rpc
 ---
 
 # JSON-RPC

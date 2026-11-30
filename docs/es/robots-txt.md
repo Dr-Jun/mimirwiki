@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/robots-txt
   ja: https://mimirwiki.com/ja/wiki/robots-txt
   zh: https://mimirwiki.com/zh/wiki/robots-txt
+  de: https://mimirwiki.com/de/wiki/robots-txt
+  fr: https://mimirwiki.com/fr/wiki/robots-txt
+  pt: https://mimirwiki.com/pt/wiki/robots-txt
+  ru: https://mimirwiki.com/ru/wiki/robots-txt
+  it: https://mimirwiki.com/it/wiki/robots-txt
+  hi: https://mimirwiki.com/hi/wiki/robots-txt
+  ar: https://mimirwiki.com/ar/wiki/robots-txt
 ---
 
 # robots.txt

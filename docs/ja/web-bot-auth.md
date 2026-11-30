@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/web-bot-auth
   zh: https://mimirwiki.com/zh/wiki/web-bot-auth
   es: https://mimirwiki.com/es/wiki/web-bot-auth
+  de: https://mimirwiki.com/de/wiki/web-bot-auth
+  fr: https://mimirwiki.com/fr/wiki/web-bot-auth
+  pt: https://mimirwiki.com/pt/wiki/web-bot-auth
+  ru: https://mimirwiki.com/ru/wiki/web-bot-auth
+  it: https://mimirwiki.com/it/wiki/web-bot-auth
+  hi: https://mimirwiki.com/hi/wiki/web-bot-auth
+  ar: https://mimirwiki.com/ar/wiki/web-bot-auth
 ---
 
 # Web Bot Auth

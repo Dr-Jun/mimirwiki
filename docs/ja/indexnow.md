@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/indexnow
   zh: https://mimirwiki.com/zh/wiki/indexnow
   es: https://mimirwiki.com/es/wiki/indexnow
+  de: https://mimirwiki.com/de/wiki/indexnow
+  fr: https://mimirwiki.com/fr/wiki/indexnow
+  pt: https://mimirwiki.com/pt/wiki/indexnow
+  ru: https://mimirwiki.com/ru/wiki/indexnow
+  it: https://mimirwiki.com/it/wiki/indexnow
+  hi: https://mimirwiki.com/hi/wiki/indexnow
+  ar: https://mimirwiki.com/ar/wiki/indexnow
 ---
 
 # IndexNow

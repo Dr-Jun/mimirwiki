@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/claude
   ja: https://mimirwiki.com/ja/wiki/claude
   es: https://mimirwiki.com/es/wiki/claude
+  de: https://mimirwiki.com/de/wiki/claude
+  fr: https://mimirwiki.com/fr/wiki/claude
+  pt: https://mimirwiki.com/pt/wiki/claude
+  ru: https://mimirwiki.com/ru/wiki/claude
+  it: https://mimirwiki.com/it/wiki/claude
+  hi: https://mimirwiki.com/hi/wiki/claude
+  ar: https://mimirwiki.com/ar/wiki/claude
 ---
 
 # Claude

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/github-copilot
   ja: https://mimirwiki.com/ja/wiki/github-copilot
   zh: https://mimirwiki.com/zh/wiki/github-copilot
+  de: https://mimirwiki.com/de/wiki/github-copilot
+  fr: https://mimirwiki.com/fr/wiki/github-copilot
+  pt: https://mimirwiki.com/pt/wiki/github-copilot
+  ru: https://mimirwiki.com/ru/wiki/github-copilot
+  it: https://mimirwiki.com/it/wiki/github-copilot
+  hi: https://mimirwiki.com/hi/wiki/github-copilot
+  ar: https://mimirwiki.com/ar/wiki/github-copilot
 ---
 
 # GitHub Copilot

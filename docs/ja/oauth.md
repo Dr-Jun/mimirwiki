@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/oauth
   zh: https://mimirwiki.com/zh/wiki/oauth
   es: https://mimirwiki.com/es/wiki/oauth
+  de: https://mimirwiki.com/de/wiki/oauth
+  fr: https://mimirwiki.com/fr/wiki/oauth
+  pt: https://mimirwiki.com/pt/wiki/oauth
+  ru: https://mimirwiki.com/ru/wiki/oauth
+  it: https://mimirwiki.com/it/wiki/oauth
+  hi: https://mimirwiki.com/hi/wiki/oauth
+  ar: https://mimirwiki.com/ar/wiki/oauth
 ---
 
 # OAuth

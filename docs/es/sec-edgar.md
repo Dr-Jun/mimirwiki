@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/sec-edgar
   ja: https://mimirwiki.com/ja/wiki/sec-edgar
   zh: https://mimirwiki.com/zh/wiki/sec-edgar
+  de: https://mimirwiki.com/de/wiki/sec-edgar
+  fr: https://mimirwiki.com/fr/wiki/sec-edgar
+  pt: https://mimirwiki.com/pt/wiki/sec-edgar
+  ru: https://mimirwiki.com/ru/wiki/sec-edgar
+  it: https://mimirwiki.com/it/wiki/sec-edgar
+  hi: https://mimirwiki.com/hi/wiki/sec-edgar
+  ar: https://mimirwiki.com/ar/wiki/sec-edgar
 ---
 
 # SEC EDGAR

@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/noreaster.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/noreaster
+  ja: https://mimirwiki.com/ja/wiki/noreaster
+  zh: https://mimirwiki.com/zh/wiki/noreaster
+  es: https://mimirwiki.com/es/wiki/noreaster
+  de: https://mimirwiki.com/de/wiki/noreaster
+  fr: https://mimirwiki.com/fr/wiki/noreaster
+  pt: https://mimirwiki.com/pt/wiki/noreaster
+  ru: https://mimirwiki.com/ru/wiki/noreaster
+  it: https://mimirwiki.com/it/wiki/noreaster
+  hi: https://mimirwiki.com/hi/wiki/noreaster
+  ar: https://mimirwiki.com/ar/wiki/noreaster
 ---
 
 # Nor'easter

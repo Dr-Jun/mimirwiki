@@ -21,6 +21,10 @@ translations:
   de: https://mimirwiki.com/de/wiki/well-known-uri
   fr: https://mimirwiki.com/fr/wiki/well-known-uri
   pt: https://mimirwiki.com/pt/wiki/well-known-uri
+  ru: https://mimirwiki.com/ru/wiki/well-known-uri
+  it: https://mimirwiki.com/it/wiki/well-known-uri
+  hi: https://mimirwiki.com/hi/wiki/well-known-uri
+  ar: https://mimirwiki.com/ar/wiki/well-known-uri
 ---
 
 # Well-Known URI

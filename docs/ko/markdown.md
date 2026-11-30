@@ -18,6 +18,13 @@ translations:
   ja: https://mimirwiki.com/ja/wiki/markdown
   zh: https://mimirwiki.com/zh/wiki/markdown
   es: https://mimirwiki.com/es/wiki/markdown
+  de: https://mimirwiki.com/de/wiki/markdown
+  fr: https://mimirwiki.com/fr/wiki/markdown
+  pt: https://mimirwiki.com/pt/wiki/markdown
+  ru: https://mimirwiki.com/ru/wiki/markdown
+  it: https://mimirwiki.com/it/wiki/markdown
+  hi: https://mimirwiki.com/hi/wiki/markdown
+  ar: https://mimirwiki.com/ar/wiki/markdown
 ---
 
 # 마크다운

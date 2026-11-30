@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/escapade
   zh: https://mimirwiki.com/zh/wiki/escapade
   es: https://mimirwiki.com/es/wiki/escapade
+  de: https://mimirwiki.com/de/wiki/escapade
+  fr: https://mimirwiki.com/fr/wiki/escapade
+  pt: https://mimirwiki.com/pt/wiki/escapade
+  ru: https://mimirwiki.com/ru/wiki/escapade
+  it: https://mimirwiki.com/it/wiki/escapade
+  hi: https://mimirwiki.com/hi/wiki/escapade
+  ar: https://mimirwiki.com/ar/wiki/escapade
 ---
 
 # ESCAPADE

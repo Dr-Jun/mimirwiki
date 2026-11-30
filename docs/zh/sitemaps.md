@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/sitemaps
   ja: https://mimirwiki.com/ja/wiki/sitemaps
   es: https://mimirwiki.com/es/wiki/sitemaps
+  de: https://mimirwiki.com/de/wiki/sitemaps
+  fr: https://mimirwiki.com/fr/wiki/sitemaps
+  pt: https://mimirwiki.com/pt/wiki/sitemaps
+  ru: https://mimirwiki.com/ru/wiki/sitemaps
+  it: https://mimirwiki.com/it/wiki/sitemaps
+  hi: https://mimirwiki.com/hi/wiki/sitemaps
+  ar: https://mimirwiki.com/ar/wiki/sitemaps
 ---
 
 # 站点地图

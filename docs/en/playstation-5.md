@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/playstation-5.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/playstation-5
+  ja: https://mimirwiki.com/ja/wiki/playstation-5
+  zh: https://mimirwiki.com/zh/wiki/playstation-5
+  es: https://mimirwiki.com/es/wiki/playstation-5
+  de: https://mimirwiki.com/de/wiki/playstation-5
+  fr: https://mimirwiki.com/fr/wiki/playstation-5
+  pt: https://mimirwiki.com/pt/wiki/playstation-5
+  ru: https://mimirwiki.com/ru/wiki/playstation-5
+  it: https://mimirwiki.com/it/wiki/playstation-5
+  hi: https://mimirwiki.com/hi/wiki/playstation-5
+  ar: https://mimirwiki.com/ar/wiki/playstation-5
 ---
 
 # PlayStation 5

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/json-ld
   zh: https://mimirwiki.com/zh/wiki/json-ld
   es: https://mimirwiki.com/es/wiki/json-ld
+  de: https://mimirwiki.com/de/wiki/json-ld
+  fr: https://mimirwiki.com/fr/wiki/json-ld
+  pt: https://mimirwiki.com/pt/wiki/json-ld
+  ru: https://mimirwiki.com/ru/wiki/json-ld
+  it: https://mimirwiki.com/it/wiki/json-ld
+  hi: https://mimirwiki.com/hi/wiki/json-ld
+  ar: https://mimirwiki.com/ar/wiki/json-ld
 ---
 
 # JSON-LD

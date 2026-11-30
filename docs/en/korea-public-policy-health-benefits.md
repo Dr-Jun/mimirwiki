@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/korea-public-policy-health-benefits.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/korea-public-policy-health-benefits
+  ja: https://mimirwiki.com/ja/wiki/korea-public-policy-health-benefits
+  zh: https://mimirwiki.com/zh/wiki/korea-public-policy-health-benefits
+  es: https://mimirwiki.com/es/wiki/korea-public-policy-health-benefits
+  de: https://mimirwiki.com/de/wiki/korea-public-policy-health-benefits
+  fr: https://mimirwiki.com/fr/wiki/korea-public-policy-health-benefits
+  pt: https://mimirwiki.com/pt/wiki/korea-public-policy-health-benefits
+  ru: https://mimirwiki.com/ru/wiki/korea-public-policy-health-benefits
+  it: https://mimirwiki.com/it/wiki/korea-public-policy-health-benefits
+  hi: https://mimirwiki.com/hi/wiki/korea-public-policy-health-benefits
+  ar: https://mimirwiki.com/ar/wiki/korea-public-policy-health-benefits
 ---
 
 # Public Policy Health Benefits in South Korea

@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/hreflang
   zh: https://mimirwiki.com/zh/wiki/hreflang
   es: https://mimirwiki.com/es/wiki/hreflang
+  de: https://mimirwiki.com/de/wiki/hreflang
+  fr: https://mimirwiki.com/fr/wiki/hreflang
+  pt: https://mimirwiki.com/pt/wiki/hreflang
+  ru: https://mimirwiki.com/ru/wiki/hreflang
+  it: https://mimirwiki.com/it/wiki/hreflang
+  hi: https://mimirwiki.com/hi/wiki/hreflang
+  ar: https://mimirwiki.com/ar/wiki/hreflang
 ---
 
 # hreflang

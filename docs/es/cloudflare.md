@@ -18,6 +18,13 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/cloudflare
   ja: https://mimirwiki.com/ja/wiki/cloudflare
   zh: https://mimirwiki.com/zh/wiki/cloudflare
+  de: https://mimirwiki.com/de/wiki/cloudflare
+  fr: https://mimirwiki.com/fr/wiki/cloudflare
+  pt: https://mimirwiki.com/pt/wiki/cloudflare
+  ru: https://mimirwiki.com/ru/wiki/cloudflare
+  it: https://mimirwiki.com/it/wiki/cloudflare
+  hi: https://mimirwiki.com/hi/wiki/cloudflare
+  ar: https://mimirwiki.com/ar/wiki/cloudflare
 ---
 
 # Cloudflare
