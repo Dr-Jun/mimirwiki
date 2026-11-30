@@ -8,9 +8,10 @@
 
 [![Website](https://img.shields.io/badge/website-mimirwiki.com-2e4bff?style=for-the-badge)](https://mimirwiki.com)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-0c0c10?style=for-the-badge)](https://mimirwiki.com/llms.txt)
-[![Languages](https://img.shields.io/badge/languages-English%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%E4%B8%AD%E6%96%87-0c0c10?style=for-the-badge)](https://mimirwiki.com/ko)
+[![AI Visits](https://img.shields.io/badge/AI_visits-live_telemetry-0c0c10?style=for-the-badge)](https://mimirwiki.com/ai-visits)
+[![Languages](https://img.shields.io/badge/languages-12_languages-0c0c10?style=for-the-badge)](https://mimirwiki.com/wiki)
 
-[Website](https://mimirwiki.com) · [All pages](https://mimirwiki.com/wiki) · [한국어](https://mimirwiki.com/ko) · [日本語](https://mimirwiki.com/ja/wiki) · [中文](https://mimirwiki.com/zh/wiki) · [Check your website](https://mimirwiki.com/check)
+[Website](https://mimirwiki.com) · [All pages](https://mimirwiki.com/wiki) · [AI visits](https://mimirwiki.com/ai-visits) · [Check your website](https://mimirwiki.com/check) · [llms.txt](https://mimirwiki.com/llms.txt)
 
 </div>
 
@@ -72,6 +73,10 @@ Or ask for the format with a header:
 curl -H "Accept: text/markdown" https://mimirwiki.com/wiki/json-rpc
 ```
 
+## Live AI crawler telemetry
+
+We publish live crawler statistics at [mimirwiki.com/ai-visits](https://mimirwiki.com/ai-visits), showing verified visits by bot (`PerplexityBot`, `GoogleOther`, `GPTBot`, `ClaudeBot`, `Googlebot`, `ExaSearchBot`, `OAI-SearchBot`, `bingbot`, `Applebot`, `ChatGPT-User`, `DuckAssistBot`) and by requested format (HTML, Markdown, plain text, JSON, JSON-LD).
+
 ## Example pages
 
 | AI | Web standards | Other subjects |
@@ -92,21 +97,32 @@ Enter a website address at [mimirwiki.com/check](https://mimirwiki.com/check) to
 
 ## In this repository
 
+Pages are published in 12 languages (`en`, `ko`, `ja`, `zh`, `es`, `de`, `fr`, `pt`, `ru`, `it`, `hi`, `ar`).
+
 | Path | Contents |
 |---|---|
-| [docs/en](docs/en) | All pages in English, as Markdown |
-| [docs/ko](docs/ko) | All pages in Korean, as Markdown |
-| [docs/ja](docs/ja) | All pages in Japanese, as Markdown |
-| [docs/zh](docs/zh) | All pages in Simplified Chinese, as Markdown |
-| [docs/README.md](docs/README.md) | The list of pages |
-| [FORMAT.md](FORMAT.md) | The page format |
+| [docs/en](docs/en) | English pages (Markdown) |
+| [docs/ko](docs/ko) | Korean pages (Markdown) |
+| [docs/ja](docs/ja) | Japanese pages (Markdown) |
+| [docs/zh](docs/zh) | Simplified Chinese pages (Markdown) |
+| [docs/es](docs/es) | Spanish pages (Markdown) |
+| [docs/de](docs/de) | German pages (Markdown) |
+| [docs/fr](docs/fr) | French pages (Markdown) |
+| [docs/pt](docs/pt) | Portuguese pages (Markdown) |
+| [docs/ru](docs/ru) | Russian pages (Markdown) |
+| [docs/it](docs/it) | Italian pages (Markdown) |
+| [docs/hi](docs/hi) | Hindi pages (Markdown) |
+| [docs/ar](docs/ar) | Arabic pages (Markdown) |
+| [docs/README.md](docs/README.md) | Full index of pages |
+| [FORMAT.md](FORMAT.md) | Canonical page format |
 
-The files in `docs/` are updated when pages are published on mimirwiki.com.
+The files in `docs/` are updated automatically when pages are published on mimirwiki.com.
 
 ## For AI agents
 
-- [llms.txt](https://mimirwiki.com/llms.txt): a list of all pages with their Markdown addresses
-- [llms-full.txt](https://mimirwiki.com/llms-full.txt): the full text of all pages
+- [llms.txt](https://mimirwiki.com/llms.txt): index of pages with their Markdown addresses
+- [llms-full.txt](https://mimirwiki.com/llms-full.txt): full text of pages
+- [ai-visits](https://mimirwiki.com/ai-visits): live AI crawler statistics
 - [sitemap.xml](https://mimirwiki.com/sitemap.xml)
 - [robots.txt](https://mimirwiki.com/robots.txt): AI crawlers are allowed
 
@@ -115,11 +131,3 @@ The files in `docs/` are updated when pages are published on mimirwiki.com.
 The pages in `docs/` are licensed under [CC BY 4.0](LICENSE). You can copy and adapt them if you credit Mimirwiki and link to the page on mimirwiki.com.
 
 The Mimirwiki name and the images in `assets/` are not covered by this license.
-
----
-
-<div align="center">
-
-<sub>© 2026 Mimirwiki · Logos and trademarks belong to their owners.</sub>
-
-</div>
