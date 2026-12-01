@@ -1,13 +1,13 @@
 ---
 title: "NVIDIA"
-subtitle: "GPU、AIデータセンターシステムおよびCUDAソフトウェアスタックを設計する米国のアクセラレーテッドコンピューティング半導体企業"
+subtitle: "GPU、AIデータセンター向けシステム、CUDAソフトウェアを設計する米国の高速コンピューティング・半導体企業"
 canonical_url: https://mimirwiki.com/ja/wiki/nvidia
 language: ja
 page_class: entity
-revision_sha256: 78e8d2477dffcad29605ef0f3bbe2e53df8973a8744d732093cda451023e63dd
-date_modified: 2026-11-29
+revision_sha256: e6c910f9fda1ca8a77491b26e9113cadb081ec7c85ccabb20fc39f8110d2a440
+date_modified: 2026-12-01
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 15
+source_count: 18
 alternates:
   md: https://mimirwiki.com/ja/wiki/nvidia.md
   txt: https://mimirwiki.com/ja/wiki/nvidia.txt
@@ -18,148 +18,134 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/nvidia
   zh: https://mimirwiki.com/zh/wiki/nvidia
   es: https://mimirwiki.com/es/wiki/nvidia
+  de: https://mimirwiki.com/de/wiki/nvidia
+  fr: https://mimirwiki.com/fr/wiki/nvidia
+  pt: https://mimirwiki.com/pt/wiki/nvidia
+  ru: https://mimirwiki.com/ru/wiki/nvidia
+  it: https://mimirwiki.com/it/wiki/nvidia
   hi: https://mimirwiki.com/hi/wiki/nvidia
   ar: https://mimirwiki.com/ar/wiki/nvidia
 ---
 
 # NVIDIA
 
-> 2026年11月、NVIDIAは過去最高の業績発表と並行して急速な経営陣の交代を経験した。共同創業者のジェンスン・フアンが2026年11月11日付で社長、CEOおよび取締役を辞任した（EVP兼CFOのコレット・M・クレスが暫定CEOを務め、ハーヴェイ・C・ジョーンズが取締役会議長に就任）。しかし取締役会は2026年11月22日に全会一致で決議し（11月23日発表）、フアンを即時発効で社長、CEOおよび取締役に復職させた。ジョーンズは取締役会議長に留任し、クレスはEVP兼CFOを継続している。またNVIDIAは国家安全保障・輸出管理監督委員会の設置および最高コンプライアンス責任者の選定開始とともに、2027会計年度第3四半期（Q3 FY2027）の売上高1,158億ドル（前四半期比+20%、前年同期比+103%、データセンター部門1,076億ドル）、GAAP純利益653億ドル（希薄化後EPS 2.70ドル）、Vera Rubin NVL72の初期出荷開始、およびHugging Faceの買収合意を発表した。
+> NVIDIA Corporation（NASDAQ: NVDA）は、サンタクララに本社を置き、GPU、AIラックシステム（Vera Rubin NVL72）、CUDAソフトウェアを設計する半導体企業である。2026年11月に2027会計年度第3四半期の売上高1,158億米ドルを発表し、11月22日にジェンスン・フアンがCEOに復職した。11月30日には輸出管理体制の拡充を発表し、米国外のNeocloud事業者にFleet Intelligenceの利用を義務付けるとともに、最高コンプライアンス責任者、最高セキュリティ責任者（CSO）、GINS担当バイスプレジデントの報告体制を示した。
 
-NVIDIA Corporation（NASDAQ: NVDA、日本語表記：エヌビディア）は、米国カリフォルニア州サンタクララに本社を置く多国籍テクノロジー企業であり、ファブレス半導体メーカーである。1993年4月にジェンスン・フアン（Jensen Huang）、クリス・マラコウスキー（Chris Malachowsky）、カーティス・プリエム（Curtis Priem）によって設立され、グラフィックス処理装置（GPU）、ARMベースのデータセンター向けCPU、高速インターコネクト（NVLink、Quantum InfiniBand、Spectrum-Xイーサネット）、および世界の人工知能（AI）インフラを支えるアクセラレーテッドコンピューティング向けソフトウェアスタック「CUDA」を設計している。
+NVIDIA Corporation（NASDAQ: NVDA）は、米国カリフォルニア州サンタクララに本社を置くファブレス半導体・高速コンピューティング企業である。1993年4月にジェンスン・フアン、クリス・マラコウスキー、カーティス・プリームが設立した。GPU、Armベースのデータセンター向けCPU、高速インターコネクト（NVLink、Quantum InfiniBand、Spectrum-X Ethernet）、CUDAソフトウェアスタックを設計しており、2027会計年度第3四半期には過去最高の1,158億米ドルの売上高を計上した。2026年11月には、ジェンスン・フアンCEOが一時辞任した後、取締役会が輸出管理を監督する委員会を設置し、全会一致でフアンを復職させた。同年11月30日、NVIDIAは国家安全保障と輸出管理に関するコンプライアンス施策の拡充を発表した。
 
-**別名:** NVIDIA Corporation, NVDA, Nvidia, エヌビディア
+**別名:** NVIDIA Corporation, NVDA, Nvidia
 
 ## 主要な事実
 
-- **経営陣:** ジェンスン・フアン（社長・CEO兼取締役、2026年11月22日復職）、ハーヴェイ・C・ジョーンズ（取締役会議長）、コレット・M・クレス（EVP兼CFO） (時点 2026-11-23) [9]
-- **Q3 FY2027 売上高:** 1,158億ドル（前四半期比+20%、前年同期比+103%）。データセンタープラットフォームは1,076億ドル（前四半期比+21%、前年同期比+110%） (時点 2026-11-17) [4]
-- **主力データセンターアーキテクチャ:** Vera Rubin（Rubin GPU、Vera CPU、Vera Rubin NVL72）およびBlackwell Ultra (時点 2026-11-23) [4]
-- **進行中の戦略的買収:** Hugging Faceの買収合意（Q3 FY27決算と併せて発表） (時点 2026-11-17) [4]
+- **経営陣:** ジェンスン・フアン（CEO、2026年11月22日復職）、ハーベイ・C・ジョーンズ（取締役会議長）、コレット・M・クレス（CFO） (時点 2026-11-30) [9]
+- **2027会計年度第3四半期の売上高:** 1,158億米ドル（前年同期比103%増）、データセンター部門は1,076億米ドル (時点 2026-11-17) [4]
+- **主力アーキテクチャ:** Vera Rubin NVL72（Rubin GPUとVera CPUの組み合わせ）、Blackwell Ultra (時点 2026-11-23) [4]
+- **11月30日発表のコンプライアンス方針:** 米国外のNeocloud事業者に、BISの監査に向けたFleet Intelligenceの利用を義務付け (時点 2026-11-30) [16]
+- **手続き中の買収:** Hugging Faceの買収合意（2026年11月17日発表） (時点 2026-11-17) [4]
 
 ## ファクトシート
 
 - **正式社名:** NVIDIA Corporation（SEC CIK 0001045810） [1]
-- **証券コード:** NASDAQ: NVDA [1]
-- **設立:** 1993年4月（カリフォルニア州）。1998年4月にデラウェア州へ法人再登録 [1]
-- **創業者:** ジェンスン・フアン、クリス・マラコウスキー、カーティス・プリエム [11]
-- **本社所在地:** 2788 San Tomas Expressway, Santa Clara, California 95051, U.S. [1]
-- **経営陣（2026年11月23日時点）:** ジェンスン・フアン（社長・CEO兼取締役）、ハーヴェイ・C・ジョーンズ（取締役会議長）、コレット・M・クレス（EVP兼CFO） (時点 2026-11-23) [9]
-- **Q3 FY27 売上高・純利益:** 売上高1,158億ドル（前年同期比+103%） / GAAP純利益653億ドル（2026年10月25日終了四半期） [4]
-- **Q4 FY27 売上高見通し:** 1,300億ドル（+/- 3%） [4]
+- **株式ティッカー:** NASDAQ: NVDA [1]
+- **設立:** 1993年4月にカリフォルニア州で設立、1998年にデラウェア州で法人を再設立 [1]
+- **創業者:** ジェンスン・フアン、クリス・マラコウスキー、カーティス・プリーム [11]
+- **本社:** 米国カリフォルニア州サンタクララ、2788 San Tomas Expressway, Santa Clara, CA 95051 [1]
+- **経営陣:** ジェンスン・フアン（CEO）、ハーベイ・C・ジョーンズ（取締役会議長）、コレット・M・クレス（CFO） (時点 2026-11-30) [9]
+- **2027会計年度第3四半期の売上高と純利益:** 売上高1,158億米ドル、米国会計基準（GAAP）に基づく純利益653億米ドル（2026年10月25日終了） [4]
+- **2027会計年度第4四半期の売上高見通し:** 1,300億米ドル（±3%） [4]
 
-## NVIDIAの企業概要と事業セグメント
+## NVIDIAの会社概要と事業セグメント
 
-NVIDIA Corporationは、3Dグラフィックスアクセラレーションの先駆者となることを目指し、1993年4月にジェンスン・フアン、クリス・マラコウスキー、カーティス・プリエムによって設立された。同社は1999年にグラフィックス処理装置（GPU）を発明し、2006年に並列プログラミングモデル「**CUDA**」を発表した。[1][11] カリフォルニア州サンタクララに本社を置き（SEC CIK `0001045810`）、ウエハー製造、広帯域メモリ、先端パッケージングを業界パートナーに委託するファブレス製造モデルを採用している。[1]
+NVIDIA Corporationは、1993年4月にジェンスン・フアン、クリス・マラコウスキー、カーティス・プリームによって設立された。1999年にGPUを、2006年に並列プログラミングモデルCUDAを導入した。[1][11] カリフォルニア州サンタクララに本社を置くNVIDIA（SEC CIK 0001045810）は、ファブレス方式で事業を展開している。2027会計年度の報告セグメントは、コンピュート・ネットワーキング（第3四半期の売上高1,060億米ドル）とグラフィックス（同98億米ドル）の2つである。[1][4][5]
 
-2027会計年度において、NVIDIAは2つの報告事業セグメント（Q3 FY27の売上高が1,060億ドルの**コンピュート＆ネットワーキング（Compute & Networking）**、および同98億ドルの**グラフィックス（Graphics）**）と、データセンターおよびエッジコンピューティングの2つの市場プラットフォームに分けて財務実績を報告している。[1][4][5] 1. **データセンター（Data Center）**：アクセラレーテッドAIコンピューティングプラットフォーム（Hopper、Blackwell、Blackwell Ultra、およびラックスケールのVera Rubin NVL72システム）、ARMベースのGraceおよびVeraデータセンターCPU、高速ネットワーキング（NVLink、Quantum InfiniBand、Spectrum-Xイーサネット）、ならびにNVIDIA AI Enterpriseソフトウェアを包含し、ハイパースケール顧客群（Q3 FY27で601億ドル）とAIクラウド・産業・エンタープライズ顧客群（Q3 FY27で475億ドル）を対象としている。[4][5][8] 2. **エッジコンピューティング（Edge Computing）**（Q3 FY27で82億ドル）：GeForce RTX GPU、DLSS 5、RTX SparkノートPC、デスクトップAIシステム「DGX Spark 64GB」、自動運転開発ツール、およびIsaacロボティクスプラットフォームが含まれる。[4][5]
+市場別プラットフォームで見ると、2027会計年度第3四半期のデータセンター売上高は、Hopper、Blackwell、Blackwell Ultra、Vera Rubin NVL72の各システムで1,076億米ドルとなった。内訳は、ハイパースケール向けが601億米ドル、AIクラウド・産業・企業向けが475億米ドルであった。エッジコンピューティングの売上高は、GeForce RTX、DLSS 5、RTX Spark、DGX Spark 64GB、自動運転向けツール、Isaacロボティクスなどで82億米ドルとなった。[4][5][8]
 
-## NVIDIAにおける2026年11月のCEO辞任・復職とガバナンス改革
+## 2026年11月のNVIDIAの経営陣交代とガバナンス
 
-2026年11月、NVIDIAは一連の重大な経営陣の交代およびコーポレートガバナンス改革を実施した。[2][6][7][9][10] 2026年11月12日に米国証券取引委員会（SEC）へ提出されたForm 8-K（Item 5.02）および同社の発表によれば、取締役会は**2026年11月11日**に共同創業者の**ジェンスン（ジェン・スン）・フアン（Jensen / Jen-Hsun Huang）**による社長、最高経営責任者（CEO）および取締役の即時辞任を受理した。[2][6] 同時に、取締役会は2つの体制移行措置を講じた。[2][6] - エグゼクティブ・バイスプレジデント兼最高財務責任者（EVP兼CFO）の**コレット・M・クレス（Colette M. Kress）**（59歳、2013年9月よりNVIDIAのEVP兼CFOを歴任）を、取締役会による後任CEO選定期間中の**暫定最高経営責任者（Interim CEO）**に任命し、EVP兼CFO職を兼務させた。[2][6] - 長年取締役を務めてきた**ハーヴェイ・C・ジョーンズ（Harvey C. Jones）**（73歳、1993年よりNVIDIA取締役、Square Wave Venturesマネージングパートナー、元Synopsys, Inc. CEO兼エグゼクティブチェアマン）を、NVIDIA史上初となる**取締役会議長（Chair of the Board）**に選任した。[2][6]
+2026年11月、NVIDIAでは短期間に経営陣とガバナンス体制が大きく変わった。[2][6][7][9][10] 11月11日（11月12日にForm 8-Kで開示）、取締役会は共同創業者ジェンスン・フアンの社長、最高経営責任者（CEO）、取締役の辞任を受理した。エグゼクティブバイスプレジデント（EVP）兼最高財務責任者（CFO）のコレット・M・クレスを暫定CEOに、長年取締役を務めてきたハーベイ・C・ジョーンズを取締役会議長に任命した。[2][6] 11月17日、取締役会は常設の国家安全保障・輸出管理監督委員会を設置した。スザンヌ・ノラ・ジョンソンが委員長を務め、取締役のスティーブン・C・ニールとジョン・O・ダビリが委員に就いた。[7]
 
-**2026年11月17日**、NVIDIAの取締役会は、同社の国家安全保障ポリシー、輸出管理コンプライアンス、およびグローバル貿易リスク管理を監督するため、独立取締役で構成される常設委員会として**国家安全保障・輸出管理監督委員会（National Security and Export Control Oversight Committee）**を設置すると発表した。[7][9] 11月17日の発表によると、同委員会は**スザンヌ・ノラ・ジョンソン（Suzanne Nora Johnson）**取締役が委員長を務め、**スティーブン・C・ニール（Stephen C. Neal）**取締役および**ジョン・O・ダビリ（John O. Dabiri）**取締役が委員として参加し、NVIDIAの国家安全保障チームおよびグローバル貿易コンプライアンスチームは同委員会に直接報告するとともに、日常業務については暫定CEOのコレット・クレスに報告する体制とされた。[7]
+11月22日（11月23日にニュースルームとForm 8-Kで発表）、取締役会は全会一致で、ジェンスン・フアンを即日付で社長、CEO、取締役に復帰させることを決議した。ジョーンズは取締役会議長に留任し、クレスは暫定CEOを退いてEVP兼CFOに戻った。[9][10] フアンが外国の情報活動の標的になったとの報道を受け、独立取締役で構成する委員会が進めていた調査について、NVIDIAは結論が出るまで継続するとした。また、新設する最高コンプライアンス責任者の選考に着手した。11月23日の発表では、同責任者の報告先を指名・コーポレートガバナンス委員会としていた。[9]
 
-**2026年11月22日**（**2026年11月23日**にNVIDIAニュースルームおよびSEC Form 8-K Item 5.02提出書類で公表）、NVIDIAの取締役会は全会一致で、**ジェンスン・フアンを社長、最高経営責任者（CEO）および取締役に即時復職させる**ことを決議した。[9][10] NVIDIAの11月23日の発表およびForm 8-K提出書類によると、内容は以下の通りである。[9][10] - 取締役会は、フアンとの一連の協議および面談を経て、同氏の率直さとNVIDIAを率いる能力に満足したとして全会一致で復職を決議したと述べ、米国政府高官から受けた意見に基づき、フアンの復職が国家安全保障上のリスクをもたらさないと確信していると表明した。[9] - **ハーヴェイ・C・ジョーンズ**は**取締役会議長**に留任し、フアンの復職に伴い**コレット・M・クレス**は暫定CEOとしての任期を終え、引き続きNVIDIAの**エグゼクティブ・バイスプレジデント兼最高財務責任者（EVP兼CFO）**を務める。[9][10] - NVIDIAは、フアンが外国情報機関の工作標的となっていたとの報道を受けて以前に発表した通り、独立取締役のみで構成される委員会（独立弁護士が補佐）を設置して調査を行っており、この独立委員会による調査はフアンの全面的な支援と協力のもとで完了まで継続されることを取締役会が改めて確認したと述べた。[9] - 国家安全保障・輸出管理委員会が専門の国家安全保障弁護士およびアドバイザーを起用することに加え、NVIDIAは全社のコンプライアンスを統括し指名・コーポレートガバナンス委員会（Nominating and Corporate Governance Committee）に報告する新設ポストである**最高コンプライアンス責任者（Chief Compliance Officer）**の選定を開始すると発表し、進行中の政府機関による調査および照会への協力を継続するとした。[9]
+## 2026年11月30日に発表されたNVIDIAの輸出管理体制とFleet Intelligence
 
-## NVIDIAの2027会計年度第3四半期（Q3 FY2027）決算と供給コミットメント
+2026年11月30日、NVIDIAは密輸や横流しの防止を目的として、国家安全保障と輸出管理に関するコンプライアンス施策を拡充すると発表した。[16][18] NVIDIAは、**米国外のNeocloud事業者**に**NVIDIA Fleet Intelligence**の利用を義務付けるとした。同社は、このツールを、米国商務省産業安全保障局（BIS）の監査に備えて顧客が製品の識別情報と所在を安全に確認できるものと説明し、出荷後の顧客拠点での確認も継続するとした。[16] Fleet Intelligenceは、GPU環境の構成、稼働状態、性能を監視する無料のクラウドサービスとして2025年に導入された。2026年11月30日時点で、導入先のデータセンターGPU10万基超を監視対象としていた。この数は同日時点の監視実績であり、新たな義務の適用範囲とは異なる。[16][17]
 
-2026年11月17日、NVIDIAはSECに対しForm 8-K（Item 2.02）ならびにExhibit 99.1（Q3 FY27決算発表）およびExhibit 99.2（CFOコメンタリー）を提出し、2027会計年度第3四半期（2026年10月25日終了）の過去最高の財務実績を報告した。[3][4][5]
+NVIDIAは同じ11月30日の発表で、米国商務省の新たなリモートクラウドアクセス規則を世界全体で適用する方針と、幹部の報告体制を明らかにした。新設の**最高コンプライアンス責任者**は社外から候補者を選考中で、輸出管理や貿易コンプライアンスを含む全社の法令遵守を統括し、CEOと取締役会に報告する。**最高セキュリティ責任者**はCEOに直接報告する。新設の**グローバル・インテリジェンス／国家安全保障担当バイスプレジデント（GINS）**はCEOに報告し、国家安全保障上のリスクを評価するチームを率いる。[16][18]
 
-| 財務指標（Q3 FY2027） | 実績値 | 前四半期比（QoQ） | 前年同期比（YoY） |
-| --- | --- | --- | --- |
-| **総売上高** | **1,158億ドル** | +20%（962億ドルから増加） | +103%（570億ドルから増加） [4][5] |
-| **データセンター売上高** | **1,076億ドル** | +21%（890億ドルから増加） | +110%（512億ドルから増加） [4][5] |
-| **エッジコンピューティング売上高** | **82億ドル** | +14%（72億ドルから増加） | +42%（58億ドルから増加） [4][5] |
-| **GAAP売上総利益率** | **74.8%**（Non-GAAP：74.9%） | -20 bps（Non-GAAP：-10 bps） | +140 bps [4][5] |
-| **GAAP営業利益** | **775億ドル**（Non-GAAP：779億ドル） | +22% | +115% [4][5] |
-| **GAAP純利益** | **653億ドル**（Non-GAAP：649億ドル） | +9%（Non-GAAP：+20%） | +105%（Non-GAAP：+109%） [4][5] |
-| **GAAP希薄化後EPS** | **2.70ドル**（Non-GAAP：2.68ドル） | +10%（Non-GAAP：+21%） | +108%（Non-GAAP：+111%） [4][5] |
+## NVIDIAの2027会計年度第3四半期決算とVera Rubinの出荷
 
-NVIDIAの報告によれば、Q3 FY27末時点の供給コミットメントは主にメモリの複数年調達に関連して**3,900億ドル**（前四半期末の2,790億ドルから増加）に達し、これに加えてクラウドサービス契約およびデータセンターリース契約のコミットメントが1,020億ドル（同740億ドルから増加）となった。[5] Q3 FY27期間中、NVIDIAは2026年9月に取締役会が承認した1,500億ドルの自社株買い枠拡大（残高2,273億ドル）を受け、自社株買いと現金配当を通じて**281億ドル**を株主に還元した。[4][5] 2027会計年度第4四半期の業績見通しについては、中国向けデータセンターコンピュート売上高を見込まない前提で、総売上高を**1,300億ドル（プラスマイナス3%）**、GAAPおよびNon-GAAP売上総利益率を**71.0%〜72.0%**と予測している。[4][5]
+2026年11月17日、NVIDIAは2027会計年度第3四半期（2026年10月25日終了）の過去最高の業績を発表した。売上高は1,158億米ドル（前四半期比20%増、前年同期比103%増）、米国会計基準（GAAP）に基づく売上総利益率は74.8%、営業利益は775億米ドル、純利益は653億米ドルだった。希薄化後1株当たり利益は2.70米ドル（非GAAPベースでは2.68米ドル）だった。[3][4][5] 供給に関する契約上のコミットメントは3,900億米ドル、クラウドとリースに関するコミットメントは1,020億米ドルに達した。2027会計年度第4四半期の売上高見通しは1,300億米ドル（±3%）で、中国でのデータセンター向けコンピュート事業の売上高は見込んでいない。[4][5]
 
-## NVIDIAのVera Rubinアーキテクチャ、Hugging Face買収、および製品エコシステム
+2027会計年度第3四半期に、NVIDIAはRubin GPUとVera CPUを組み合わせたラック規模のプラットフォーム**Vera Rubin NVL72**の出荷を開始した。また、**Hugging Face**の買収合意を発表し、買収手続きは完了していない。[4][5][8]
 
-2027会計年度第3四半期（Q3 FY2027）において、NVIDIAはBlackwell Ultraの継続的な成長と並行して、データセンタープラットフォーム**Vera Rubin NVL72**の生産を拡大し出荷を開始した。[4][5][8] Vera Rubin世代は、ラックスケールシステム**Vera Rubin NVL72**内に**Rubin GPU**とカスタム設計の**Vera CPU**を組み合わせ、Spectrum-XイーサネットおよびQuantum InfiniBandネットワーキングファブリックで補完する構成となっている。[4][5][8]
+## 2026年12月に予定された米国議会によるNVIDIA関連の監督手続き
 
-2026年11月17日のQ3 FY27決算発表およびCFOコメンタリーにおいて、NVIDIAは**Hugging Face**の買収合意を発表しており、CFOコメンタリーでは同買収を完了待ち（pending）と記載している。[4][5] **エッジコンピューティング**分野では、GeForce RTX 50シリーズGPU向けに**DLSS 5**をリリースし、PCメーカーを通じて**RTX Spark**ノートPCの出荷を開始したほか、デスクトップモデル**DGX Spark 64GB**を追加した。[4]
+NVIDIAによるコンプライアンス施策の発表とは別に、米国議会の各委員会は、2026年12月上旬に予定する監督手続きの概要を示した。[12][13][14][15] 米下院の情報特別委員会、外交委員会、中国共産党に関する特別委員会は合同で、12月1日にジェンスン・フアンCEO、12月2日に法務責任者のティム・テターを対象とする、発言を記録に残す聞き取りを予定した。米上院銀行委員会は、12月3日午前10時（米東部時間）に公開公聴会「米国のAI分野での優位性を守る：米国の輸出管理の監督」を予定し、フアンを証人として挙げた。グレゴリー・ミークス下院議員は11月24日、下院外交委員会での公開公聴会の開催を求めた。[12][13][14][15]
 
-## 2026年12月に予定されている米国議会の輸出管理監督手続き
-
-2026年11月17日の取締役会による国家安全保障・輸出管理監督委員会の設置および11月22日のジェンスン・フアン復職決議（11月23日発表）を受け、米国議会の主要委員会は2026年12月初旬に公式な輸出管理監督手続きを予定している。[7][9][12][13][15]
-
-| 予定日時 | 米国議会委員会 | 手続き・予定出席者 |
-| --- | --- | --- |
-| 2026年12月1日 | 下院情報特別委員会・下院外交委員会・下院中国特別委員会（合同） | CEOジェンスン・フアンとの速記付き面談を予定（11月17日合同発表、11月23日委員長団が再確認）[12][13] |
-| 2026年12月2日 | 下院3委員会合同（情報・外交・中国特別委員会） | NVIDIA法務顧問ティム・テター（Tim Teter）との速記付き面談を予定[12][13] |
-| 2026年12月3日 午前10時（米国東部時間） | 米国上院銀行・住宅・都市問題委員会 | 公開公聴会（*Protecting America's AI Advantage: Oversight of U.S. Export Controls*）の開催を公示、ジェンスン・フアンを証人として記載[15] |
-
-これとは別に、下院外交委員会の民主党筆頭委員であるグレゴリー・ミークス（Gregory Meeks）下院議員は2026年11月24日に声明を発表し、フアンが出席する下院外交委員会の公開公聴会の開催を求めた。[14] 2026年11月29日時点では、これら12月の手続きはいずれも予定段階であり、実際の出席、証言内容、調査結論、および米国の輸出管理許可に関する変更の有無は確認されていない。[12][15]
+2026年12月1日時点で、米国外のNeocloud事業者に対するFleet Intelligence利用義務の契約上の適用開始日と適用除外、BIS監査における所在確認の技術仕様、最高コンプライアンス責任者の任命、12月の議会手続きへの実際の出席状況や結果は確認されていない。[12][15][16]
 
 ## よくある質問
 
-### 2026年11月の経営陣交代と復職の後、NVIDIAのCEOは誰ですか？
+### NVIDIAは2026年11月30日に輸出管理について何を発表したか。
 
-NVIDIAの社長、最高経営責任者（CEO）および取締役はジェンスン・フアンです。フアンは2026年11月11日に辞任し（その間、EVP兼CFOのコレット・M・クレスが暫定CEOを務め、ハーヴェイ・C・ジョーンズが取締役会議長に就任しました）、その後NVIDIAの取締役会は2026年11月22日に全会一致で決議し（2026年11月23日発表）、フアンを即時発効で社長、CEOおよび取締役に復職させました。ハーヴェイ・C・ジョーンズは取締役会議長に留任し、コレット・M・クレスは引き続きエグゼクティブ・バイスプレジデント兼CFOを務めています。 [2][6][9][10]
+NVIDIAは、BISの監査に向けて製品の識別情報と所在を確認できるよう、米国外のNeocloud事業者にFleet Intelligenceの利用を義務付けると発表した。また、米国商務省のリモートクラウドアクセス規則を世界全体で適用し、最高コンプライアンス責任者、最高セキュリティ責任者、GINS担当バイスプレジデントの報告先を経営上層部に引き上げるとした。 [16][18]
 
-### NVIDIAは2026年11月にどのような取締役会委員会とコンプライアンス役職を発表しましたか？
+### NVIDIA Fleet Intelligenceとは何か。
 
-2026年11月17日、NVIDIAの取締役会は、スザンヌ・ノラ・ジョンソン取締役を委員長とし、スティーブン・C・ニール取締役およびジョン・O・ダビリ取締役を委員とする常設の国家安全保障・輸出管理監督委員会を設置しました。また2026年11月23日の復職発表において、NVIDIAはフアンが外国情報機関の工作標的となったとの報道を受けて設置された独立取締役委員会による調査が完了まで継続されること、および指名・コーポレートガバナンス委員会に報告する新設の最高コンプライアンス責任者の選定を開始することを報告しました。 [7][9]
+Fleet Intelligenceは、NVIDIAのクラウド利用契約に基づく無料のクラウドサービスとして2025年に導入された。構成、稼働状態、性能に関するテレメトリーデータを収集し、2026年11月30日時点で、導入先のデータセンターGPU10万基超を監視対象としていた。 [16][17]
 
-### NVIDIAの2027会計年度第3四半期（Q3 FY2027）の売上高と利益はいくらでしたか？
+### 2026年11月の経営陣交代後、NVIDIAを率いているのは誰か。
 
-2027会計年度第3四半期（2026年10月25日終了）において、NVIDIAは過去最高の総売上高1,158億ドル（前四半期比+20%、前年同期比+103%）、GAAP純利益653億ドル（希薄化後EPS 2.70ドル）、およびNon-GAAP純利益649億ドル（希薄化後EPS 2.68ドル）を計上しました。データセンター売上高は1,076億ドル（前四半期比+21%、前年同期比+110%）に達し、エッジコンピューティング売上高は82億ドル（前四半期比+14%、前年同期比+42%）でした。 [3][4][5]
+11月11日に辞任したジェンスン・フアンは、2026年11月22日の取締役会の全会一致の決議により、社長、CEO、取締役に復帰した。復帰は11月23日に発表された。ハーベイ・C・ジョーンズは取締役会議長に留任し、コレット・M・クレスはEVP兼CFOを引き続き務める。 [2][9][10]
 
-### NVIDIAのVera Rubinアーキテクチャとは何ですか？
+### NVIDIAの2027会計年度第3四半期の売上高と、製品などに関する主な動きは何か。
 
-Vera RubinはNVIDIAのデータセンター向けAIプラットフォームです。ラックスケールシステムであるVera Rubin NVL72はQ3 FY2027に出荷が開始され、Rubin GPUとNVIDIAカスタムのVera CPUを組み合わせています。 [4][5][8]
+2026年10月25日を末日とする四半期の売上高は1,158億米ドル（前年同期比103%増、うちデータセンターは1,076億米ドル）、GAAPに基づく純利益は653億米ドルだった。同社はVera Rubin NVL72の出荷開始と、手続き中のHugging Face買収に関する合意も報告した。 [4][5]
 
-### NVIDIAはQ3 FY2027にどの主要なAIソフトウェア買収を発表しましたか？
+### 2026年12月上旬に米国議会でどのような手続きが予定されているか。
 
-2026年11月17日のQ3 FY2027決算報告において、NVIDIAはHugging Faceの買収合意を発表しました。同日提出されたCFOコメンタリーでは、この買収は完了待ち（pending）と記載されています。 [4][5]
-
-### 2026年12月初旬にNVIDIAを対象として予定されている米国議会の輸出管理監督手続きは何ですか？
-
-下院の情報・外交・中国特別の3委員会合同は、2026年12月1日にCEOジェンスン・フアン、12月2日に法務顧問ティム・テターとの速記付き面談を予定しており、11月23日にこの日程を再確認しました。また上院銀行委員会は2026年12月3日午前10時（米国東部時間）にフアンを証人として記載した輸出管理監督の公開公聴会を公示しており、グレゴリー・ミークス下院議員は11月24日に下院外交委員会の公開公聴会開催を求めました。 [12][13][14][15]
+米下院の複数の委員会は合同で、12月1日にジェンスン・フアン、12月2日に法務責任者のティム・テターを対象とする、発言を記録に残す聞き取りを予定した。米上院銀行委員会は2026年12月3日に輸出管理に関する公開公聴会を予定し、フアンを証人として挙げた。 [12][15]
 
 ## 引用できる文
 
-- 2026年11月11日、NVIDIAの取締役会はジェンスン・フアンの社長、CEOおよび取締役の即時辞任を受理し、EVP兼CFOのコレット・M・クレスを暫定CEOに、ハーヴェイ・C・ジョーンズを取締役会議長に選任した。 [2][6]
-- 2026年11月17日、NVIDIAの取締役会は、スザンヌ・ノラ・ジョンソン取締役を委員長とし、スティーブン・C・ニール取締役およびジョン・O・ダビリ取締役を委員とする常設の国家安全保障・輸出管理監督委員会を設置した。 [7]
-- 2026年11月22日（2026年11月23日発表）、NVIDIAの取締役会は全会一致でジェンスン・フアンを社長、CEOおよび取締役に即時復職させ、ハーヴェイ・C・ジョーンズが取締役会議長に留任し、コレット・M・クレスがEVP兼CFOを継続するとともに、独立取締役委員会の調査を完了まで継続し、新設の最高コンプライアンス責任者の選定を開始すると発表した。 [9][10]
-- NVIDIAはQ3 FY2027の売上高として1,158億ドル（前四半期比+20%、前年同期比+103%）を報告しており、内訳はデータセンター売上高1,076億ドル（前四半期比+21%、前年同期比+110%）およびエッジコンピューティング売上高82億ドル（前四半期比+14%、前年同期比+42%）で、GAAP純利益は653億ドル（希薄化後EPS 2.70ドル）、GAAP売上総利益率は74.8%であった。 [3][4][5]
-- Q3 FY2027において、NVIDIAはVera Rubin NVL72システムの出荷を開始し、3,900億ドルの供給コミットメントを報告し、Hugging Faceの買収合意を発表するとともに、Q4 FY27の売上高見通しを1,300億ドル（+/- 3%）、売上総利益率を71.0%〜72.0%と示した。 [4][5]
-- 米国下院の3委員会合同は2026年12月1日にCEOジェンスン・フアン、12月2日に法務顧問ティム・テターとの速記付き面談を予定・再確認し、米国上院銀行委員会は2026年12月3日午前10時（米国東部時間）にフアンを証人として記載した輸出管理監督の公開公聴会を公示し、グレゴリー・ミークス下院議員は11月24日に下院外交委員会の公開公聴会開催を求めた。 [12][13][14][15]
+- NVIDIAは、2026年10月25日を末日とする2027会計年度第3四半期について、売上高1,158億米ドル（前年同期比103%増）、データセンター売上高1,076億米ドル、GAAPに基づく純利益653億米ドルを報告した。 [4][5]
+- 2026年11月22日（11月23日発表）、NVIDIAの取締役会は全会一致でジェンスン・フアンを社長、CEO、取締役に復帰させた。ハーベイ・C・ジョーンズは取締役会議長に留任し、コレット・M・クレスはCFOを引き続き務めた。 [9][10]
+- 2026年11月30日、NVIDIAは、BISの監査に向けて製品の識別情報と所在を確認できるよう、米国外のNeocloud事業者にFleet Intelligenceの利用を義務付けると発表した。 [16][18]
+- 2025年に導入されたNVIDIA Fleet Intelligenceは、2026年11月30日時点で、導入先のデータセンターGPU10万基超を監視対象としていた。 [16][17]
+- NVIDIAは2026年11月30日の発表で、新設の最高コンプライアンス責任者はCEOと取締役会に報告し、最高セキュリティ責任者と新設のGINS担当バイスプレジデントはCEOに直接報告するとした。 [16]
+- 米下院の複数の委員会が合同で12月1日と2日の聞き取りを通知したのに続き、米上院銀行委員会は2026年12月3日に輸出管理に関する公開公聴会を予定し、ジェンスン・フアンを証人として挙げた。 [12][15]
 
 ## 年表
 
-- 1993-04: ジェンスン・フアン、クリス・マラコウスキー、カーティス・プリエムがカリフォルニア州法人としてNVIDIAを設立した。 [1][11]
-- 2006: NVIDIAが並列コンピューティングプラットフォームおよびプログラミングモデル「CUDA」を発表した。 [1]
-- 2026-01-25: NVIDIAの2026会計年度が終了した。年次報告書（Form 10-K）は2026年2月25日にSECへ提出された。 [1]
-- 2026-10-25: NVIDIAが四半期売上高1,158億ドル、GAAP純利益653億ドル、供給コミットメント3,900億ドルでQ3 FY2027を終了した。 [4][5]
-- 2026-11-11: ジェンスン・フアンが社長、CEOおよび取締役を辞任し、コレット・M・クレスが暫定CEOに、ハーヴェイ・C・ジョーンズが取締役会議長に就任した（2026年11月12日にForm 8-KおよびNVIDIAニュースルームで公表）。 [2][6]
-- 2026-11-17: NVIDIAの取締役会が国家安全保障・輸出管理監督委員会を設置し、同社がForm 8-Kを提出してQ3 FY27決算（売上高1,158億ドル）、Vera Rubin NVL72の出荷、およびHugging Faceの買収合意を報告した。 [3][4][5][7]
-- 2026-11-23: NVIDIAがニュースルームおよびForm 8-Kを通じ（2026年11月22日の取締役会決議）、ジェンスン・フアンの社長・CEO・取締役への即時復職、ハーヴェイ・C・ジョーンズの議長留任、コレット・M・クレスのEVP兼CFO継続、独立委員会の調査継続、および最高コンプライアンス責任者の選定開始を発表した。 [9][10]
-- 2026-12-01: 米国議会の輸出管理監督手続きが開始予定：下院合同委員会によるCEOジェンスン・フアン（12月1日）および法務顧問ティム・テター（12月2日）との速記付き面談に続き、12月3日午前10時（米国東部時間）にフアンを証人として記載した上院銀行委員会の公開公聴会が予定されている。 [12][13][15]
+- 1993-04: ジェンスン・フアン、クリス・マラコウスキー、カーティス・プリームがカリフォルニア州でNVIDIAを設立。 [1][11]
+- 2026-10-25: NVIDIAの2027会計年度第3四半期が終了。売上高は1,158億米ドル、GAAPに基づく純利益は653億米ドル。 [4][5]
+- 2026-11-11: ジェンスン・フアンがCEOを辞任。コレット・M・クレスが暫定CEOに、ハーベイ・C・ジョーンズが取締役会議長に就任。 [2][6]
+- 2026-11-17: NVIDIAが国家安全保障・輸出管理監督委員会を設置し、2027会計年度第3四半期の決算とHugging Faceの買収合意を発表。 [4][7]
+- 2026-11-23: NVIDIAは、11月22日に取締役会が全会一致でジェンスン・フアンのCEO復帰を決議したことと、最高コンプライアンス責任者の選考に着手したことを発表。 [9][10]
+- 2026-11-30: NVIDIAは、BISの監査に向けて米国外のNeocloud事業者にFleet Intelligenceの利用を義務付け、最高コンプライアンス責任者（CCO）、最高セキュリティ責任者（CSO）、GINS担当バイスプレジデントの報告先を経営上層部に引き上げると発表。 [16][18]
+- 2026-12-03: 米上院銀行委員会が、ジェンスン・フアンを証人に挙げた輸出管理に関する公開公聴会を予定。これに先立ち、米下院の委員会は12月1日と2日の聞き取りを通知。 [12][15]
 
 ## 出典
 
-1. NVIDIA Corporation Form 10-K for the Fiscal Year Ended January 25, 2026. U.S. Securities and Exchange Commission (SEC). 公開 2026-02-25. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm (閲覧 2026-11-23; tier 1: government or public registry)
-2. NVIDIA Corporation Form 8-K (Item 5.02): Resignation of Jen-Hsun Huang and Appointments of Colette M. Kress as Interim CEO and Harvey C. Jones as Chair. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-12. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm (閲覧 2026-11-23; tier 1: government or public registry)
-3. NVIDIA Corporation Form 8-K (Item 2.02): Results of Operations and Financial Condition for Third Quarter Fiscal 2027. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-17. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm (閲覧 2026-11-23; tier 1: government or public registry)
-4. NVIDIA Corporation Form 8-K Exhibit 99.1: NVIDIA Announces Financial Results for Third Quarter Fiscal 2027. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-17. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm (閲覧 2026-11-23; tier 1: government or public registry)
-5. NVIDIA Corporation Form 8-K Exhibit 99.2: CFO Commentary on Third Quarter Fiscal 2027 Results. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-17. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm (閲覧 2026-11-23; tier 1: government or public registry)
-6. NVIDIA Announces CEO Transition | NVIDIA Newsroom. NVIDIA Newsroom. 公開 2026-11-12. https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition (閲覧 2026-11-23; tier 3: official site)
-7. NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee | NVIDIA Newsroom. NVIDIA Newsroom. 公開 2026-11-17. https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee (閲覧 2026-11-23; tier 3: official site)
+1. NVIDIA Corporation Form 10-K for FY2026. U.S. Securities and Exchange Commission (SEC). 公開 2026-02-25. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm (閲覧 2026-11-23; tier 1: government or public registry)
+2. NVIDIA Corporation Form 8-K (Item 5.02): CEO Transition. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-12. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm (閲覧 2026-11-23; tier 1: government or public registry)
+3. NVIDIA Corporation Form 8-K (Item 2.02): Q3 FY2027 Results. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-17. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm (閲覧 2026-11-23; tier 1: government or public registry)
+4. NVIDIA Form 8-K Exhibit 99.1: Q3 FY2027 Financial Results. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-17. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm (閲覧 2026-11-23; tier 1: government or public registry)
+5. NVIDIA Form 8-K Exhibit 99.2: Q3 FY2027 CFO Commentary. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-17. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm (閲覧 2026-11-23; tier 1: government or public registry)
+6. NVIDIA Announces CEO Transition. NVIDIA Newsroom. 公開 2026-11-12. https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition (閲覧 2026-11-23; tier 3: official site)
+7. NVIDIA Board Establishes National Security and Export Control Oversight Committee. NVIDIA Newsroom. 公開 2026-11-17. https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee (閲覧 2026-12-01; tier 3: official site)
 8. NVIDIA Accelerated Data Center Platforms. NVIDIA Corporation. https://www.nvidia.com/en-us/data-center/ (閲覧 2026-11-23; tier 3: official site)
-9. NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director | NVIDIA Newsroom. NVIDIA Newsroom. 公開 2026-11-23. https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director (閲覧 2026-11-23; tier 3: official site)
-10. NVIDIA Corporation Form 8-K (Item 5.02): Reinstatement of Jen-Hsun Huang as President, Chief Executive Officer and Director. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-23. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm (閲覧 2026-11-23; tier 1: government or public registry)
-11. Our History: Innovations Over the Years | NVIDIA. NVIDIA Corporation. https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/ (閲覧 2026-11-23; tier 3: official site)
-12. Jensen Huang and NVIDIA Agree to Appear Before Congress. U.S. House Permanent Select Committee on Intelligence. 公開 2026-11-17. https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/ (閲覧 2026-11-29; tier 1: government or public registry)
+9. NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director. NVIDIA Newsroom. 公開 2026-11-23. https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director (閲覧 2026-12-01; tier 3: official site)
+10. NVIDIA Form 8-K (Item 5.02): Reinstatement of Jen-Hsun Huang. U.S. Securities and Exchange Commission (SEC). 公開 2026-11-23. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm (閲覧 2026-11-23; tier 1: government or public registry)
+11. Our History: Innovations Over the Years. NVIDIA Corporation. https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/ (閲覧 2026-11-23; tier 3: official site)
+12. Jensen Huang and NVIDIA Agree to Appear Before Congress. U.S. House Permanent Select Committee on Intelligence. 公開 2026-11-17. https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/ (閲覧 2026-12-01; tier 1: government or public registry)
 13. Statement on Jensen Huang's Reinstatement at NVIDIA. U.S. House Permanent Select Committee on Intelligence. 公開 2026-11-23. https://intelligence.house.gov/2026/11/23/statement-on-jensen-huangs-reinstatement-at-nvidia/ (閲覧 2026-11-29; tier 1: government or public registry)
-14. Meeks Calls for Public HFAC Hearing with NVIDIA CEO Jensen Huang. U.S. House Foreign Affairs Committee Democrats. 公開 2026-11-24. https://democrats-foreignaffairs.house.gov/2026/11/meeks-calls-for-public-hfac-hearing-with-nvidia-ceo-jensen-huang/ (閲覧 2026-11-29; tier 1: government or public registry)
-15. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (閲覧 2026-11-29; tier 1: government or public registry)
+14. Meeks Calls for Public HFAC Hearing with NVIDIA CEO Jensen Huang. U.S. House Foreign Affairs Committee Democrats. 公開 2026-11-24. https://democrats-foreignaffairs.house.gov/2026/11/meeks-calls-for-public-hfac-hearing-with-nvidia-ceo-jensen-huang/ (閲覧 2026-12-01; tier 1: government or public registry)
+15. Protecting America's AI Advantage: Oversight of U.S. Export Controls. U.S. Senate Committee on Banking, Housing, and Urban Affairs. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (閲覧 2026-12-01; tier 1: government or public registry)
+16. NVIDIA Announces Expanded National Security and Export Controls Compliance Programs. NVIDIA Newsroom. 公開 2026-11-30. https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs (閲覧 2026-12-01; tier 3: official site)
+17. Service-Specific Terms for NVIDIA Fleet Intelligence Service (PDF). NVIDIA Corporation. 公開 2026-03-04. https://www.nvidia.com/content/dam/en-zz/nvidiaweb/agreements/cloud-services/service-specific-terms-for-nvidia-fleet-intelligence-service-2026-03-04.pdf (閲覧 2026-12-01; tier 3: official site)
+18. Nvidia tightens chip controls with new hires and tracking requirements. TechCrunch. 公開 2026-11-30. https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/ (閲覧 2026-12-01; tier 2: academic or news)
 
 ## このページを引用する
 
-Mimirwiki. "NVIDIA." 版 78e8d247, 2026-11-29. https://mimirwiki.com/ja/wiki/nvidia
+Mimirwiki. "NVIDIA." 版 e6c910f9, 2026-12-01. https://mimirwiki.com/ja/wiki/nvidia
