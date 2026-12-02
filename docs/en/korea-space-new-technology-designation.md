@@ -15,6 +15,16 @@ alternates:
   jsonld: https://mimirwiki.com/wiki/korea-space-new-technology-designation.jsonld
 translations:
   ko: https://mimirwiki.com/ko/wiki/korea-space-new-technology-designation
+  ja: https://mimirwiki.com/ja/wiki/korea-space-new-technology-designation
+  zh: https://mimirwiki.com/zh/wiki/korea-space-new-technology-designation
+  es: https://mimirwiki.com/es/wiki/korea-space-new-technology-designation
+  de: https://mimirwiki.com/de/wiki/korea-space-new-technology-designation
+  fr: https://mimirwiki.com/fr/wiki/korea-space-new-technology-designation
+  pt: https://mimirwiki.com/pt/wiki/korea-space-new-technology-designation
+  ru: https://mimirwiki.com/ru/wiki/korea-space-new-technology-designation
+  it: https://mimirwiki.com/it/wiki/korea-space-new-technology-designation
+  hi: https://mimirwiki.com/hi/wiki/korea-space-new-technology-designation
+  ar: https://mimirwiki.com/ar/wiki/korea-space-new-technology-designation
 ---
 
 # South Korea's Space New Technology Designation
