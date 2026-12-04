@@ -24,6 +24,7 @@ translations:
   ru: https://mimirwiki.com/ru/wiki/salesforce
   it: https://mimirwiki.com/it/wiki/salesforce
   hi: https://mimirwiki.com/hi/wiki/salesforce
+  ar: https://mimirwiki.com/ar/wiki/salesforce
 ---
 
 # セールスフォース

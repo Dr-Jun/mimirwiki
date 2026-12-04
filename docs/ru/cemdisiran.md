@@ -20,6 +20,7 @@ translations:
   zh: https://mimirwiki.com/zh/wiki/cemdisiran
   es: https://mimirwiki.com/es/wiki/cemdisiran
   de: https://mimirwiki.com/de/wiki/cemdisiran
+  fr: https://mimirwiki.com/fr/wiki/cemdisiran
   pt: https://mimirwiki.com/pt/wiki/cemdisiran
   it: https://mimirwiki.com/it/wiki/cemdisiran
   hi: https://mimirwiki.com/hi/wiki/cemdisiran

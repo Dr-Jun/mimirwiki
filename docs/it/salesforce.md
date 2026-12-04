@@ -24,6 +24,7 @@ translations:
   pt: https://mimirwiki.com/pt/wiki/salesforce
   ru: https://mimirwiki.com/ru/wiki/salesforce
   hi: https://mimirwiki.com/hi/wiki/salesforce
+  ar: https://mimirwiki.com/ar/wiki/salesforce
 ---
 
 # Salesforce
