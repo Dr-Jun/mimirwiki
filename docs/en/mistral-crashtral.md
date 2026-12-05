@@ -17,6 +17,7 @@ translations:
   ko: https://mimirwiki.com/ko/wiki/mistral-crashtral
   ja: https://mimirwiki.com/ja/wiki/mistral-crashtral
   zh: https://mimirwiki.com/zh/wiki/mistral-crashtral
+  es: https://mimirwiki.com/es/wiki/mistral-crashtral
   de: https://mimirwiki.com/de/wiki/mistral-crashtral
   fr: https://mimirwiki.com/fr/wiki/mistral-crashtral
   pt: https://mimirwiki.com/pt/wiki/mistral-crashtral
