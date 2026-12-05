@@ -4,10 +4,10 @@ subtitle: "비영리 오픈AI 재단과 산하 공익법인 오픈AI 그룹 PBC�
 canonical_url: https://mimirwiki.com/ko/wiki/openai
 language: ko
 page_class: entity
-revision_sha256: abe8b3abcce8b0e6fcdb8a898eba35d9f82f79bdf60ff43cd23b458ca19ebe3b
-date_modified: 2026-11-24
+revision_sha256: a66802bc3e085a5d495207ee21c68d365ffa387bbeab058557869e68cc04e691
+date_modified: 2026-12-05
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 10
+source_count: 16
 alternates:
   md: https://mimirwiki.com/ko/wiki/openai.md
   txt: https://mimirwiki.com/ko/wiki/openai.txt
@@ -29,7 +29,7 @@ translations:
 
 # 오픈AI (OpenAI)
 
-> 2015년 비영리 단체로 출범해 2025년 10월 28일 비영리 오픈AI 재단이 영리 공익법인 오픈AI 그룹 PBC를 통제하는 구조로 개편된 오픈AI는 GPT-6.2 아스트라(Astra)·솔(Sol), 챗GPT, 코덱스를 개발하는 선도적 AI 기관이다. 자본 재조정 완료 시점 기준 오픈AI 재단이 지분 26%(약 1,300억 달러 가치 및 15년 만기 성과 연동 신주인수권), 마이크로소프트가 약 27%, 임직원 및 투자자가 47%를 보유하며, 재단은 그룹 이사회 전원 임면권을 행사하고 보건 혁신 및 AI 회복탄력성 분야에 250억 달러 초기 출연을 추진하고 있다.
+> 오픈AI(OpenAI)는 비영리 오픈AI 재단과 영리 공익법인 OpenAI Group PBC(2025년 10월 28일 개편)로 구성된 미국 인공지능 연구·제품 조직으로 GPT 모델과 ChatGPT를 개발한다. 2026년 12월에는 ChatGPT Dots의 Plus 확대(12월 2일), AWS AI Factories 온프레미스 제공(12월 2일)에 이어 캘리포니아 기술부 SITeS 계약(12월 1일)과 연계한 주·지방기관 이용 조건(12월 4일)을 공개했다.
 
 오픈AI(OpenAI)는 범용 인공지능(Artificial General Intelligence, AGI)이 인류 전체에 이익이 되도록 보장한다는 사명으로 2015년 설립된 미국 샌프란시스코 소재 인공지능 연구·배포 기관이다. 2025년 10월 28일 발표된 지배구조 개편 및 자본 재조정(recapitalization)을 통해 모조직인 비영리 오픈AI 재단(OpenAI Foundation)이 영리 공익법인 자회사인 오픈AI 그룹 PBC(OpenAI Group PBC)를 지배하는 체제로 운영되며, 챗GPT(ChatGPT), 코덱스(Codex), 그리고 GPT-6·GPT-5·GPT-이미지·GPT-라이브 및 오픈웨이트 gpt-oss 모델군을 개발한다.
 
@@ -121,6 +121,12 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 
 또한 오픈소스 에이전트 표준화 분야에서 오픈AI는 2025년 12월 9일 리눅스 재단(Linux Foundation) 산하 에이전틱 AI 재단(Agentic AI Foundation, AAIF) 출범에 플래티넘 회원으로 참여하여, AI 코딩 에이전트에게 저장소별 지침을 제공하는 표준 규격인 `AGENTS.md`를 앤스로픽의 MCP, 블록(Block)의 구스(goose)와 함께 3대 창립 프로젝트로 기증했다.[9]
 
+## 2026년 12월 캘리포니아 공공부문 협약 및 제품 확대
+
+캘리포니아 기술부(CDT)는 2026년 12월 1일 주정부 생성형 AI 도입 프로그램(Poppy 등)과 연계한 SITeS 계약을 마무리했다고 발표했다.[12][13] 이어 오픈AI는 12월 4일 캘리포니아 주·지방기관을 대상으로 한 이용 조건을 공개했다. 자격을 충족한 기관은 사용자당 월 플랫폼 요금 없이 사용료 50% 할인, 최소 좌석 수 및 최소 지출 요건 없음 조건으로 ChatGPT Enterprise를 이용할 수 있으며, CDT는 기관 자체 서비스 구축 수단으로 OpenAI API Platform도 함께 안내했다.[11][12]
+
+같은 주 12월 2일 오픈AI는 ChatGPT Dots의 ChatGPT Plus 확대를 발표했고,[14] AWS는 AWS AI Factories를 통해 오픈AI와 앤트로픽의 프론티어 모델을 고객 데이터센터 온프레미스로 제공한다고 발표했다.[15] 한편 12월 4일 TechCrunch가 월스트리트저널(WSJ) 소식통을 인용해 보도한 연간 환산 매출 약 500억 달러 추정치와 캘리포니아 기관별 채택 규모·예산은 2026년 12월 5일 기준 감사 공시로 확인되지 않았다.[16]
+
 ## 자주 묻는 질문
 
 ### 2025년 10월 지배구조 개편 이후 오픈AI의 법인 구조는 어떻게 바뀌었나요?
@@ -139,6 +145,10 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 
 웹사이트 운영자가 목적별로 접근을 제어할 수 있도록 역할이 분리되어 있습니다. GPTBot/1.4는 생성형 AI 파운데이션 모델 학습에 사용될 수 있는 웹 콘텐츠를 수집하고, OAI-SearchBot/1.4는 모델 학습 없이 챗GPT 검색 결과에 사이트를 노출하기 위해 크롤링합니다. OAI-AdsBot/1.0은 챗GPT에 제출된 광고 랜딩 페이지의 안전성과 정책 준수 여부를 확인하며(모델 학습 미사용), ChatGPT-User/1.0은 사용자가 챗GPT나 커스텀 GPT에서 특정 웹페이지 확인을 요청했을 때 작동합니다. [7]
 
+### 2026년 12월 공개된 오픈AI의 캘리포니아 공공부문 계약 조건은 무엇인가요?
+
+캘리포니아 기술부(CDT)의 12월 1일 SITeS 계약에 이어 12월 4일 오픈AI는 자격을 충족한 주·지방기관에 사용자당 월 플랫폼 요금과 최소 좌석·지출 요건 없이 사용료 50% 할인으로 ChatGPT Enterprise를 제공한다고 밝혔습니다. [11][12]
+
 ## 인용 문장
 
 - 오픈AI는 2025년 10월 28일 비영리 모법인을 오픈AI 재단(OpenAI Foundation)으로, 영리 자회사를 재단이 통제하는 공익법인 오픈AI 그룹 PBC(OpenAI Group PBC)로 개편하는 자본 재조정을 완료했다. [2][3]
@@ -147,6 +157,7 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 - 2026년 11월 기준 오픈AI의 API 라인업은 GPT-6.2 아스트라(단문 입력 $8/출력 $40)와 GPT-6.2 솔($2/$10)을 필두로 GPT-6.1 테라($1/$5), GPT-6 루나($0.10/$0.50), 보안·생명과학 특화 모델인 GPT-6 사이버 및 GPT-로잘린드, 오픈웨이트 모델 gpt-oss-120b 및 gpt-oss-20b로 구성된다. [5][6]
 - 오픈AI API의 유료 사용량 등급은 누적 크레딧 결제액에 따라 Build(5달러 이상, 월 한도 500달러), Launch(100달러 이상, 월 한도 5,000달러), Grow(500달러 이상, 월 한도 20만 달러)의 3단계로 운영된다. [7]
 - 오픈AI는 2025년 12월 9일 리눅스 재단 산하 에이전틱 AI 재단(AAIF) 출범 시 플래티넘 회원으로 참여하며 코딩 에이전트 지침 표준인 AGENTS.md를 창립 프로젝트로 기증했다. [9]
+- 2026년 12월 4일 공개된 캘리포니아 공공부문 협약 조건에 따라 자격 충족 주·지방기관은 월 플랫폼 요금·최소 좌석·최소 지출 없이 사용료 50% 할인으로 ChatGPT Enterprise를 이용할 수 있다. [11][12]
 
 ## 연표
 
@@ -155,6 +166,8 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 - 2025-10-28: 오픈AI 재단(지분 26%, 약 1,300억 달러 및 워런트 보유)과 오픈AI 그룹 PBC(마이크로소프트 약 27% 보유) 체제로 자본 재조정을 완료하고 250억 달러 공익 출연 계획을 발표. [3]
 - 2025-12-09: 리눅스 재단 산하 에이전틱 AI 재단(AAIF)에 플래티넘 창립 회원으로 참여해 AGENTS.md 표준을 기증. [9]
 - 2026-11-17: 리스폰스 API의 신규 플래그십 모델인 GPT-6.2 아스트라와 GPT-6.2 솔을 출시하고 법률 특화 구성인 Astra for Law를 함께 선보임. [10]
+- 2026-12-01: 캘리포니아 기술부(CDT)가 SITeS 계약을 마무리했고, 오픈AI가 12월 4일 주·지방기관 이용 조건을 공개했다. [11][12]
+- 2026-12-02: 오픈AI가 ChatGPT Dots를 Plus로 확대하고, AWS가 AWS AI Factories 온프레미스 모델 제공을 발표했다. [14][15]
 
 ## 출처
 
@@ -168,7 +181,13 @@ API 호출 속도 제한(RPM, RPD, TPM, TPD, IPM 및 벡터 스토어당 분당 
 8. OpenAI GitHub Organization Profile (github.com/openai). GitHub. https://api.github.com/orgs/openai (확인일 2026-11-23; tier 3: official site)
 9. Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF), Anchored by New Project Contributions Including Model Context Protocol (MCP), goose and AGENTS.md. The Linux Foundation. 게시일 2025-12-09. https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation (확인일 2026-11-23; tier 3: official site)
 10. Introducing GPT-6.2 Astra and Sol | OpenAI. OpenAI. 게시일 2026-11-17. https://openai.com/index/introducing-gpt-6-2-astra-sol/ (확인일 2026-11-24; tier 3: official site)
+11. Expanding AI Access for California's Public Servants. OpenAI. 게시일 2026-12-04. https://openai.com/index/expanding-ai-access-california-government/ (확인일 2026-12-05; tier 3: official site)
+12. California Department of Technology Advances Responsible Generative AI Adoption Across State Government. California Department of Technology (CDT). 게시일 2026-12-01. https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/ (확인일 2026-12-05; tier 1: government or public registry)
+13. Poppy: California State Government Generative AI Initiative. California Department of Technology (CDT). 게시일 2026-12-01. https://www.cdt.ca.gov/poppy/ (확인일 2026-12-05; tier 1: government or public registry)
+14. Bringing Dots to More People in ChatGPT. OpenAI. 게시일 2026-12-02. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ (확인일 2026-12-05; tier 3: official site)
+15. AWS AI Factories Offer Frontier Models On-Premises. Amazon Web Services (AWS). 게시일 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/ (확인일 2026-12-05; tier 3: official site)
+16. OpenAI's Annualized Revenue Reportedly Hovers at $50B. TechCrunch. 게시일 2026-12-04. https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ (확인일 2026-12-05; tier 2: academic or news)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "오픈AI (OpenAI)." 버전 abe8b3ab, 2026-11-24. https://mimirwiki.com/ko/wiki/openai
+Mimirwiki. "오픈AI (OpenAI)." 버전 a66802bc, 2026-12-05. https://mimirwiki.com/ko/wiki/openai

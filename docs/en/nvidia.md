@@ -4,10 +4,10 @@ subtitle: "American accelerated computing and semiconductor company designing GP
 canonical_url: https://mimirwiki.com/wiki/nvidia
 language: en
 page_class: entity
-revision_sha256: cc200808a515c3f3b8976aeac90d287d939a7726a53b8bb40742a5bad8199ebf
-date_modified: 2026-12-01
+revision_sha256: 2359c6fdf3908c1c47ca82f293d37312997bc626ac6dffbf3cb94f88d7710634
+date_modified: 2026-12-05
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 18
+source_count: 23
 alternates:
   md: https://mimirwiki.com/wiki/nvidia.md
   txt: https://mimirwiki.com/wiki/nvidia.txt
@@ -29,7 +29,7 @@ translations:
 
 # NVIDIA
 
-> NVIDIA Corporation (NASDAQ: NVDA) is a Santa Clara semiconductor company designing GPUs, AI rack systems (Vera Rubin NVL72), and CUDA software. In November 2026, NVIDIA reported Q3 FY2027 revenue of $115.8 billion, reinstated CEO Jensen Huang on November 22, and on November 30 announced expanded export-control compliance requiring Fleet Intelligence for non-US Neocloud providers and new Chief Compliance Officer, CSO, and GINS VP reporting lines.
+> NVIDIA Corporation (Nasdaq: NVDA) designs GPUs, AI accelerators, data center systems, and CUDA software. Following founder Jensen Huang's November 12, 2026 resignation and interim CEO Colette Kress's appointment, AWS and NVIDIA launched general availability of Vera Rubin EC2 instances on December 1, 2026. On December 4, 2026, NVIDIA filed Form 12b-25 disclosing a delayed Form 10-Q for the quarter ended October 25, 2026 and material weaknesses in internal control over financial reporting, while stating prior consolidated financial statements contained no errors from these weaknesses.
 
 NVIDIA Corporation (NASDAQ: NVDA) is an American fabless semiconductor and accelerated computing company headquartered in Santa Clara, California, founded in April 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem. NVIDIA designs GPUs, ARM-based data center CPUs, high-speed interconnects (NVLink, Quantum InfiniBand, Spectrum-X Ethernet), and the CUDA software stack, reporting record Q3 FY2027 revenue of $115.8 billion. In November 2026, following CEO Jensen Huang's brief resignation and unanimous board reinstatement alongside a board-level export-control committee, NVIDIA announced expanded national security and export-controls compliance programs on November 30, 2026.
 
@@ -84,6 +84,12 @@ Separately from NVIDIA's corporate compliance announcements, U.S. congressional 
 
 As of December 1, 2026, contractual rollout dates and exemptions for the non-US Neocloud Fleet Intelligence requirement, BIS audit location-verification technical specifications, the Chief Compliance Officer appointment, and actual attendance or outcomes of the December congressional proceedings remain unconfirmed.[12][15][16]
 
+## December 2026 Form 12b-25 Late Filing Notice and AWS Vera Rubin Rollout
+
+On December 4, 2026, NVIDIA filed a Form 12b-25 (Notification of Late Filing) stating that its formal Form 10-Q for the fiscal quarter ended October 25, 2026 (distinct from its November 17 Q3 FY2027 earnings release) would be delayed.[19] In the filing, NVIDIA disclosed material weaknesses in its internal control over financial reporting (ICFR) related to control environment ('tone at the top') and senior management's failure to report relationships under NVIDIA's Code of Conduct and Conflict of Interest Policy, stating that prior internal control and disclosure control conclusions for certain periods can no longer be relied upon.[19] NVIDIA added that these weaknesses did not cause errors in previously issued consolidated financial statements.[19] Separately, a December 2, 2026 letter from the U.S. House Permanent Select Committee on Intelligence requested a classified hearing involving Jensen Huang.[20] As of December 5, 2026, conclusions of the independent investigation and completion of the formal Form 10-Q remain unconfirmed.[19]
+
+On the product side, AWS and NVIDIA announced general availability on December 1, 2026 of Amazon EC2 P7-VeraRubin UltraServer and P7-Rubin instances (with distinct configurations and regions), and NVIDIA introduced Aerial Sense for wireless networks and physical AI.[21][22][23]
+
 ## Frequently asked questions
 
 ### What did NVIDIA announce on November 30, 2026 regarding export controls?
@@ -106,6 +112,10 @@ For the quarter ended October 25, 2026, NVIDIA reported $115.8 billion in revenu
 
 Joint House committees scheduled transcribed interviews with Jensen Huang (Dec. 1) and General Counsel Tim Teter (Dec. 2), and the Senate Banking Committee scheduled a public export-controls hearing listing Huang as a witness on December 3, 2026. [12][15]
 
+### Why did NVIDIA file Form 12b-25 on December 4, 2026?
+
+NVIDIA filed Form 12b-25 to notify a delay in its formal Form 10-Q for the quarter ended October 25, 2026 after identifying material weaknesses in internal control over financial reporting tied to senior management relationship disclosures; the company stated no errors occurred in prior consolidated financial statements. [19]
+
 ## Quotable sentences
 
 - NVIDIA reported Q3 FY2027 revenue of $115.8 billion (+103% YoY), Data Center revenue of $107.6 billion, and GAAP net income of $65.3 billion for the quarter ended October 25, 2026. [4][5]
@@ -114,6 +124,8 @@ Joint House committees scheduled transcribed interviews with Jensen Huang (Dec. 
 - Introduced in 2025, NVIDIA Fleet Intelligence covered over 100,000 datacenter GPUs in the field as of November 30, 2026. [16][17]
 - In its November 30, 2026 release, NVIDIA stated its new Chief Compliance Officer will report to the CEO and Board, and its Chief Security Officer and new GINS VP will report directly to the CEO. [16]
 - The U.S. Senate Banking Committee scheduled a public export-controls hearing listing Jensen Huang as witness on December 3, 2026, following joint House committee interview notices for December 1 and 2. [12][15]
+- On December 4, 2026, NVIDIA filed Form 12b-25 delaying its Form 10-Q for the quarter ended October 25, 2026 and disclosing ICFR material weaknesses, while stating prior consolidated financial statements had no resulting errors. [19]
+- On December 1, 2026, AWS and NVIDIA announced general availability of Vera Rubin-based EC2 P7-VeraRubin UltraServer and P7-Rubin instances alongside NVIDIA Aerial Sense. [21][22][23]
 
 ## Timeline
 
@@ -124,6 +136,8 @@ Joint House committees scheduled transcribed interviews with Jensen Huang (Dec. 
 - 2026-11-23: NVIDIA announces the Board's Nov. 22 unanimous reinstatement of Jensen Huang as CEO and a Chief Compliance Officer search. [9][10]
 - 2026-11-30: NVIDIA announces requiring Fleet Intelligence for non-US Neocloud providers for BIS audits and elevates CCO, CSO, and GINS VP reporting lines. [16][18]
 - 2026-12-03: Scheduled U.S. Senate Banking Committee public export-controls hearing listing Jensen Huang as witness (following Dec. 1-2 House interview notices). [12][15]
+- 2026-12-01: AWS and NVIDIA launch general availability of EC2 P7-VeraRubin UltraServer and P7-Rubin instances; NVIDIA unveils Aerial Sense. [21][22][23]
+- 2026-12-04: NVIDIA files Form 12b-25 notifying delayed Form 10-Q (quarter ended Oct 25, 2026) and disclosing ICFR material weaknesses. [19]
 
 ## Sources
 
@@ -145,7 +159,12 @@ Joint House committees scheduled transcribed interviews with Jensen Huang (Dec. 
 16. NVIDIA Announces Expanded National Security and Export Controls Compliance Programs. NVIDIA Newsroom. published 2026-11-30. https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs (checked 2026-12-01; tier 3: official site)
 17. Service-Specific Terms for NVIDIA Fleet Intelligence Service (PDF). NVIDIA Corporation. published 2026-03-04. https://www.nvidia.com/content/dam/en-zz/nvidiaweb/agreements/cloud-services/service-specific-terms-for-nvidia-fleet-intelligence-service-2026-03-04.pdf (checked 2026-12-01; tier 3: official site)
 18. Nvidia tightens chip controls with new hires and tracking requirements. TechCrunch. published 2026-11-30. https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/ (checked 2026-12-01; tier 2: academic or news)
+19. NVIDIA Form 12b-25 (Notification of Late Filing for Form 10-Q Ended October 25, 2026). NVIDIA Corporation (SEC Filing PDF). published 2026-12-04. https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf (checked 2026-12-05; tier 3: official site)
+20. House Permanent Select Committee on Intelligence Letter Requesting Classified Hearing (Dec 2, 2026). U.S. House Permanent Select Committee on Intelligence. published 2026-12-02. https://intelligence.house.gov/wp-content/uploads/2026/12/Jensen-Huang-Letter-Request-Classified-Hearing-120226.pdf (checked 2026-12-05; tier 1: government or public registry)
+21. Amazon EC2 P7-VeraRubin UltraServer and P7-Rubin Instances Now Generally Available. Amazon Web Services (AWS). published 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/ (checked 2026-12-05; tier 3: official site)
+22. AWS Brings NVIDIA Vera Rubin General Availability to Amazon EC2 for Agentic and Physical AI. NVIDIA Blog. published 2026-12-01. https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/ (checked 2026-12-05; tier 3: official site)
+23. NVIDIA Announces Aerial Sense for Wireless Networks and Physical AI. NVIDIA Blog. published 2026-12-01. https://blogs.nvidia.com/blog/wireless-networks-physical-ai/ (checked 2026-12-05; tier 3: official site)
 
 ## Cite this page
 
-Mimirwiki. "NVIDIA." Version cc200808, 2026-12-01. https://mimirwiki.com/wiki/nvidia
+Mimirwiki. "NVIDIA." Version 2359c6fd, 2026-12-05. https://mimirwiki.com/wiki/nvidia

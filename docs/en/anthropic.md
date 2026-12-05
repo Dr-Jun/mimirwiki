@@ -4,10 +4,10 @@ subtitle: "US artificial intelligence safety and research public benefit corpora
 canonical_url: https://mimirwiki.com/wiki/anthropic
 language: en
 page_class: entity
-revision_sha256: 285b7f0478e8a762a5220ad77b6d58884d4fedf21154f16e1285729ba685299c
-date_modified: 2026-12-01
+revision_sha256: df281c0754532935f7f687156f10f5e15ae4238c1205b4f417b836b4905b3810
+date_modified: 2026-12-05
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 23
+source_count: 29
 alternates:
   md: https://mimirwiki.com/wiki/anthropic.md
   txt: https://mimirwiki.com/wiki/anthropic.txt
@@ -29,7 +29,7 @@ translations:
 
 # Anthropic
 
-> Anthropic, PBC (Nasdaq: ANT) is a San Francisco AI safety and research public benefit corporation founded in 2021 that develops the Claude AI models. Its governance pairs the Long-Term Benefit Trust with Founder LLC's Class F voting stock. After its November 2026 IPO at $83.00 per share, CEO Dario Amodei announced a minimum six-week delay of next-model pretraining to January 2027 and a 14-day post-training capability-research waiting experiment.
+> Anthropic, PBC is a Delaware Public Benefit Corporation (Nasdaq: ANT) developing the Claude AI family under its Responsible Scaling Policy. Following its November 2026 IPO and six-week pretraining pause, Anthropic and AWS announced on-premises Claude inference in customer data centers via AWS AI Factories on December 2, 2026. On December 4, 2026, Chief Science Officer Jared Kaplan published Anthropic's pretraining loss trend and proposed combining loss metrics, capability benchmarks, and independent evaluations to pace frontier AI development.
 
 Anthropic, PBC is a United States artificial intelligence safety and research company incorporated in Delaware as a public benefit corporation and headquartered in San Francisco, California. Founded in 2021 by Dario Amodei, Daniela Amodei, and five other co-founders, Anthropic develops the Claude family of AI models under a charter purpose of responsible development of advanced AI for humanity's long-term benefit. Anthropic completed its Nasdaq IPO under ticker ANT in November 2026 at $83.00 per share, and in late November 2026 CEO Dario Amodei disclosed voluntary frontier-pacing measures including a minimum six-week pretraining delay to January 2027 and an experimental 14-day post-training waiting period.
 
@@ -88,6 +88,12 @@ Anthropic delivers its models through the [Claude](https://mimirwiki.com/wiki/cl
 
 On November 25, 2026, Anthropic reported migrating its Messages API from Python to Rust after roughly 1,800x traffic growth since early 2024, citing internal measurements of about 70% lower CPU usage per request and 20% lower median time to first token.[16][17] Under a strategic collaboration completed in March 2024 ($4 billion total investment), Anthropic uses AWS as its primary cloud provider and Trainium/Inferentia chips alongside Amazon Bedrock distribution.[10]
 
+## December 2026 Frontier Pacing Proposal and On-Premises AWS Deployment
+
+On December 4, 2026, Anthropic Co-founder and Chief Science Officer Jared Kaplan published Anthropic's pretraining loss curve in response to OpenAI Chief Scientist Jakub Pachocki's proposal to use pretraining loss trends for frontier pacing.[24] Kaplan argued that pretraining loss alone cannot standardize pacing across labs because organizations use different datasets and units and because post-training reinforcement learning (RL) drives major capability gains not visible in pretraining loss.[24] Anthropic proposed pairing loss trends with capability indices (distinguishing internal AECI from Epoch AI's public ECI) and independent third-party evaluations alongside Anthropic Institute tracking of R&D automation and compute allocation.[24][25][26] As of December 5, 2026, the essay remains a policy proposal with no confirmed industry-wide adoption rules.[24]
+
+Earlier, on December 2, 2026, AWS and Anthropic announced that Claude models can run on-premises inside customer data centers for the first time through Amazon Bedrock on AWS AI Factories, scoped to that managed infrastructure offering.[27][28][29]
+
 ## Frequently asked questions
 
 ### What type of legal entity is Anthropic?
@@ -110,6 +116,10 @@ Anthropic priced its IPO at $83.00 per share on November 18, 2026, began Nasdaq 
 
 The LTBT is an independent Delaware purpose trust holding Class T stock with authority to elect and remove a majority of Anthropic's board of directors. [2][4][12]
 
+### What did Anthropic propose on December 4, 2026 for measuring AI development speed?
+
+Chief Science Officer Jared Kaplan shared Anthropic's pretraining loss curve and proposed combining pretraining loss with capability benchmarks and independent evaluations, noting that labs use different datasets and that post-training RL gains are not captured by pretraining loss alone. [24][25][26]
+
 ## Quotable sentences
 
 - Anthropic, PBC is a Delaware public benefit corporation (SEC CIK 0002130357) founded in 2021 by Dario Amodei, Daniela Amodei, and five other co-founders. [1][2]
@@ -118,6 +128,8 @@ The LTBT is an independent Delaware purpose trust holding Class T stock with aut
 - In a November 2026 essay reported on November 30, CEO Dario Amodei disclosed delaying next-model pretraining by at least six weeks from November 2026 to January 2027 to improve weight security and alignment. [18][23]
 - Anthropic adopted an experimental 14-day waiting period after training each frontier-advancing model during which it will not use the model for capabilities-improvement research, while allowing safety and alignment work. [18]
 - Anthropic began providing independent evaluator METR with employee-like access in October 2026, and METR published an AI R&D acceleration assessment covering August to October 2026 on November 5, 2026. [20][22]
+- On December 4, 2026, Anthropic CSO Jared Kaplan published Anthropic's pretraining loss trend and proposed combining loss metrics, capability benchmarks, and independent evaluations for frontier pacing. [24][26]
+- On December 2, 2026, AWS and Anthropic announced on-premises Claude inference in customer data centers via Amazon Bedrock on AWS AI Factories. [27][28][29]
 
 ## Timeline
 
@@ -129,6 +141,8 @@ The LTBT is an independent Delaware purpose trust holding Class T stock with aut
 - 2026-11-20: Anthropic closes its Nasdaq IPO (ANT) at 1,127,000,000 Class A shares at $83.00/share and a $26.0B Class N private placement. [11][14]
 - 2026-11-25: Anthropic reports migrating its Messages API from Python to Rust with ~70% lower CPU per request internally. [16][17]
 - 2026-11-30: CEO Dario Amodei's essay is reported announcing a >=6-week pretraining delay to January 2027 and a 14-day post-training waiting experiment. [18][23]
+- 2026-12-02: AWS and Anthropic announce on-premises Claude inference inside customer data centers via AWS AI Factories. [27][28][29]
+- 2026-12-04: Chief Science Officer Jared Kaplan publishes Anthropic's pretraining loss trend and proposes multi-metric frontier pacing with independent evaluations. [24][25]
 
 ## Sources
 
@@ -155,7 +169,13 @@ The LTBT is an independent Delaware purpose trust holding Class T stock with aut
 21. Frontier Safety Roadmap. Anthropic. https://www.anthropic.com/responsible-scaling-policy/roadmap (checked 2026-12-01; tier 3: official site)
 22. Independent Assessment of AI R&D Acceleration at Anthropic in October 2026. METR. published 2026-11-05. https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/ (checked 2026-12-01; tier 2: academic or news)
 23. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier. TechCrunch. published 2026-11-30. https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/ (checked 2026-12-01; tier 2: academic or news)
+24. Measuring Capabilities and Pacing the Frontier. Anthropic. published 2026-12-04. https://www.anthropic.com/research/measuring-capabilities-pacing-frontier (checked 2026-12-05; tier 3: official site)
+25. Measuring the Pace of AI Development. Anthropic Institute. published 2026-12-04. https://www.anthropic.com/institute/measuring-pace-of-ai-development (checked 2026-12-05; tier 3: official site)
+26. Epoch Capabilities Index (ECI). Epoch AI. published 2026-12-04. https://epoch.ai/eci (checked 2026-12-05; tier 2: academic or news)
+27. AWS AI Factories Offer Frontier Models On-Premises. Amazon Web Services (AWS). published 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/ (checked 2026-12-05; tier 3: official site)
+28. New Ways to Build with Claude on AWS. Anthropic (Claude). published 2026-12-02. https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws (checked 2026-12-05; tier 3: official site)
+29. AWS Is Making Anthropic Claude Available On-Premises for the First Time. TechCrunch. published 2026-12-02. https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/ (checked 2026-12-05; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "Anthropic." Version 285b7f04, 2026-12-01. https://mimirwiki.com/wiki/anthropic
+Mimirwiki. "Anthropic." Version df281c07, 2026-12-05. https://mimirwiki.com/wiki/anthropic

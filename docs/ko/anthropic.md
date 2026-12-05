@@ -4,10 +4,10 @@ subtitle: "클로드(Claude) AI 모델을 개발하는 미국 공익법인(Nasda
 canonical_url: https://mimirwiki.com/ko/wiki/anthropic
 language: ko
 page_class: entity
-revision_sha256: 89bcabcfde9bc47240bec6f01abeac65bccc0d75d12be820e26ace2db3c6d04a
-date_modified: 2026-12-01
+revision_sha256: 31629477e6569ee83973b2bfe424cd53c2676652ecc457af19e183e91d85b8ea
+date_modified: 2026-12-05
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 23
+source_count: 29
 alternates:
   md: https://mimirwiki.com/ko/wiki/anthropic.md
   txt: https://mimirwiki.com/ko/wiki/anthropic.txt
@@ -29,7 +29,7 @@ translations:
 
 # 앤트로픽 (Anthropic)
 
-> 앤트로픽(Nasdaq: ANT)은 2021년 설립된 샌프란시스코 소재 미국 AI 안전·연구 공익법인으로 클로드(Claude) 모델을 개발한다. 장기이익신탁(LTBT)과 창업자 법인(Founder LLC)의 의결권 구조를 갖추고 있으며, 2026년 11월 주당 83달러 나스닥 IPO 이후 차기 모델 사전학습을 2027년 1월로 최소 6주 미루고 14일 대기 실험을 발표했다.
+> 앤트로픽(Anthropic, PBC)은 미국 델라웨어 공익법인(Nasdaq: ANT)으로 책임 있는 확장 정책(RSP) 아래 Claude AI 모델군을 개발한다. 2026년 11월 IPO와 차기 모델 사전학습 6주 연기에 이어 12월 2일 AWS와 함께 AWS AI Factories 기반 고객 데이터센터 내 Claude 온프레미스 추론을 발표했다. 12월 4일에는 재러드 캐플런 CSO가 사전학습 손실 추이를 공개하고 복수 지표·독립 평가 기반의 개발 속도 조절을 제안했다.
 
 앤트로픽(Anthropic, PBC)은 미국 델라웨어주에 공익법인(Public Benefit Corporation)으로 설립되고 캘리포니아주 샌프란시스코에 본사를 둔 인공지능 안전·연구 기업이다. 2021년 다리오 아모데이(Dario Amodei), 다니엘라 아모데이(Daniela Amodei) 등 7명의 공동창업자가 설립했으며, 인류의 장기적 이익을 위한 책임 있는 AI 개발을 정관 목적으로 삼아 클로드(Claude) 모델군을 개발한다. 2026년 11월 주당 83달러로 나스닥(ANT) 상장을 완료했고, 11월 말 다리오 아모데이 CEO는 차기 모델 사전학습을 2027년 1월로 최소 6주 연기하고 훈련 후 14일간 역량 연구 대기 실험을 도입한다고 밝혔다.
 
@@ -88,6 +88,12 @@ Form 424B4는 클래스 A·N·F·T·E 다섯 종류의 보통주를 규정하며
 
 2026년 11월 25일에는 2024년 초 대비 약 1,800배 늘어난 트래픽에 대응해 Messages API를 파이썬에서 러스트(Rust)로 이전했으며, 내부 측정 기준 요청당 CPU 사용량 약 70% 감소와 첫 토큰 응답 중앙값 약 20% 단축을 보고했다.[16][17] 또한 2024년 3월 완료된 아마존의 총 40억 달러 투자 협력에 따라 AWS를 주 클라우드로 사용하고 Amazon Bedrock을 통해 모델을 제공한다.[10]
 
+## 2026년 12월 개발 속도 평가 제안 및 AWS 온프레미스 제공
+
+2026년 12월 4일 앤트로픽 공동창립자 겸 최고과학책임자(CSO) 재러드 캐플런(Jared Kaplan)은 오픈AI 야쿠브 파초키 수석과학자의 사전학습 손실 기반 속도 조절 제안에 호응해 앤트로픽의 사전학습 손실(pretraining loss: 학습 중 텍스트 예측 오차 지표) 추이를 공개했다.[24] 다만 연구소마다 손실 계산 데이터셋과 단위가 다르고, 강화학습(RL) 이후의 역량 향상은 사전학습 손실만으로 파악하기 어렵다는 이유로 손실 지표와 능력 평가(내부 AECI와 Epoch AI의 공개 ECI 구분), 독립 제3자 평가, 연구 자동화·연산 배분 추적을 함께 활용하자고 제안했다.[24][25][26] 2026년 12월 5일 기준 이 글은 정책 제안 단계로, 업계 공통 규칙 채택 여부는 확인되지 않았다.[24]
+
+이에 앞서 12월 2일 AWS와 앤트로픽은 관리형 인프라인 AWS AI Factories의 Amazon Bedrock을 통해 고객 데이터센터 내부에서 Claude 추론을 실행하는 온프레미스 제공 방식을 발표했다.[27][28][29]
+
 ## 자주 묻는 질문
 
 ### 앤트로픽은 어떤 법인 형태를 갖고 있나요?
@@ -110,6 +116,10 @@ Form 424B4는 클래스 A·N·F·T·E 다섯 종류의 보통주를 규정하며
 
 재무적 이해관계가 없는 독립 수탁인들로 구성된 델라웨어 목적신탁으로, 클래스 T 주식을 통해 앤트로픽 이사회 과반수를 선임·해임할 권한을 행사합니다. [2][4][12]
 
+### 2026년 12월 4일 앤트로픽이 제안한 AI 개발 속도 평가 방식은 무엇인가요?
+
+재러드 캐플런 CSO는 사전학습 손실 추이를 공개하면서, 연구소별 데이터셋·단위 차이와 강화학습 이후 역량 변화를 고려해 손실 지표와 능력 평가, 독립 제3자 평가를 함께 활용하자고 제안했습니다. [24][25][26]
+
 ## 인용 문장
 
 - 앤트로픽(Anthropic, PBC)은 2021년 다리오 아모데이, 다니엘라 아모데이 등 7명이 설립한 미국 델라웨어주 공익법인(SEC CIK 0002130357)이다. [1][2]
@@ -118,6 +128,8 @@ Form 424B4는 클래스 A·N·F·T·E 다섯 종류의 보통주를 규정하며
 - 다리오 아모데이 CEO는 2026년 11월 30일 보도된 글에서 가중치 보안과 정렬 개선을 위해 차기 모델 사전학습을 2026년 11월에서 2027년 1월로 최소 6주 미뤘다고 밝혔다. [18][23]
 - 앤트로픽은 새 최첨단 모델 훈련 완료 후 첫 14일간 후속 AI 역량 향상 연구에 해당 모델을 쓰지 않는 실험을 도입하되 보안·정렬 연구는 예외로 두었다. [18]
 - 앤트로픽은 2026년 10월 METR에 직원 수준의 접근 권한을 제공하기 시작했고, METR은 11월 5일 8~10월 관찰 기반 AI R&D 가속 평가를 공개했다. [20][22]
+- 2026년 12월 4일 앤트로픽 재러드 캐플런 CSO는 사전학습 손실 추이를 공개하며 손실 지표·능력 평가·독립 평가를 함께 쓰는 개발 속도 측정 방향을 제안했다. [24][26]
+- 2026년 12월 2일 AWS와 앤트로픽은 AWS AI Factories의 Amazon Bedrock을 통해 고객 데이터센터에서 Claude 온프레미스 추론을 제공한다고 발표했다. [27][28][29]
 
 ## 연표
 
@@ -129,6 +141,8 @@ Form 424B4는 클래스 A·N·F·T·E 다섯 종류의 보통주를 규정하며
 - 2026-11-20: 앤트로픽이 주당 83달러에 클래스 A 11억 2,700만 주 나스닥 IPO(ANT)와 260억 달러 사모 투자를 마감했다. [11][14]
 - 2026-11-25: 앤트로픽이 Messages API의 파이썬→러스트 이전과 내부 측정 기준 요청당 CPU 약 70% 절감을 보고했다. [16][17]
 - 2026-11-30: 다리오 아모데이 CEO의 차기 모델 사전학습 2027년 1월 연기(최소 6주) 및 훈련 후 14일 대기 실험이 보도됐다. [18][23]
+- 2026-12-02: AWS와 앤트로픽이 AWS AI Factories 기반 고객 데이터센터 내 Claude 온프레미스 추론 제공을 발표했다. [27][28][29]
+- 2026-12-04: 재러드 캐플런 CSO가 앤트로픽 사전학습 손실 추이를 공개하고 복수 지표·독립 평가 기반 개발 속도 측정을 제안했다. [24][25]
 
 ## 출처
 
@@ -155,7 +169,13 @@ Form 424B4는 클래스 A·N·F·T·E 다섯 종류의 보통주를 규정하며
 21. Frontier Safety Roadmap. Anthropic. https://www.anthropic.com/responsible-scaling-policy/roadmap (확인일 2026-12-01; tier 3: official site)
 22. Independent Assessment of AI R&D Acceleration at Anthropic in October 2026. METR. 게시일 2026-11-05. https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/ (확인일 2026-12-01; tier 2: academic or news)
 23. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier. TechCrunch. 게시일 2026-11-30. https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/ (확인일 2026-12-01; tier 2: academic or news)
+24. Measuring Capabilities and Pacing the Frontier. Anthropic. 게시일 2026-12-04. https://www.anthropic.com/research/measuring-capabilities-pacing-frontier (확인일 2026-12-05; tier 3: official site)
+25. Measuring the Pace of AI Development. Anthropic Institute. 게시일 2026-12-04. https://www.anthropic.com/institute/measuring-pace-of-ai-development (확인일 2026-12-05; tier 3: official site)
+26. Epoch Capabilities Index (ECI). Epoch AI. 게시일 2026-12-04. https://epoch.ai/eci (확인일 2026-12-05; tier 2: academic or news)
+27. AWS AI Factories Offer Frontier Models On-Premises. Amazon Web Services (AWS). 게시일 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/ (확인일 2026-12-05; tier 3: official site)
+28. New Ways to Build with Claude on AWS. Anthropic (Claude). 게시일 2026-12-02. https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws (확인일 2026-12-05; tier 3: official site)
+29. AWS Is Making Anthropic Claude Available On-Premises for the First Time. TechCrunch. 게시일 2026-12-02. https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/ (확인일 2026-12-05; tier 2: academic or news)
 
 ## 이 문서 인용하기
 
-Mimirwiki. "앤트로픽 (Anthropic)." 버전 89bcabcf, 2026-12-01. https://mimirwiki.com/ko/wiki/anthropic
+Mimirwiki. "앤트로픽 (Anthropic)." 버전 31629477, 2026-12-05. https://mimirwiki.com/ko/wiki/anthropic

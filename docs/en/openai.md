@@ -4,10 +4,10 @@ subtitle: "Artificial intelligence research and deployment organization consisti
 canonical_url: https://mimirwiki.com/wiki/openai
 language: en
 page_class: entity
-revision_sha256: b4ebbcfb3275ff2706e7ba77a91f04b1fbd935e520ce86c488ceca1680b0b23a
-date_modified: 2026-11-24
+revision_sha256: ec8fa06db0cda76d3c3eec872e3215a9eb8a5db09fc2f368d7eea9336f073369
+date_modified: 2026-12-05
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert; not claimed by its subject"
-source_count: 10
+source_count: 16
 alternates:
   md: https://mimirwiki.com/wiki/openai.md
   txt: https://mimirwiki.com/wiki/openai.txt
@@ -29,7 +29,7 @@ translations:
 
 # OpenAI
 
-> Founded in 2015 as a nonprofit and restructured on October 28, 2025, into the nonprofit OpenAI Foundation controlling the for-profit OpenAI Group PBC, OpenAI develops frontier AI models including GPT-6.2 Astra and Sol, ChatGPT, and Codex. As of the recapitalization close, the OpenAI Foundation holds a 26% equity stake (~$130 billion valuation plus a 15-year performance warrant), Microsoft holds roughly 27%, and employees and investors hold 47%, with the Foundation appointing all Group directors and committing an initial $25 billion toward health breakthroughs and AI resilience.
+> OpenAI is a U.S. artificial intelligence research and product organization comprising the nonprofit OpenAI Foundation and its controlled for-profit public benefit corporation, OpenAI Group PBC (restructured October 28, 2025). It develops the GPT model family and ChatGPT. In December 2026, OpenAI expanded ChatGPT Dots to Plus users (Dec 2), partnered with AWS AI Factories for on-premises deployment (Dec 2), and published statewide California public-sector access terms (Dec 4) following the state's December 1 SITeS agreement.
 
 OpenAI is a San Francisco-based artificial intelligence research and deployment organization founded in 2015 with the stated mission of ensuring that artificial general intelligence (AGI) benefits all of humanity. Following a structural recapitalization announced on October 28, 2025, OpenAI operates through the nonprofit OpenAI Foundation and its controlled for-profit subsidiary, OpenAI Group PBC (a public benefit corporation), developing the ChatGPT platform, Codex, and the GPT-6, GPT-5, GPT-Image, GPT-Live, and open-weight gpt-oss model families.
 
@@ -121,6 +121,12 @@ For web data ingestion and real-time search, OpenAI operates four distinct HTTP 
 
 In open-source ecosystem governance, OpenAI co-founded the Linux Foundation's Agentic AI Foundation (AAIF) on December 9, 2025, alongside Anthropic and Block, donating the `AGENTS.md` repository guidance specification as an inaugural project and joining Amazon Web Services, Anthropic, Block, Bloomberg, Cloudflare, Google, and Microsoft as an AAIF Platinum member.[9]
 
+## December 2026 California Public-Sector Agreement and Product Expansion
+
+On December 1, 2026, the California Department of Technology (CDT) announced the completion of its Statewide Information Technology Services (SITeS) agreement to expand generative AI adoption across state agencies alongside its Poppy initiative.[12][13] On December 4, 2026, OpenAI published eligibility and pricing terms for California state and local government entities: eligible agencies receive ChatGPT Enterprise with no per-user monthly platform fee, a 50% discount on usage fees, and no minimum seat or spending commitments, alongside access to the OpenAI API Platform for custom agency services.[11][12]
+
+Earlier that week, on December 2, 2026, OpenAI expanded ChatGPT Dots availability to ChatGPT Plus subscribers,[14] and AWS announced on-premises frontier model hosting for OpenAI and Anthropic models through AWS AI Factories.[15] Separately, a December 4 TechCrunch report citing Wall Street Journal sources stated that OpenAI's annualized revenue was hovering near $50 billion; as of December 5, 2026, those revenue figures and California agency adoption counts remain unconfirmed by audited disclosures.[16]
+
 ## Frequently asked questions
 
 ### How is OpenAI structured after its October 2025 recapitalization?
@@ -139,6 +145,10 @@ OpenAI's flagship API models are GPT-6.2 Astra ($8/$40 per million short-context
 
 OpenAI separates its web crawlers by function so site owners can set independent robots.txt rules: GPTBot/1.4 crawls content that may be used to train generative AI foundation models; OAI-SearchBot/1.4 indexes websites to surface them in ChatGPT search results; OAI-AdsBot/1.0 verifies policy compliance and relevance of landing pages submitted as ads on ChatGPT (without training models); and ChatGPT-User/1.0 fetches pages on demand when a user asks ChatGPT or a Custom GPT to visit a URL. [7]
 
+### What terms did OpenAI announce for California government agencies in December 2026?
+
+Following the California Department of Technology's December 1 SITeS agreement, OpenAI announced on December 4, 2026 that eligible California state and local agencies can use ChatGPT Enterprise with no per-user monthly platform fee, a 50% usage discount, and no minimum seat or spend requirements. [11][12]
+
 ## Quotable sentences
 
 - On October 28, 2025, OpenAI completed a recapitalization restructuring its parent nonprofit into the OpenAI Foundation and its commercial subsidiary into OpenAI Group PBC, a public benefit corporation controlled by the Foundation. [2][3]
@@ -147,6 +157,7 @@ OpenAI separates its web crawlers by function so site owners can set independent
 - OpenAI's November 2026 API catalog is led by GPT-6.2 Astra ($8/$40 per 1M short-context tokens) and GPT-6.2 Sol ($2/$10 per 1M tokens), alongside GPT-6.1 Terra ($1/$5), GPT-6 Luna ($0.10/$0.50), specialized models GPT-6 Cyber and GPT-Rosalind, and open-weight models gpt-oss-120b and gpt-oss-20b. [5][6]
 - OpenAI API rate limits are organized into Free ($100/month cap) and three paid tiers: Build ($5 purchase threshold, $500/month limit), Launch ($100 threshold, $5,000/month limit), and Grow ($500 threshold, $200,000/month limit). [7]
 - On December 9, 2025, OpenAI contributed the AGENTS.md specification as a founding anchor project of the Linux Foundation's Agentic AI Foundation (AAIF) alongside Anthropic's MCP and Block's goose. [9]
+- Under OpenAI's December 4, 2026 California public-sector agreement terms, eligible state and local agencies get ChatGPT Enterprise with no monthly platform fee, 50% off usage, and no minimum seat or spend requirements. [11][12]
 
 ## Timeline
 
@@ -155,6 +166,8 @@ OpenAI separates its web crawlers by function so site owners can set independent
 - 2025-10-28: OpenAI completes its recapitalization into the OpenAI Foundation (holding 26% equity worth ~$130B plus a warrant) and OpenAI Group PBC (with Microsoft holding ~27%), announcing a $25B Foundation commitment to health and AI resilience. [3]
 - 2025-12-09: OpenAI co-founds the Linux Foundation's Agentic AI Foundation (AAIF) as a Platinum member and contributes the AGENTS.md standard. [9]
 - 2026-11-17: OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol as its new flagship models on the Responses API, alongside the Astra for Law legal configuration. [10]
+- 2026-12-01: California Department of Technology finalizes SITeS agreement; OpenAI publishes statewide public-sector terms on December 4. [11][12]
+- 2026-12-02: OpenAI expands ChatGPT Dots to Plus users; AWS announces on-premises OpenAI model access via AWS AI Factories. [14][15]
 
 ## Sources
 
@@ -168,7 +181,13 @@ OpenAI separates its web crawlers by function so site owners can set independent
 8. OpenAI GitHub Organization Profile (github.com/openai). GitHub. https://api.github.com/orgs/openai (checked 2026-11-23; tier 3: official site)
 9. Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF), Anchored by New Project Contributions Including Model Context Protocol (MCP), goose and AGENTS.md. The Linux Foundation. published 2025-12-09. https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation (checked 2026-11-23; tier 3: official site)
 10. Introducing GPT-6.2 Astra and Sol | OpenAI. OpenAI. published 2026-11-17. https://openai.com/index/introducing-gpt-6-2-astra-sol/ (checked 2026-11-24; tier 3: official site)
+11. Expanding AI Access for California's Public Servants. OpenAI. published 2026-12-04. https://openai.com/index/expanding-ai-access-california-government/ (checked 2026-12-05; tier 3: official site)
+12. California Department of Technology Advances Responsible Generative AI Adoption Across State Government. California Department of Technology (CDT). published 2026-12-01. https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/ (checked 2026-12-05; tier 1: government or public registry)
+13. Poppy: California State Government Generative AI Initiative. California Department of Technology (CDT). published 2026-12-01. https://www.cdt.ca.gov/poppy/ (checked 2026-12-05; tier 1: government or public registry)
+14. Bringing Dots to More People in ChatGPT. OpenAI. published 2026-12-02. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ (checked 2026-12-05; tier 3: official site)
+15. AWS AI Factories Offer Frontier Models On-Premises. Amazon Web Services (AWS). published 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/ (checked 2026-12-05; tier 3: official site)
+16. OpenAI's Annualized Revenue Reportedly Hovers at $50B. TechCrunch. published 2026-12-04. https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ (checked 2026-12-05; tier 2: academic or news)
 
 ## Cite this page
 
-Mimirwiki. "OpenAI." Version b4ebbcfb, 2026-11-24. https://mimirwiki.com/wiki/openai
+Mimirwiki. "OpenAI." Version ec8fa06d, 2026-12-05. https://mimirwiki.com/wiki/openai
